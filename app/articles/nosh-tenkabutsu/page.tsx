@@ -314,6 +314,7 @@ export default function NoshTenkabutsuPage() {
         <div className="border-t border-warm-border pt-6 mt-8">
           <p className="font-bold text-sm mb-3">関連記事</p>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/articles/delipicks-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">デリピックスの添加物（お弁当46品の原材料表示を集計）</Link></li>
             <li><Link href="/articles/nosh-reviews/" className="text-accent hover:text-accent-dark transition-colors">nosh（ナッシュ）の口コミ・評判</Link></li>
             <li><Link href="/articles/nosh-osusume-menu/" className="text-accent hover:text-accent-dark transition-colors">ナッシュのおすすめメニュー</Link></li>
             <li><Link href="/articles/nosh-shoumi-kigen/" className="text-accent hover:text-accent-dark transition-colors">ナッシュの賞味期限</Link></li>

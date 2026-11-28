@@ -317,6 +317,7 @@ export default function KaigoshokuTakuhaiPage() {
         <div className="border-t border-warm-border pt-6 mt-8">
           <p className="font-bold text-sm mb-3">関連記事</p>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/articles/shokurakuzen-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">食楽膳の口コミ・評判（プラス・レギュラー50品の栄養値と料金）</Link></li>
             <li><Link href="/articles/genenshoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">減塩食の宅配4社を比較</Link></li>
             <li><Link href="/articles/jinzobyo-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">腎臓病向けの宅配弁当4社を比較</Link></li>
             <li><Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark transition-colors">高齢者向け宅配弁当の比較｜やわらか食・制限食も</Link></li>

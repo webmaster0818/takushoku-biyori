@@ -968,6 +968,7 @@ export default function TsukuriokiJpKuchikomiPage() {
         <div className="mt-10 bg-cream rounded-xl p-6">
           <p className="font-bold text-sm mb-3">関連記事</p>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/articles/tsukurio-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">ツクリオの添加物・保存料（公式FAQで確認）</Link></li>
             <li>
               <Link href="/articles/tsukurio-coupon/" className="text-accent hover:text-accent-dark transition-colors">
                 ツクリオのクーポン・初回割引・友人紹介の特典

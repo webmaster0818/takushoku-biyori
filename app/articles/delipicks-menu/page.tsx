@@ -596,6 +596,7 @@ export default function DelipicksMenuPage() {
         <div className="border-t border-warm-border pt-6 mt-8">
           <p className="font-bold text-sm mb-3">関連記事</p>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/articles/delipicks-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">デリピックスの添加物（お弁当46品の原材料表示を集計）</Link></li>
             <li><Link href="/articles/delipicks-otameshi/" className="text-accent hover:text-accent-dark transition-colors">DELIPICKS（デリピックス）のお試し・特徴まとめ</Link></li>
             <li><Link href="/articles/delipicks-kaiyaku/" className="text-accent hover:text-accent-dark transition-colors">DELIPICKS（デリピックス）の解約方法と締切</Link></li>
             <li><Link href="/articles/kou-tanpaku-ranking/" className="text-accent hover:text-accent-dark transition-colors">高たんぱくの宅配弁当ランキング</Link></li>

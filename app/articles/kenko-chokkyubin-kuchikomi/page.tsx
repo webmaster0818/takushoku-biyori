@@ -309,6 +309,7 @@ export default function KenkoChokkyubinKuchikomiPage() {
         <div className="border-t border-warm-border pt-6 mt-8">
           <p className="font-bold text-sm mb-3">関連記事</p>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/articles/shokurakuzen-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">食楽膳の口コミ・評判（プラス・レギュラー50品の栄養値と料金）</Link></li>
             <li><Link href="/articles/takuhai-cook123-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">宅配クック123の口コミ・評判</Link></li>
             <li><Link href="/articles/genenshoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">減塩食の宅配</Link></li>
             <li><Link href="/articles/jinzobyo-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">腎臓病の宅配弁当</Link></li>
