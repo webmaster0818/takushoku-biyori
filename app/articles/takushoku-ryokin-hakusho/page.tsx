@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import hakusho from "@/data/ryokin-hakusho-2026-07.json";
 import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
+import { SUBSCRIPTION_SHIP } from "@/lib/hakusho-ship";
 
 const ARTICLE_TITLE =
   "宅食料金白書2026｜18社の料金・送料・1食あたり実質単価を正規化比較【2026年10月再調査】";
@@ -64,7 +65,7 @@ const REP_PLAN_INDEX: Record<string, number> = { "watami-direct": 1 };
 
 // 代表プランが定期価格で、定期なら送料無料の社は、定期の送料（0円）で計算する。
 // 定期価格＋都度送料という実在しない組み合わせにしない（公式で定期送料無料を 2026-11-23・11-24 に確認）
-const SUBSCRIPTION_SHIP: Record<string, number> = { "tsurukame-kitchen": 0, medimeal: 0 };
+// 目的別ハブの実質単価表（HakushoUnitPriceTable）と同じ前提にするため lib/hakusho-ship.ts で共通化
 const repShip = (brand: Brand): number | null =>
   SUBSCRIPTION_SHIP[brand.slug] ?? brand.shipping.representative_jpy;
 

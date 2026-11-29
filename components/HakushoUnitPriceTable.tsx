@@ -1,10 +1,13 @@
 import Link from "next/link";
 import hakusho from "@/data/ryokin-hakusho-2026-07.json";
+import { SUBSCRIPTION_SHIP, SUBSCRIPTION_SHIP_ONETIME_NOTE } from "@/lib/hakusho-ship";
 
 /**
  * 宅食料金白書（data/ryokin-hakusho-2026-07.json）から「送料込みの実質単価」を
  * 機械計算して表示する共通テーブル。目的別おすすめ記事に注入して一次データで差別化する。
  * 実質単価 = min（(プラン料金 + 代表送料) ÷ 食数)。データ欠損ブランドは表示しない（推測しない）。
+ * 送料は料金白書と同じ前提（定期の送料が無料の社は0円・lib/hakusho-ship.ts）。
+ * excludePlans: 計算から外すプラン（slug → plan_name の配列。公式で当日確認できなかったプラン等）と、その注記。
  */
 
 type Plan = { plan_name?: string; meals?: number | null; price_jpy?: number | null; note?: string };
@@ -38,18 +41,32 @@ const ARTICLE_MAP: Record<string, string> = {
   "green-spoon": "/articles/green-spoon-kuchikomi/",
 };
 
-function bestUnitPrice(b: Brand): { unit: number; planName: string } | null {
-  const ship = b.shipping?.representative_jpy ?? null;
+const shipOf = (b: Brand): number | null =>
+  SUBSCRIPTION_SHIP[b.slug] ?? b.shipping?.representative_jpy ?? null;
+
+function bestUnitPrice(b: Brand, excluded: string[] = []): { unit: number; planName: string } | null {
+  const ship = shipOf(b);
   let best: { unit: number; planName: string } | null = null;
   for (const p of b.plans ?? []) {
     if (!p.meals || p.price_jpy == null) continue;
+    if (excluded.includes(p.plan_name ?? "")) continue;
     const unit = (p.price_jpy + (ship ?? 0)) / p.meals;
     if (!best || unit < best.unit) best = { unit, planName: p.plan_name ?? "" };
   }
   return best;
 }
 
-export function HakushoUnitPriceTable({ slugs, headingId }: { slugs: string[]; headingId?: string }) {
+export function HakushoUnitPriceTable({
+  slugs,
+  headingId,
+  excludePlans,
+  extraNote,
+}: {
+  slugs: string[];
+  headingId?: string;
+  excludePlans?: Record<string, string[]>;
+  extraNote?: string;
+}) {
   const brands = (hakusho as { brands: Brand[] }).brands;
   const collectedAt = (hakusho as { collected_at?: string }).collected_at ?? "2026-07-04";
 
@@ -57,7 +74,7 @@ export function HakushoUnitPriceTable({ slugs, headingId }: { slugs: string[]; h
     .map((slug) => {
       const b = brands.find((x) => x.slug === slug);
       if (!b) return null;
-      const best = bestUnitPrice(b);
+      const best = bestUnitPrice(b, excludePlans?.[b.slug]);
       if (!best) return null; // 単価が機械計算できないブランドは載せない（推測禁止）
       return { b, best };
     })
@@ -94,7 +111,7 @@ export function HakushoUnitPriceTable({ slugs, headingId }: { slugs: string[]; h
           <tbody>
             {rows.map(({ b, best }) => {
               const article = ARTICLE_MAP[b.slug];
-              const ship = b.shipping?.representative_jpy;
+              const ship = shipOf(b);
               return (
                 <tr key={b.slug}>
                   <td className="border-b border-warm-border px-3 py-2 font-medium text-sm whitespace-nowrap">
@@ -108,7 +125,7 @@ export function HakushoUnitPriceTable({ slugs, headingId }: { slugs: string[]; h
                     約{Math.round(best.unit).toLocaleString()}円<span className="text-xs text-warm-gray font-normal">／食（{best.planName}）</span>
                   </td>
                   <td className="border-b border-warm-border px-3 py-2 text-sm text-center">
-                    {ship == null ? "−" : ship === 0 ? "無料" : `${ship.toLocaleString()}円`}
+                    {ship == null ? "−" : ship === 0 ? (b.slug in SUBSCRIPTION_SHIP ? "無料（定期）" : "無料") : `${ship.toLocaleString()}円`}
                   </td>
                   <td className="border-b border-warm-border px-3 py-2 text-xs text-warm-gray">{b.first_discount ?? "−"}</td>
                 </tr>
@@ -122,6 +139,11 @@ export function HakushoUnitPriceTable({ slugs, headingId }: { slugs: string[]; h
         {(hakusho as { brands: Brand[] }).brands.length}社の詳細は
         <Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:underline">宅食料金白書</Link>
         をご覧ください。サービス名のリンク先は当サイトの口コミ検証記事です。
+        {rows
+          .filter(({ b }) => SUBSCRIPTION_SHIP_ONETIME_NOTE[b.slug])
+          .map(({ b }) => `${SUBSCRIPTION_SHIP_ONETIME_NOTE[b.slug]}。`)
+          .join("")}
+        {extraNote}
       </p>
     </section>
   );
