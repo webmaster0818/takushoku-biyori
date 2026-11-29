@@ -865,3 +865,10 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - skip: 自炊 めんどくさい（gohan-tsukuritakunai・hitorigurashi の自炊比較と書き分けに判断が要る＝料理 嫌い と合わせて朝に確認）・野菜をmotto まずい（常温カップスープ＝宅食か判断が要る・朝に確認）。queue 空欄 0 → 次回は手順1（次の競合3案）
 - 導線: delipicks-menu・nosh-tenkabutsu・mutenka→デリピックス添加物、tsukurioki-jp-kuchikomi・tsukurioki-takuhai・chef-mutenka→ツクリオ添加物、kaigoshoku・lifedeli・genenshoku・kenko-chokkyubin→食楽膳（koureisha は判断中のため触っていない）（[no-lastmod]）。delipicks-otameshi は関連記事の ul が無く未追加
 - sitemap: build が既存21本・TOP を 11/27〜29 にしたため、既存URLは作業前の値に戻し新規3本と /articles/ のみ 11/29
+
+### 2026-11-29 朝ルーチン: 高齢者ハブ koureisha-osusume の実質単価表を白書と同じ前提に（11/28 宣言の既定案A・source 53b7a1f・565bdda / deploy 5ba4cd6df・precheck 123頁 全項目OK・計測リンク html 624件 md5 作業前 deploy と一致・可視テキスト変化は koureisha のみ・本番反映約8分）
+- 公式を 11/29 確認: つるかめ /menu/post-123（定期21食14,364円・全国送料無料）・/souryo/（都度770円・定期無料）、まごころ products/detail/47（お得便21食8,274円）・/help/guide.html（980円）、ワタミ /category/bento2（小箱（小）5日2,350円）・bento-faq（宅配料込み）、ウェルネス k140（21食15,800円）・FAQ（都度880円／定期14・21食無料・7食440円）、食宅便 トップ（おまかせ7食定期4,830円・定期940円）、nosh /plan（6〜12食）・/shipping（関東 4〜12食1,166円・20食1,386円・20食は2回目以降のみ）。nosh 20食の価格は公式の今日の表示に無し
+- 実装: `lib/hakusho-ship.ts` に SUBSCRIPTION_SHIP を移し、白書と HakushoUnitPriceTable で共通化（定期送料0の社は送料列「無料（定期）」＋都度送料の注記）。表に `excludePlans`・`extraNote` を追加し、koureisha だけ nosh 20食を除外（以前は20食に4〜12食の送料1,166円を足して670円＝実在しない組み合わせ）
+- 結果: つるかめ 721→684円（白書の大容量表と一致・4位→3位）、nosh 670→709円（12食・3位→4位）。本文に単価表の順位への言及なし。dateModified 11/29
+- 報告のみ: diet-osusume・sango-osusume の同じ表は nosh 20食 670円のまま（同じ誤り・範囲外）。ウェルネスは白書と同じく都度送料880円で計算（定期21食なら752円）
+- Indexing は枠切れ→sitemap 再送 204。sitemap は koureisha のみ 11/29（build 由来の他23本は作業前に戻した）
