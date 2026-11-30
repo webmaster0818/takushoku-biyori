@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-11-20T00:00:00+09:00",
+    modifiedTime: "2026-12-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -243,7 +243,7 @@ export default function MamanoKyushokuReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-11-20T00:00:00+09:00",
+    dateModified: "2026-12-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -284,7 +284,7 @@ export default function MamanoKyushokuReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
-            <time dateTime="2026-11-20" className="font-medium text-foreground/70">最終更新: 2026年11月20日（送料・お届け日数・解約条件・受け取りの注意は11月20日、料金・プラン・栄養価は10月24日に公式サイトで確認）</time>
+            <time dateTime="2026-12-01" className="font-medium text-foreground/70">最終更新: 2026年12月1日（置き配の可否は12月1日、送料・お届け日数・解約条件・受け取りの注意は11月20日、料金・プラン・栄養価は10月24日に公式サイトで確認）</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
@@ -451,7 +451,8 @@ export default function MamanoKyushokuReviewsPage() {
             <li>発送後にお届け先を変更（転送）する場合は、転送費用が着払いでかかります</li>
             <li>届いた商品に不備（破損・注文と違う商品など）があった場合は、到着後7日以内にお客様相談室へ連絡します。利用者の都合による返品・交換は原則としてできません</li>
           </ul>
-          <p className="text-xs text-warm-gray mt-2">置き配・宅配ボックスで受け取れるかどうかは、配送ポリシーと特定商取引法に基づく表記には記載がありません。冷凍のクール宅急便のため、受け取れる日時を指定して注文することをおすすめします。</p>
+          <p className="text-xs text-warm-gray mt-2"><strong>置き配・宅配ボックスでは受け取れません。</strong>公式の案内ページ（<a href="https://mamakyu.com/" target="_blank" rel="noopener noreferrer nofollow" className="underline">mamakyu.com</a>）のよくあるご質問に、ヤマト運輸のクール宅急便のため規約上直接の受け取りが必要で「置き配不可」、不在時は不在連絡票からヤマト運輸に再配達を依頼すると書かれています（2026年12月1日確認）。配送ポリシーと特定商取引法に基づく表記には置き配の記載がないため、受け取れる日時を指定して注文することをおすすめします。</p>
+          <p className="text-xs text-warm-gray mt-2">※ 上記の案内ページは、送料（4食・税別780円〜）など一部の記載が現在の配送ポリシー（税込858円〜）と表記が異なり、発送までの日数も特定商取引法に基づく表記（平日11時までの注文で最短2〜3日）と異なります。当サイトでは、日数・料金は特定商取引法に基づく表記と配送ポリシーの記載を優先しています。クーポンコードの配布は公式ページで確認できませんでした（案内ページのよくあるご質問には「お誕生日月に特別な特典」とのみ記載）。</p>
         </div>
 
         <SectionHeading id="good-reviews">ママの休食の良い口コミ・評判（出典付き）</SectionHeading>
