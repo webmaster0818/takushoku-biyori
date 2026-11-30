@@ -872,3 +872,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 結果: つるかめ 721→684円（白書の大容量表と一致・4位→3位）、nosh 670→709円（12食・3位→4位）。本文に単価表の順位への言及なし。dateModified 11/29
 - 報告のみ: diet-osusume・sango-osusume の同じ表は nosh 20食 670円のまま（同じ誤り・範囲外）。ウェルネスは白書と同じく都度送料880円で計算（定期21食なら752円）
 - Indexing は枠切れ→sitemap 再送 204。sitemap は koureisha のみ 11/29（build 由来の他23本は作業前に戻した）
+
+### 2026-11-30 朝ルーチン: diet-osusume・sango-osusume の実質単価表 nosh 670円→709円（11/29 koureisha と同じ計算に揃えた・source 34e3f8a・6cc9855 / deploy 9867a776b・precheck 123頁 全項目OK・計測リンク html 623件 md5 作業前 deploy と一致・可視テキスト変化は2記事＋/articles/ のみ・本番反映約24分）
+- 公式を 11/30 確認: nosh.jp/shipping（注文欄 6/8/10/12食 通常 719/644/620/612円・初回特別価格 469.7/457.1/470.6/487.0円、全国送料一覧表 2026年07月27日改訂版＝関東 4〜12食1,166円・20食1,386円、「※20食プランは2回目以降の配送でお選びいただけます」）。/plan・トップの生HTMLに 20食の価格表示なし
+- 実装: 両記事の HakushoUnitPriceTable に `excludePlans={{ nosh: ["20食プラン"] }}`＋注記（20食は公式で価格確認できず除外・6〜12食と送料は 11/30 確認）。nosh 20食 670円→12食 709円。順位は両表とも不変（diet: 三ツ星650＜nosh709＜ウェルネス794…／sango: まごころ441＜三ツ星650＜nosh709…）。dateModified・modifiedTime 11/30。白書（6食で計算）・他記事の「約709円（12食・関東）」と一致
+- 報告のみ（範囲外）: sango 本文は nosh 20食を「1食612円」「20食×3回 36,720円」「夫婦なら20食が最もコスパ良好」と推している（20食の価格は 11/30 公式表示なし）。diet の「月14,744円/1食約737円」は別計算で未照合
+- 点検 C3 6件（goodeli・mogumogu-oyatsubin・kou-tanpaku-ranking・author・editorial・methodology）は判断待ちで不変。Indexing 枠切れ（55/55）→ sitemap 再送。sitemap は2記事のみ 11/30（build 由来の他の変更は作業前に戻した）
