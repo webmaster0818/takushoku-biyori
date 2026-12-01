@@ -890,3 +890,10 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - skip: 高齢者 宅配弁当 常温（当日配達の常温弁当かレトルトか＝要確認）・ワタミの宅食 子供（子ども向けはミールキット＝範囲外）・高齢者 宅配弁当 安い（koureisha-osusume と重複・要確認）・宅配弁当 介護保険（総合事業の自治体別内容を公式で揃えられず）・グリーンスプーン 冷凍庫 プレゼント（green-spoon-kaiyaku に冷凍庫プレゼントプランの条件・精算金あり＝重複）。queue 空欄 残り7（⚠️ワタミの宅食 減塩 は watami-koureisha-menu の食塩表と重なる＝作る前に書き分けを確認）
 - 導線: delipicks-menu・-tenkabutsu・-kaiyaku→まずい、takushoku-ryokin-hakusho→宅食とは、watami-reviews・watami-takushoku-otameshi→高齢者メニュー・支払い方法、kaigoshoku-takuhai→宅食ライフ・高齢者メニュー、nosh-shiharai-houhou→ワタミ支払い（[no-lastmod]）
 - sitemap: build が既存21本の lastmod を動かしたため作業前の値に戻し、新規5本のみ 12-01
+
+### 2026-12-02 深夜2時 kwexp（競合 meal-erabi.com・plastlo.com の queue）: 新規2記事 ✅本番反映（source 1e76e2e・40d4c11・dee40e1・76e1102 / deploy f35234c8d・precheck 130頁 全項目OK（[16] 参考2件のみ）・trust-audit check_page 新規2ページ指摘0・heading-lint 既存1件のみ・計測リンク html md5 作業前 deploy と一致・本番反映1分以内）
+- queue 上から: 三ツ星ファーム ランク 40 → `mitsuboshi-rank`（公式 /page/rank/ のランク条件・クーポン額は rank_pc.svg〔文字がアウトライン化＝画像を目視〕：1つ星1円・2つ星30,000・3つ星80,000・4つ星120,000・5つ星200,000円以上→毎月100〜500円OFF。毎月1日判定・メルマガ購読者に毎月5日案内・キャンセル/返品は翌月以降に減算。よりどり定期 7/14/21食 6,485/11,458/14,918円〔公式トップ JS バンドル〕で各ランクの到達回数・頻度別到達ランク・クーポン率〔2つ星8.0%〜5つ星3.0%〕を当サイト計算。送料が集計に入るかは公式に記載なし＝商品代金のみで計算）／冷凍弁当 何日 24 → `reitou-bento-shoumi-kigen`（6社公式FAQ：nosh 製造から約6ヵ月〜1年・DELIPICKS Zendesk 製造日から約1年・平均10ヵ月で届く・お届け後14日保証・おいしいプラス 製造日から12か月〔残1か月以上〕・まごころ お届け後3か月以上・スギサポ 1〜6ヶ月程度・ワタミダイレクト 商品ごと。日本冷凍食品協会 claim_06.pdf の家庭2〜3ヶ月＋食数×ペース別の食べきり日数〔週2食で21食＝約74日〕）
+- skip: ヨシケイ 冷凍弁当 注文方法（地域のヨシケイごと＝朝に確認）・ワタミの宅食 減塩（watami-koureisha-menu と重複）・ヨシケイ 高齢者（本部公式に記載なし）・好い日の御膳 口コミ（公式 yoihinogozen.jp に出典付き口コミなし＝宅食ライフ「評判」と同じ判断待ち）・ナッシュ 高齢者（koureisha-osusume との書き分けに判断）。queue 空欄 0 → 次回は手順1（次の競合3案）
+- 1回目ビルドで表のセルに `<a>` を入れると文字列のまま出ることが判明（ComparisonTable は文字列セル）→ 出典は注記へ移して再ビルド
+- 導線: mitsuboshi-coupon・-app・-farm-reviews→ランク、nosh-shoumi-kigen・souzai-takuhai→冷凍弁当 何日（[no-lastmod]）
+- sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規2本と /articles/ のみ 12-02
