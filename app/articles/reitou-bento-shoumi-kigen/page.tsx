@@ -214,17 +214,17 @@ export default function ReitouBentoShoumiKigenPage() {
 
         <SectionHeading id="answer">宅配6社の冷凍弁当の賞味期限</SectionHeading>
         <ComparisonTable
-          headers={["サービス", "公式の賞味期限の表記", "数え始め", "届く時点の残り・保証", "出典"]}
+          headers={["サービス", "公式の賞味期限の表記", "数え始め", "届く時点の残り・保証"]}
           rows={[
-            ["nosh（ナッシュ）", "冷凍保存で製造から約6ヵ月～1年程度", "製造日", "短いものでも賞味期限まで1ヶ月程度の余裕", "<a href=\"https://nosh.jp/faq/answer/27\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">賞味期限について</a>"],
-            ["DELIPICKS（デリピックス）", "製造日から約1年で設定。平均10ヵ月前後の期限で届く", "製造日", "お届け後14日間は保証（過ぎていた場合は希望に応じて交換）", "<a href=\"https://delipicks.zendesk.com/hc/ja/articles/11620604411929\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">賞味期限はどのくらい持ちますか？</a>"],
-            ["おいしいプラス", "製造日から12か月間", "製造日", "賞味期限残1か月以上", "<a href=\"https://shop.oishiiplus.com/shop/pages/faqs\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">よくある質問</a>"],
-            ["まごころケア食", "お届け後、冷凍保存で3か月以上保存可能", "お届け日", "（お届け後3か月以上）", "<a href=\"https://magokoro-care-shoku.com/faq.html\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">よくある質問</a>"],
-            ["スギサポdeli", "出荷状況に応じて1ヶ月～6ヶ月程度", "出荷時点", "記載なし", "<a href=\"https://sugisapodeli.sugi-net.jp/pages/faq\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">よくある質問</a>"],
-            ["ワタミの宅食ダイレクト", "商品ごとに賞味期限を記載", "—", "記載なし（安全のため賞味期限までに食べるよう案内）", "<a href=\"https://www.watami-takushoku-direct.jp/shop/faq\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-accent underline\">よくあるご質問</a>"],
+            ["nosh（ナッシュ）", "冷凍保存で製造から約6ヵ月～1年程度", "製造日", "短いものでも賞味期限まで1ヶ月程度の余裕"],
+            ["DELIPICKS（デリピックス）", "製造日から約1年で設定。平均10ヵ月前後の期限で届く", "製造日", "お届け後14日間は保証（過ぎていた場合は希望に応じて交換）"],
+            ["おいしいプラス", "製造日から12か月間", "製造日", "賞味期限残1か月以上"],
+            ["まごころケア食", "お届け後、冷凍保存で3か月以上保存可能", "お届け日", "（お届け後3か月以上）"],
+            ["スギサポdeli", "出荷状況に応じて1ヶ月～6ヶ月程度", "出荷時点", "記載なし"],
+            ["ワタミの宅食ダイレクト", "商品ごとに賞味期限を記載", "—", "記載なし（安全のため賞味期限までに食べるよう案内）"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 各社公式のよくある質問（2026年12月2日確認。DELIPICKSのFAQは2026年5月26日更新）。DELIPICKSは「マーケット」カテゴリーの商品は商品ごとに期限が異なるとしています。実際の期限は、届いた商品のパッケージに記載されている日付をご確認ください。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 各社公式のよくある質問＝<a href="https://nosh.jp/faq/answer/27" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh</a>・<a href="https://delipicks.zendesk.com/hc/ja/articles/11620604411929" target="_blank" rel="noopener noreferrer" className="text-accent underline">DELIPICKS</a>・<a href="https://shop.oishiiplus.com/shop/pages/faqs" target="_blank" rel="noopener noreferrer" className="text-accent underline">おいしいプラス</a>・<a href="https://magokoro-care-shoku.com/faq.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食</a>・<a href="https://sugisapodeli.sugi-net.jp/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">スギサポdeli</a>・<a href="https://www.watami-takushoku-direct.jp/shop/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">ワタミの宅食ダイレクト</a>（2026年12月2日確認。DELIPICKSのFAQは2026年5月26日更新）。DELIPICKSは「マーケット」カテゴリーの商品は商品ごとに期限が異なるとしています。実際の期限は、届いた商品のパッケージに記載されている日付をご確認ください。</p>
         <p className="text-sm mb-6 leading-relaxed">6社のうち、期限を数字で示している5社では、製造日基準の3社（nosh・DELIPICKS・おいしいプラス）がいずれも約1年です。お届け後の保存期間で示しているのはまごころケア食（3か月以上）、出荷時点の残り期間で示しているのはスギサポdeli（1〜6ヶ月程度）でした。ワタミの宅食ダイレクトは期間を示さず、商品ごとの表示に従うよう案内しています。</p>
         <SectionHeading id="kijun">「製造日から」と「お届け後」の違い</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">「製造から約1年」は、作られた日からの期間です。工場や倉庫に保管されている間も期限は進むため、手元に届いたときに残っている期間は1年より短くなります。この残り期間について、noshは「短いものでも賞味期限まで1ヶ月程度余裕のあるもの」、おいしいプラスは「賞味期限残1か月以上」と示しています。</p>
@@ -256,7 +256,7 @@ export default function ReitouBentoShoumiKigenPage() {
         <p className="text-sm mb-6 leading-relaxed">週2食のペースで21食を頼むと、食べきるまで約74日かかり、2か月を超えます。食べる頻度が少ない場合は、7食や14食のセットにするか、配送の間隔を空けると、家庭の冷凍庫での目安の範囲に収めやすくなります。冷凍庫に入る量は<Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent underline">冷凍庫が小さい人向けの宅配弁当</Link>で整理しています。</p>
         <SectionHeading id="kigire">賞味期限が切れたとき・溶けて届いたとき</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">DELIPICKSは、賞味期限を「お料理の美味しさを最大限お楽しみいただくための、推奨期限」と定義し、細菌検査での安全係数を考慮して設定しているとしています。ワタミの宅食ダイレクトは「安全のため、賞味期限までに召し上がってください」と案内しています。期限を過ぎたものを食べてよいかについて、各社とも品質を保証する案内はありません。</p>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>期限が切れたものは、各社の案内に沿って食べないのが基本</li><li>届いた時点で期限が短い・溶けているときは、受け取ってすぐ各社の問い合わせ窓口に連絡する（DELIPICKSはお届け後14日間の保証）</li><li>一度溶けたものを冷凍し直すと品質が落ちるため、冷凍された状態で温める</li></ul>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>期限が切れたものは、各社の案内に沿って食べないのが基本</li><li>届いた時点で期限が短い・溶けているときは、受け取ってすぐ各社の問い合わせ窓口に連絡する（DELIPICKSはお届け後14日間の保証）</li><li>解凍された状態で調理すると過加熱の原因になるため、冷凍された状態のまま電子レンジで温める（日本冷凍食品協会）</li></ul>
         <p className="text-sm mb-6 leading-relaxed">サービスごとの詳しい保存方法は、<Link href="/articles/nosh-shoumi-kigen/" className="text-accent underline">ナッシュの賞味期限</Link>（全メニューの表示を集計）、温め方は<Link href="/articles/reitou-bento-atatame-kata/" className="text-accent underline">冷凍弁当の温め方</Link>で扱っています。</p>
 
 
