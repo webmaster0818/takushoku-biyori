@@ -339,6 +339,7 @@ export default function DelipicksKaiyakuPage() {
             <li><Link href="/articles/otameshi-set-osusume/" className="text-accent hover:text-accent-dark transition-colors">宅配弁当のお試しセットの比較</Link></li>
             <li><Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">冷凍庫が小さい家庭向けの宅配弁当</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書｜各社の料金・送料・1食単価</Link></li>
+            <li><Link href="/articles/delipicks-mazui/" className="text-accent hover:text-accent-dark transition-colors">デリピックスはまずい？公式レビューの集計</Link></li>
           </ul>
         </div>
 

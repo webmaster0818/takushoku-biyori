@@ -328,6 +328,8 @@ export default function KaigoshokuTakuhaiPage() {
             <li><Link href="/articles/shokunosoyokaze-kaiyaku/" className="text-accent hover:text-accent-dark transition-colors">食のそよ風の解約方法（6回未満の送料の差額）</Link></li>
             <li><Link href="/articles/sugisapo-deli-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">スギサポdeliの口コミ・評判（スギ薬局の冷凍宅配食）</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書｜各社の料金・送料・1食単価</Link></li>
+            <li><Link href="/articles/takushoku-life-hyouban/" className="text-accent hover:text-accent-dark transition-colors">宅食ライフの評判（料金・店舗の休日）</Link></li>
+            <li><Link href="/articles/watami-koureisha-menu/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の高齢者向けメニュー</Link></li>
           </ul>
         </div>
 

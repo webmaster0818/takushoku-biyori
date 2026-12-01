@@ -300,6 +300,8 @@ export default function WatamiTakushokuOtameshiPage() {
             <li><Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark transition-colors">高齢者向けの宅配弁当</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書</Link></li>
             <li><Link href="/articles/gohan-tsukuritakunai-takuhai/" className="text-accent hover:text-accent-dark transition-colors">ご飯を作りたくない日に頼める宅配弁当（最短で届く日）</Link></li>
+            <li><Link href="/articles/watami-koureisha-menu/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の高齢者向けメニュー（7商品の量・塩分）</Link></li>
+            <li><Link href="/articles/watami-shiharai-houhou/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の支払い方法</Link></li>
           </ul>
         </div>
 

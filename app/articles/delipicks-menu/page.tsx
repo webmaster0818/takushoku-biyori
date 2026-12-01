@@ -603,6 +603,7 @@ export default function DelipicksMenuPage() {
             <li><Link href="/articles/fitdish-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">FitDish（フィットディッシュ）の口コミ・評判</Link></li>
             <li><Link href="/articles/muscle-deli-reviews/" className="text-accent hover:text-accent-dark transition-colors">マッスルデリの口コミ・評判</Link></li>
             <li><Link href="/articles/ana-kinaishoku-tsuhan/" className="text-accent hover:text-accent-dark transition-colors">ANAの機内食は通販で買える？</Link></li>
+            <li><Link href="/articles/delipicks-mazui/" className="text-accent hover:text-accent-dark transition-colors">デリピックスはまずい？公式レビューの集計</Link></li>
           </ul>
         </div>
 

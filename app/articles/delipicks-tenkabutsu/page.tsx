@@ -315,6 +315,7 @@ export default function DelipicksTenkabutsuPage() {
             <li><Link href="/articles/nosh-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">ナッシュの添加物</Link></li>
             <li><Link href="/articles/mitsuboshi-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームの添加物</Link></li>
             <li><Link href="/articles/mutenka-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">無添加の宅配弁当・冷凍宅食5社</Link></li>
+            <li><Link href="/articles/delipicks-mazui/" className="text-accent hover:text-accent-dark transition-colors">デリピックスはまずい？公式レビューの集計</Link></li>
           </ul>
         </div>
 
