@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://takushoku-biyori.com/</loc><lastmod>2026-11-26</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://takushoku-biyori.com/articles/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://takushoku-biyori.com/articles/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takushoku-biyori.com/privacy-policy/</loc><lastmod>2026-10-05</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://takushoku-biyori.com/terms-of-service/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://takushoku-biyori.com/content-policy/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
@@ -53,6 +53,7 @@
   <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-coupon/</loc><lastmod>2026-10-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-farm-reviews/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-osusume-menu/</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-rank/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-tapioca/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/mitsuboshi-tenkabutsu/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/mogumo-kuchikomi/</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -85,6 +86,7 @@
   <url><loc>https://takushoku-biyori.com/articles/reitou-bento-atatame-kata/</loc><lastmod>2026-11-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/reitou-bento-eiyou-baransu/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/reitou-bento-mazui/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://takushoku-biyori.com/articles/reitou-bento-shoumi-kigen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/reitou-soup-takuhai/</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/reitouko-chiisai-takuhai-bento/</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://takushoku-biyori.com/articles/rizap-supportmeal-reviews/</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
