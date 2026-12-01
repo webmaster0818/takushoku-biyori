@@ -212,7 +212,7 @@ export default function TakushokuTowaPage() {
         <TableOfContents />
 
         <SectionHeading id="answer">宅食とは</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">宅食は「宅配食」の略として使われることが多い言葉で、法律で決まった定義はありません。当サイトでは、温めるだけ、またはそのまま食べられる調理済みの食事を、自宅まで継続して届けるサービスを宅食と呼んでいます。</p>
+        <p className="text-sm mb-6 leading-relaxed">宅食は「宅配食」の略として使われることが多い言葉で、法律で決まった定義はありません。この記事では、温めるだけ、またはそのまま食べられる調理済みの食事を自宅まで継続して届けるサービスを、宅食と呼びます。</p>
         <p className="text-sm mb-6 leading-relaxed">国の文書では「配食」という言葉が使われています。厚生労働省は、高齢者向けの配食サービスの栄養管理について事業者向けのガイドラインを定めており、その中で配食の範囲を具体的に示しています。宅食の範囲を考えるうえで、もっとも参考になる公的な定義です。</p>
         <SectionHeading id="teigi">厚生労働省の「配食」の定義</SectionHeading>
         <ComparisonTable
