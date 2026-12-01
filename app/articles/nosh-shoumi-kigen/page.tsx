@@ -335,6 +335,7 @@ export default function NoshShoumiKigenPage() {
             <li><Link href="/articles/nosh-ryoukin-souryou/" className="text-accent hover:text-accent-dark transition-colors">ナッシュの料金・送料</Link></li>
             <li><Link href="/articles/reitou-bento-atatame-kata/" className="text-accent hover:text-accent-dark transition-colors">冷凍弁当の温め方</Link></li>
             <li><Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">冷凍庫が小さい人向けの宅配弁当</Link></li>
+            <li><Link href="/articles/reitou-bento-shoumi-kigen/" className="text-accent hover:text-accent-dark transition-colors">冷凍弁当は何日もつか（宅配6社の賞味期限）</Link></li>
             <li><Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">置き配できる宅配弁当</Link></li>
           </ul>
         </div>

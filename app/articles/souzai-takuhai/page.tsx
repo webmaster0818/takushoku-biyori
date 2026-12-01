@@ -289,6 +289,7 @@ export default function SouzaiTakuhaiPage() {
             <li><Link href="/articles/tsukurioki-jp-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">ツクリオの口コミ・評判</Link></li>
             <li><Link href="/articles/chef-mutenka-tsukurioki-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">シェフの無添つくりおきの口コミ・評判</Link></li>
             <li><Link href="/articles/nosh-shoumi-kigen/" className="text-accent hover:text-accent-dark transition-colors">noshの賞味期限</Link></li>
+            <li><Link href="/articles/reitou-bento-shoumi-kigen/" className="text-accent hover:text-accent-dark transition-colors">冷凍弁当は何日もつか（宅配6社の賞味期限）</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書</Link></li>
           </ul>
         </div>
