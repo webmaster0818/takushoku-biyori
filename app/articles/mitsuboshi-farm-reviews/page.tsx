@@ -841,7 +841,7 @@ export default function MitsuboshiFarmReviewsPage() {
 
         <SubHeading>会員ランク制度の仕組み</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          公式の<a href="https://mitsuboshifarm.jp/page/rank/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">会員ランク制度</a>ページによると、過去12ヶ月間の購入金額に応じて5つの会員ランクがあり、毎月1日に判定されます。ランク別の特別クーポンは、メルマガを購読している人に毎月5日に案内されます。ランクごとの条件や割引額は画像で掲載されており、変更される場合もあるため、最新の内容は公式ページで確認してください（2026年10月9日確認）。
+          公式の<a href="https://mitsuboshifarm.jp/page/rank/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">会員ランク制度</a>ページによると、過去12ヶ月間の購入金額に応じて5つの会員ランクがあり、毎月1日に判定されます。ランク別の特別クーポンは、メルマガを購読している人に毎月5日に案内されます。ランクごとの条件や割引額は画像で掲載されており、変更される場合もあるため、最新の内容は公式ページで確認してください（2026年10月9日確認）。ランクごとの条件額・クーポン額と、何回の受け取りで各ランクに届くかの計算は<Link href="/articles/mitsuboshi-rank/" className="text-accent underline">三ツ星ファームの会員ランク</Link>にまとめています。
         </p>
 
         <SubHeading>月額コストシミュレーション</SubHeading>

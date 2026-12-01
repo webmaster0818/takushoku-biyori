@@ -526,6 +526,10 @@ export default function MitsuboshiCouponPage() {
           <Link href="/articles/otameshi-set-osusume/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
             お試しセットおすすめ
           </Link>
+          <span className="text-warm-gray text-sm mx-2">|</span>
+          <Link href="/articles/mitsuboshi-rank/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
+            三ツ星ファームの会員ランク
+          </Link>
         </div>
 
         <div className="border-t border-warm-border pt-6 mt-8">
