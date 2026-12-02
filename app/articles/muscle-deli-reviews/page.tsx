@@ -209,17 +209,22 @@ function StarRating({ count }: { count: number }) {
   );
 }
 
+// 2026-12-02 felmat 6292（Muscle Deli お試し購入）の計測リンク。href・計測画像は提供コードのまま（文言のみサイト側）
+const MD_AFF = "https://t.felmat.net/fmcl?ak=O62928.1.3103514N.B1357443";
+const MD_IMP = "https://t.felmat.net/fmimp/O62928.3103514N.B1357443";
+
 function CTAButton({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
       <a
         href={href}
         target="_blank"
-        rel="noopener noreferrer sponsored"
+        rel="nofollow noopener sponsored"
         className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md"
       >
         {children}
       </a>
+      {href === MD_AFF && <img src={MD_IMP} width={1} height={1} alt="" style={{ border: "none" }} />}
       <p className="text-xs text-warm-gray mt-2">※公式サイトへ移動します</p>
     </div>
   );
@@ -322,7 +327,7 @@ export default function MuscleDeliReviewsPage() {
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>1食あたりの単価が一般的な冷凍宅配弁当より高め</li><li>節約目的・栄養を気にしない一般的な用途には不向き</li><li>味の方向性やメニューの好みが分かれる場合がある</li></ul></div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。</p>
-          <a href="https://muscledeli.jp/" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">マッスルデリ 公式サイトで最新の料金・お試しを見る →</a>
+          <a href={MD_AFF} target="_blank" rel="nofollow noopener sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">マッスルデリ 公式サイトで最新の料金・お試しを見る →</a><img src={MD_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
         </div>
 
         <TableOfContents />
@@ -400,7 +405,7 @@ export default function MuscleDeliReviewsPage() {
           </ul>
         </div>
 
-        <CTAButton href="https://muscledeli.jp/">マッスルデリ公式サイトを見る</CTAButton>
+        <CTAButton href={MD_AFF}>マッスルデリ公式サイトを見る</CTAButton>
 
         <SectionHeading id="good-reviews">マッスルデリの良い口コミ・評判</SectionHeading>
 
@@ -633,7 +638,7 @@ export default function MuscleDeliReviewsPage() {
           </p>
         </div>
 
-        <CTAButton href="https://muscledeli.jp/">マッスルデリ公式サイトをチェック</CTAButton>
+        <CTAButton href={MD_AFF}>マッスルデリ公式サイトをチェック</CTAButton>
 
         <div className="bg-accent/10 rounded-xl p-5 mb-8 text-center">
           <p className="font-bold mb-2">関連記事</p>
