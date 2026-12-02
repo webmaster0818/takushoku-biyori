@@ -912,3 +912,8 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 確認日 10/10→12/2（FAQ2か所・更新表示・料金表見出し2・送料見出し・出典注記4）、title/description【2026年10月最新/更新】→12月、dateModified・sitemap lastmod 12-02（build 由来の他21本は作業前の値に戻した）。比較表のウェルネス（10/10）・つるかめ（7月）は触っていない（ウェルネス再計算は判断待ち）
 - trust-audit.py の C3 に除外を追加（否定文「実食していません／実施していません／未実施」・英字媒体名＋編集部〔自サイト名は除く〕・記事執筆者）。過去に C3 が出た全387URL（45サイト）で旧/新比較 → 減ったのは当サイト67頁のみ・他サイト変化なし。詳細 workspace memory/2026-12-02.md
 - 本番確認 ✅: 09:38 push → Cloudflare Pages のビルドが約24分キュー待ち（GitHub check-run in_progress）→ 10:02 success → 本番で「2026年12月2日」26件・「タイヘイネクスト」2件・残る「10月10日」はウェルネスの注記のみ・sitemap lastmod 12-02
+
+### 2026-12-02 提携済み・未設置リンクの設置（MediaXAI 指示①・PLACE-BRIEF）（source 0624db4 / deploy f7e2e9ae6）
+- felmat 6292（Muscle Deli お試し購入）を muscle-deli-reviews（上部ボックス＋CTAButton 2か所）・muscle-deli-menu（上部ボックス＋OfficialButton 2か所）に設置。href・1x1 は提供コードのまま、rel="nofollow noopener sponsored"。menu の「提携しておらず広告ではありません」表記を PR 表記に変更。出典リンク（muscledeli.jp の各ページ）と muscle-deli-coupon（CTA が公式告知ページ）は変更なし。
+- 計測リンク（script 除外の HTML）155本/38頁 → 161本/40頁。sitemap は作業前に戻した。本番 ?cb= で2記事に O62928 を確認。Indexing 未送信。
+- RT 13609（わんまいる 美食弁当 5,500円）は felmat 928（わんまいる 5,500円・設置済み）と同額のため置かない（同一案件ルール：15%以内は felmat 優先）。
