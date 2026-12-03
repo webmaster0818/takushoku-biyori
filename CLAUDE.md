@@ -917,3 +917,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - felmat 6292（Muscle Deli お試し購入）を muscle-deli-reviews（上部ボックス＋CTAButton 2か所）・muscle-deli-menu（上部ボックス＋OfficialButton 2か所）に設置。href・1x1 は提供コードのまま、rel="nofollow noopener sponsored"。menu の「提携しておらず広告ではありません」表記を PR 表記に変更。出典リンク（muscledeli.jp の各ページ）と muscle-deli-coupon（CTA が公式告知ページ）は変更なし。
 - 計測リンク（script 除外の HTML）155本/38頁 → 161本/40頁。sitemap は作業前に戻した。本番 ?cb= で2記事に O62928 を確認。Indexing 未送信。
 - RT 13609（わんまいる 美食弁当 5,500円）は felmat 928（わんまいる 5,500円・設置済み）と同額のため置かない（同一案件ルール：15%以内は felmat 優先）。
+
+### 2026-12-03 朝ルーチン: ウェルネスダイニングの実質単価を定期送料で再計算（12/2 宣言・既定案A・source 3a80ede / deploy b0f24b223・precheck 130頁 全項目OK（[16] 参考2件のみ）・計測リンク html 651件 md5 作業前 deploy と一致・可視テキスト変化は白書・diet・sango・koureisha＋/articles/ のみ）
+- 公式を 12/3 確認: wellness-dining.com /faq/kikubari/「定期注文 送料無料（送料は当社負担）※7食セットのみ送料440円（税込）」・都度880円・北海道沖縄 都度1,870円／定期7食935円。商品ページ k140「おトクな定期注文 ずっと送料無料！」。k110〜k160 の6コース×7/14/21食の税込価格は JSON と全一致（価格は都度・定期で同じ表示）
+- 実装: `lib/hakusho-ship.ts` に wellness-dining を SUBSCRIPTION_SHIP に追加＋食数別の例外 `SUBSCRIPTION_SHIP_BY_MEALS`（7食=440）と `subscriptionShipFor()`。白書の repShip と HakushoUnitPriceTable がプランの食数で定期送料を引く。白書の送料ラベル「880円（都度）」→「440円（定期・7食）」、補足に「定期21食752円／都度7食916円」、分布表を 900〜1,000円台→800円台へ移動。JSON の wellness verified_at 2026-12-03
+- 結果: 白書（代表プラン7食）916→853円・10位→8位（おうちコープ・nosh が1つずつ下がる）。目的別ハブ3本（diet・sango・koureisha）794→752円（21食）・各表の順位は不変。個別記事（口コミ・クーポン・比較表）は元から定期752円で計算済み＝変更なし
+- dateModified 12/3（白書・3ハブ）。sitemap は4本のみ 12-03（build 由来の他の変更は作業前に戻した）
