@@ -297,6 +297,8 @@ export default function WatamiShiharaiHouhouPage() {
             <li><Link href="/articles/nosh-vs-watami/" className="text-accent hover:text-accent-dark transition-colors">nosh・ワタミの宅食の比較</Link></li>
             <li><Link href="/articles/nosh-shiharai-houhou/" className="text-accent hover:text-accent-dark transition-colors">nosh（ナッシュ）の支払い方法</Link></li>
             <li><Link href="/articles/watami-direct-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食ダイレクトの口コミ・評判</Link></li>
+            <li><Link href="/articles/takushoku-atobarai/" className="text-accent hover:text-accent-dark transition-colors">後払いできる宅食と手数料</Link></li>
+            <li><Link href="/articles/chikaku-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">近くの宅配弁当の探し方</Link></li>
           </ul>
         </div>
 

@@ -432,6 +432,10 @@ export default function ReitoukoChiisaiTakuhaiBentoPage() {
           <Link href="/articles/hitorigurashi-osusume/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
             一人暮らしにおすすめの宅食ランキング
           </Link>
+          <span className="text-warm-gray text-sm mx-2">|</span>
+          <Link href="/articles/reitouko-rental-takushoku/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
+            冷凍庫をレンタル・プレゼントしてくれる宅食
+          </Link>
         </div>
 
         <div className="border-t border-warm-border pt-6 mt-8">

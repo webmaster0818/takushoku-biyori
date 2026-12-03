@@ -276,6 +276,9 @@ export default function TakushokuTowaPage() {
             <li><Link href="/articles/hitorigurashi-osusume/" className="text-accent hover:text-accent-dark transition-colors">一人暮らし向け宅配弁当</Link></li>
             <li><Link href="/articles/reitou-bento-mazui/" className="text-accent hover:text-accent-dark transition-colors">冷凍弁当はまずい？</Link></li>
             <li><Link href="/articles/souryou-yasui-ranking/" className="text-accent hover:text-accent-dark transition-colors">送料が安い宅配弁当</Link></li>
+            <li><Link href="/articles/haishoku-kaigo-hoken/" className="text-accent hover:text-accent-dark transition-colors">配食サービスと介護保険の関係</Link></li>
+            <li><Link href="/articles/chikaku-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">近くの宅配弁当の探し方</Link></li>
+            <li><Link href="/articles/takushoku-1kagetsu-ikura/" className="text-accent hover:text-accent-dark transition-colors">宅食は1ヶ月いくら？</Link></li>
           </ul>
         </div>
 

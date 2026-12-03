@@ -722,6 +722,8 @@ export default function TakushokuRyokinHakushoPage() {
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">送料込みの実質単価比較（考え方の解説）</Link></li>
             <li><Link href="/articles/souryou-yasui-ranking/" className="text-accent hover:text-accent-dark transition-colors">送料が安い宅配弁当ランキングTOP10</Link></li>
             <li><Link href="/articles/takushoku-towa/" className="text-accent hover:text-accent-dark transition-colors">宅食とは？配食サービス・食材宅配との違い</Link></li>
+            <li><Link href="/articles/takushoku-1kagetsu-ikura/" className="text-accent hover:text-accent-dark transition-colors">宅食は1ヶ月いくら？月額の目安</Link></li>
+            <li><Link href="/articles/takushoku-atobarai/" className="text-accent hover:text-accent-dark transition-colors">後払いできる宅食と手数料</Link></li>
           </ul>
         </div>
 

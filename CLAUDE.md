@@ -934,3 +934,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 根拠: deli.kinnikushokudo.jp/shop/information/news1113（12/3 付更新・12/3 curl）＝全注文の受付停止中・「年内の再開は難しい見込み」・「2027年2月頃からの順次再開を目指す」。
 - 「再開未定／再開時期は未定」を kinnikushokudo-deli-kuchikomi（description・FAQ・停止の枠・更新日 12/3・dateModified）／dietician-kuchikomi（FAQ・本文2・比較表）／toushitsu-seigen-osusume（注記）で更新。リポ内の「再開未定」0件。
 - precheck 130頁 全項目OK×2・計測リンク（felmat fmcl 321本）md5 作業前 deploy と一致・sitemap は作業前の値に戻して3本だけ 12-03。本番 ?cb= で「2027年2月頃」表示・旧文言0を確認。deploy リポは rsync 出力のみなので add -A（buildId が全頁で変わるため）。Indexing は Google 429。
+
+### 2026-12-04 深夜2時 kwexp（競合 takushoku-erabi.com の queue・初回）: 新規5記事 ✅本番反映（precheck 135頁 全項目OK（[16] 参考2件のみ）・trust-audit check_page 新規5ページ指摘0・計測リンク html 326件 md5 作業前 deploy と一致）
+- queue 上から: 配食サービス 介護保険 576 → `haishoku-kaigo-hoken`（厚労省「介護予防・日常生活支援総合事業について（令和７年８月更新）」001531681.pdf＝その他生活支援サービス「要支援者等に対し、栄養改善を目的とした配食…」・対象者 施行規則140条の62の4・多様なサービスの基準/費用は市町村が定める。給付対象かは断定せず市区町村・地域包括へ）／近くの宅配弁当 384 → `chikaku-takuhai-bento`（ワタミ bento-faq の郵便番号検索・エリア外はダイレクト、cook123 /search〔1食から・前日17時〕、宅食ライフ /shop/〔39都道府県142店・12/4 件数〕、コープデリ お届けエリア〔東京都は離島除く全域〕、マイシィ〔神奈川・静岡・山梨〕）／宅食 後払い 32 → `takushoku-atobarai`（ライフミール FAQ GMO後払い 手数料0円・期限超過297円×最大3回〔12/4〕、三ツ星 NP後払い248円〔freezer/02 12/4〕、他5社は各記事の確認日の値）／宅食 1ヶ月 いくら 24 → `takushoku-1kagetsu-ikura`（白書 JSON から通常定期プラン×関東送料で月30/60食・冷蔵3社は平日20食を機械計算。初回価格・長期継続プラン・まとめ買いは使わない）／冷凍庫 レンタル 宅食 16 → `reitouko-rental-takushoku`（l-meal.com/freezer-rental Q&A・約款〔カードのみ・10/20食・毎月1回・12か月未満6,600円＋返送料〕、三ツ星 冷凍庫プレゼント〔14/21食×12回・途中解約16,500円〕。まごころは JS 描画で条件未確認＝載せず、GREEN SPOON は green-spoon-kaiyaku 11/15 へ案内のみ）
+- skip: 高級 宅配弁当（「高級」に公式の基準がなく料亭・仕出しまで含むか範囲判断が要る＝朝に確認）・美味しい 宅配弁当（味は主観で公式の事実だけでは意図に答えられない＝朝に確認）。queue 空欄 残り1（アレルギー対応 宅配弁当＝この回の上限5本に達したため未着手）
+- 導線: kaigoshoku・towa・takushoku-life→介護保険、towa・takushoku-life・watami-shiharai→近く、nosh-shiharai・watami-shiharai・白書・lifemeal→後払い、towa・白書→1ヶ月、lifemeal・reitouko-chiisai→冷凍庫レンタル（[no-lastmod]）
+- sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規5本と /articles/ のみ 12-04

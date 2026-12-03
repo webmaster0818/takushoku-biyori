@@ -311,6 +311,7 @@ export default function NoshShiharaiHouhouPage() {
             <li><Link href="/articles/nosh-vs-mitsuboshi-vs-wellness/" className="text-accent hover:text-accent-dark transition-colors">nosh・三ツ星ファーム・ウェルネスダイニングを比較</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書</Link></li>
             <li><Link href="/articles/watami-shiharai-houhou/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の支払い方法</Link></li>
+            <li><Link href="/articles/takushoku-atobarai/" className="text-accent hover:text-accent-dark transition-colors">後払いできる宅食と手数料</Link></li>
           </ul>
         </div>
 

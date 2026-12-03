@@ -406,6 +406,8 @@ export default function LifemealKuchikomiPage() {
             <li><Link href="/articles/1shoku-200yen-dai/" className="text-accent hover:text-accent-dark transition-colors">1食200円台で買える宅配弁当はある？</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">実質単価で比較！宅配弁当のコスパ比較</Link></li>
             <li><Link href="/articles/hitorigurashi-osusume/" className="text-accent hover:text-accent-dark transition-colors">【2026年】一人暮らしにおすすめの宅食・宅配弁当ランキングTOP5</Link></li>
+            <li><Link href="/articles/reitouko-rental-takushoku/" className="text-accent hover:text-accent-dark transition-colors">冷凍庫をレンタル・プレゼントしてくれる宅食</Link></li>
+            <li><Link href="/articles/takushoku-atobarai/" className="text-accent hover:text-accent-dark transition-colors">後払いできる宅食と手数料</Link></li>
           </ul>
         </div>
               {/* eeat-links-202607 */}
