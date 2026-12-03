@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import hakusho from "@/data/ryokin-hakusho-2026-07.json";
 import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
-import { SUBSCRIPTION_SHIP } from "@/lib/hakusho-ship";
+import { subscriptionShipFor } from "@/lib/hakusho-ship";
 
 const ARTICLE_TITLE =
   "宅食料金白書2026｜18社の料金・送料・1食あたり実質単価を正規化比較【2026年10月再調査】";
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-10-12T00:00:00+09:00",
+    modifiedTime: "2026-12-03T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -66,8 +66,9 @@ const REP_PLAN_INDEX: Record<string, number> = { "watami-direct": 1 };
 // 代表プランが定期価格で、定期なら送料無料の社は、定期の送料（0円）で計算する。
 // 定期価格＋都度送料という実在しない組み合わせにしない（公式で定期送料無料を 2026-11-23・11-24 に確認）
 // 目的別ハブの実質単価表（HakushoUnitPriceTable）と同じ前提にするため lib/hakusho-ship.ts で共通化
-const repShip = (brand: Brand): number | null =>
-  SUBSCRIPTION_SHIP[brand.slug] ?? brand.shipping.representative_jpy;
+// ウェルネスダイニングは定期でも7食のみ送料440円（14食・21食は無料）のため、食数を渡して定期の送料を引く（2026-12-03 公式FAQ）
+const repShip = (brand: Brand, meals?: number | null): number | null =>
+  subscriptionShipFor(brand.slug, meals) ?? brand.shipping.representative_jpy;
 
 // 実質単価を「−」表示にするブランドと、その理由（欠損の推測埋めはしない）
 const MISSING_REASON: Record<string, string> = {
@@ -117,10 +118,10 @@ const DISPLAY: Record<
   },
   "wellness-dining": {
     reviewHref: "/articles/wellness-dining-reviews/",
-    shippingLabel: "880円（都度）",
+    shippingLabel: "440円（定期・7食）",
     discountLabel: "初回はどの食数でも送料無料",
     lockLabel: "なし",
-    unitNote: "定期は14食・21食送料無料／7食440円",
+    unitNote: "定期は14食・21食送料無料／都度注文は880円",
   },
   yoshikei: {
     reviewHref: "/articles/yoshikei-reviews/",
@@ -223,7 +224,7 @@ type Row = {
 
 const rows: Row[] = BRANDS.map((brand) => {
   const plan = brand.plans[REP_PLAN_INDEX[brand.slug] ?? 0];
-  const ship = repShip(brand);
+  const ship = repShip(brand, plan.meals);
   const missingReason = MISSING_REASON[brand.slug];
   const unit =
     !missingReason && plan.price_jpy != null && plan.meals != null && ship != null
@@ -363,7 +364,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 export default function TakushokuRyokinHakushoPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-11-24T00:00:00+09:00",
+    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-03T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -426,7 +427,7 @@ export default function TakushokuRyokinHakushoPage() {
         <SectionHeading id="methodology">調査方法（全18社を公式サイトで直接確認）</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-2">
           <li><strong>調査対象:</strong> 宅配弁当・宅食（冷凍弁当・冷蔵惣菜・夕食宅配・ミールキット）18ブランド</li>
-          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
+          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました。ウェルネスダイニングは2026年12月3日に公式サイトで6コースの料金と送料を再確認し〈変更なし〉、この日から定期注文の送料〈7食440円・14食・21食無料〉で計算しています。それまでは都度注文の送料880円で計算していました）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
           <li><strong>情報源:</strong> 各社公式サイトのみを直接確認しています。<strong>比較サイト・まとめ記事からの転記は一切していません</strong></li>
           <li><strong>実質単価の計算式:</strong> (代表プランの税込料金＋代表送料)÷食数。送料は各社の代表値（地域別の場合は関東など公式の代表表記）を採用し、送料無料・配達料込みのサービスは0円として計算</li>
           <li><strong>代表プラン:</strong> 各社の基準となる最小〜標準プラン（1回限りのお試し特価は比較対象から除外）</li>
@@ -500,7 +501,7 @@ export default function TakushokuRyokinHakushoPage() {
           <ul className="space-y-1.5 list-disc list-inside">
             <li>Dr.つるかめキッチンは代表プランが定期コース価格のため、表は定期の送料（無料）で計算しています。都度購入は7食{yen(brandOf("tsurukame-kitchen").plans[3].price_jpy as number)}円（送料770円込み）で、1食{yen(Math.round((brandOf("tsurukame-kitchen").plans[3].price_jpy as number) / 7))}円になります。</li>
             <li>メディミールは初回・定期便が送料無料のため、表は定期便の送料（無料）で計算しています。2回目以降を都度で注文する場合は7食・14食に送料880円がかかり、7食なら1食{yen(calcUnit(brandOf("medimeal").plans[0].price_jpy as number, 880, 7))}円になります（21食は送料無料）。</li>
-            <li>ウェルネスダイニングの定期は7食で送料440円（1食{yen(calcUnit(brandOf("wellness-dining").plans[0].price_jpy as number, 440, 7))}円）、14食・21食は送料無料になります。</li>
+            <li>ウェルネスダイニングは定期注文の送料で計算しています（定期は7食のみ送料440円、14食・21食は送料無料）。定期21食なら1食{yen(calcUnit(brandOf("wellness-dining").plans[2].price_jpy as number, 0, 21))}円、都度注文（送料880円）の7食なら1食{yen(calcUnit(brandOf("wellness-dining").plans[0].price_jpy as number, 880, 7))}円になります（2026年12月3日 公式FAQで確認）。</li>
             <li>ツクリオは2人前×3食＝6食分として換算しています（おかずのセットで1人前1食分あたりの価格）。</li>
             <li>コープデリ・おうちコープの夕食宅配は1食単位の定期（週3日以上等の条件あり）で、2食以上の注文で1食あたり割引があります。</li>
           </ul>
@@ -526,13 +527,13 @@ export default function TakushokuRyokinHakushoPage() {
             ],
             [
               "800円台",
-              `食宅便（${yen(unitOf("shokutakubin") as number)}円）、おうちコープ（${yen(unitOf("ouchi-coop") as number)}円）`,
-              "定期便でも送料がかかる冷凍弁当（食宅便は定期940円）と、生協の夕食宅配",
+              `食宅便（${yen(unitOf("shokutakubin") as number)}円）、ウェルネスダイニング（${yen(unitOf("wellness-dining") as number)}円・定期7食で計算）、おうちコープ（${yen(unitOf("ouchi-coop") as number)}円）`,
+              "定期便でも送料がかかる冷凍弁当（食宅便は定期940円・ウェルネスダイニングは定期7食440円）と、生協の夕食宅配",
             ],
             [
               "900円〜1,000円台",
-              `nosh（${yen(unitOf("nosh") as number)}円）、三ツ星ファーム（${yen(unitOf("mitsuboshi-farm") as number)}円）、ウェルネスダイニング（${yen(unitOf("wellness-dining") as number)}円・都度注文7食で計算）`,
-              "味・メニュー選択重視の人気2強と、少食数の都度注文の制限食。少食数だと送料負担が重い",
+              `nosh（${yen(unitOf("nosh") as number)}円）、三ツ星ファーム（${yen(unitOf("mitsuboshi-farm") as number)}円）`,
+              "味・メニュー選択重視の人気2強。少食数だと送料負担が重い",
             ],
             [
               "1,300円超",
@@ -564,8 +565,8 @@ export default function TakushokuRyokinHakushoPage() {
                 const brand = brandOf(bp.slug);
                 const plan = brand.plans[bp.planIndex];
                 const unit =
-                  plan.price_jpy != null && plan.meals != null && repShip(brand) != null
-                    ? calcUnit(plan.price_jpy, repShip(brand) as number, plan.meals)
+                  plan.price_jpy != null && plan.meals != null && repShip(brand, plan.meals) != null
+                    ? calcUnit(plan.price_jpy, repShip(brand, plan.meals) as number, plan.meals)
                     : null;
                 return (
                   <tr key={bp.slug} className={i % 2 === 1 ? "bg-cream/50" : ""}>

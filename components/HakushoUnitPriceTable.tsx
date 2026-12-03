@@ -1,6 +1,6 @@
 import Link from "next/link";
 import hakusho from "@/data/ryokin-hakusho-2026-07.json";
-import { SUBSCRIPTION_SHIP, SUBSCRIPTION_SHIP_ONETIME_NOTE } from "@/lib/hakusho-ship";
+import { SUBSCRIPTION_SHIP, SUBSCRIPTION_SHIP_ONETIME_NOTE, subscriptionShipFor } from "@/lib/hakusho-ship";
 
 /**
  * 宅食料金白書（data/ryokin-hakusho-2026-07.json）から「送料込みの実質単価」を
@@ -50,7 +50,7 @@ function bestUnitPrice(b: Brand, excluded: string[] = []): { unit: number; planN
   for (const p of b.plans ?? []) {
     if (!p.meals || p.price_jpy == null) continue;
     if (excluded.includes(p.plan_name ?? "")) continue;
-    const unit = (p.price_jpy + (ship ?? 0)) / p.meals;
+    const unit = (p.price_jpy + (subscriptionShipFor(b.slug, p.meals) ?? ship ?? 0)) / p.meals;
     if (!best || unit < best.unit) best = { unit, planName: p.plan_name ?? "" };
   }
   return best;
