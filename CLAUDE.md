@@ -940,3 +940,8 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - skip: 高級 宅配弁当（「高級」に公式の基準がなく料亭・仕出しまで含むか範囲判断が要る＝朝に確認）・美味しい 宅配弁当（味は主観で公式の事実だけでは意図に答えられない＝朝に確認）。queue 空欄 残り1（アレルギー対応 宅配弁当＝この回の上限5本に達したため未着手）
 - 導線: kaigoshoku・towa・takushoku-life→介護保険、towa・takushoku-life・watami-shiharai→近く、nosh-shiharai・watami-shiharai・白書・lifemeal→後払い、towa・白書→1ヶ月、lifemeal・reitouko-chiisai→冷凍庫レンタル（[no-lastmod]）
 - sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規5本と /articles/ のみ 12-04
+
+### 2026-12-04 深夜4時 kwexp（競合 takushoku-erabi.com の queue・残り1語）: 新規1記事 ✅本番反映（source c7e0938・aa56e02 / deploy 810105f5b・本番反映1分以内・precheck 136頁 全項目OK（[16] 参考2件のみ）・trust-audit check_page 新規1ページ指摘0・heading-lint 既存「まとめ」のみ・計測リンク html 651件 md5 作業前 deploy と一致）
+- アレルギー対応 宅配弁当 10 → `allergy-taiou-takuhai-bento`（12社の公式FAQ・公式トップを 12/4 curl＝原文は scripts/kwexp-202611/allergy-faq-20261204.tsv。当サイトの分類で A 差し替え・変更を相談できる〔クック123 /faq・宅食ライフ トップ「一部店舗を除く」・つるかめ /shop/faq 主菜のみ〕／B 登録で除外〔マッスルデリ おまかせコースのみ・三ツ星 アプリのみ helpfeel・nosh 食材フィルタ /faq/answer/107。3社とも同一ライン製造＝確実に排除できない〕／C 個別対応なし〔ウェルネス・食宅便 設備8品目・まごころケア /faq.html・ワタミ 別紙・おいしいプラス・ツクリオ〕。消費者庁 令和8年4月時点＝特定原材料9〔2026/4/1 カシューナッツ追加・経過措置2年〕・準ずるもの20〔ピスタチオ追加〕。FAQ に品目一覧がある2社を突き合わせ：マッスルデリ＝ピスタチオなし、ツクリオ＝ピスタチオ・マカダミアなし・まつたけ入り）。安全の保証・医療的助言はしない。DELIPICKS Zendesk は 403＝回避せず表から外した
+- 導線: kaigoshoku・mutenka・nosh-reviews・cook123→アレルギー（[no-lastmod] aa56e02）
+- sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規1本のみ 12-04。queue 空欄 0（takushoku-erabi の作れる語0）
