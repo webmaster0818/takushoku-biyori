@@ -5,7 +5,7 @@ import ServiceCapture from "@/components/ServiceCapture";
 const ARTICLE_TITLE =
   "モグモの口コミ・評判は？冷凍幼児食の料金・送料・解約を公式で確認【2026年10月】";
 const ARTICLE_DESCRIPTION =
-  "冷凍幼児食の宅配「モグモ（mogumo）」の口コミ・評判を、子どもが実食した家庭のレビューから出典付きで紹介します。1歳6ヵ月〜6歳向け・管理栄養士監修、定期便8食5,110円〜（2026年6月改定後）、地域別送料、10日前の変更締切、6回のお約束がある送料無料コースまで公式情報で確認しました。";
+  "冷凍幼児食の宅配「モグモ（mogumo）」の口コミ・評判を、子どもが実食した家庭のレビューから出典付きで紹介します。1歳6ヵ月〜6歳向け・管理栄養士監修、定期便8食5,110円〜（2026年6月改定後）、地域別送料、7日前の変更締切（11/7〜）、6回のお約束がある送料無料コースまで公式情報で確認しました。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mogumo-kuchikomi/";
 const OFFICIAL_URL = "https://t.felmat.net/fmcl?ak=K7152A.1.8112100V.B1357443";
 const OFFICIAL_IMP = "https://t.felmat.net/fmimp/K7152A.8112100V.B1357443";
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-10-23T00:00:00+09:00",
-    modifiedTime: "2026-10-23T00:00:00+09:00",
+    modifiedTime: "2026-12-04T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -31,7 +31,7 @@ const faqData = [
   { question: "モグモは何歳から食べられますか？", answer: "公式の対象は「離乳食が完了する 1歳6ヵ月〜6歳の幼児期のお子さま」で、商品ページには「1歳6ヶ月ごろから食べられます」と表示されています。年齢は目安で、対象外の年齢でも食べられるメニューなら利用できます（公式FAQ・2026年10月23日確認）。" },
   { question: "モグモの料金はいくらですか？", answer: "定期便は8食5,110円・12食7,260円・18食9,810円・24食12,410円（税込・送料別）で、2026年6月1日の改定後の価格です。初回は300円引きです。送料は関東で8食・12食1,100円、18食・24食1,190円です（2026年10月23日の公式サイト確認）。" },
   { question: "モグモは送料無料にできますか？", answer: "18食・24食の「がんばる家族応援コース」は送料無料です。ただし6回のお約束回数があり、6回受け取るまで休止・解約はできません（スキップは可）。クーポンとの併用もできません。" },
-  { question: "解約やスキップはいつまでにすればいいですか？", answer: "次回お届け予定日の10日前までに、マイページの「お問い合わせチャット」から手続きします（24時間受付）。通常の定期便に回数の縛りや解約金はありません。スキップは1回ずつ（連続不可）、休止は最大3か月です。初回注文はキャンセルできません。" },
+  { question: "解約やスキップはいつまでにすればいいですか？", answer: "次回お届け予定日の7日前までに（2026年11月7日以降の締切分から。それ以前は10日前＝公式お知らせ 2026/11/02・12月4日確認）、マイページの「お問い合わせチャット」から手続きします（24時間受付）。通常の定期便に回数の縛りや解約金はありません。スキップは1回ずつ（連続不可）、休止は最大3か月です。初回注文はキャンセルできません。" },
   { question: "モグモは無添加ですか？", answer: "公式は「不要な添加物は使いません」とし、合成保存料（安息香酸・ソルビン酸など）と合成着色料は不使用と明記しています。2026年10月23日の商品一覧では63品中60品に「無添加」の表示がありました。商品ごとの原材料は各商品ページでご確認ください。" },
   { question: "食物アレルギーがあっても使えますか？", answer: "特定原材料等28品目を表示しており、一覧でアレルゲンを除外して探せます。ただし公式は「製造工場では共通の設備を使用して調理しており、予期しないアレルギー物質の混入を完全に防ぐことはできません」としています。症状が重いお子さまは、医師にご相談のうえ商品ページの表記をご確認ください。" },
 ];
@@ -202,9 +202,9 @@ const badReviewCategories: { title: string; reviews: SourcedReviewItem[]; commen
   {
     title: "変更・解約の締切が早い",
     reviews: [
-      { text: "これは他の多くの定期サービスと比較しても、早めに設定されています。", meta: "10日前の変更締切について", sourceName: "こぬしの宅食", sourceUrl: "https://konushi.com/mogumo-review/" },
+      { text: "これは他の多くの定期サービスと比較しても、早めに設定されています。", meta: "旧締切（10日前・2026年11月6日まで）について", sourceName: "こぬしの宅食", sourceUrl: "https://konushi.com/mogumo-review/" },
     ],
-    comment: "締切は次回お届け予定日の10日前です（公式）。スキップの連続はできないため、使い切れないときは休止（最大3か月）を使います。初回注文はキャンセルできません。",
+    comment: "締切は次回お届け予定日の7日前です（公式・2026年11月7日以降の締切分から。以前は10日前でした）。スキップの連続はできないため、使い切れないときは休止（最大3か月）を使います。初回注文はキャンセルできません。",
   },
 ];
 
@@ -216,7 +216,7 @@ export default function MogumoKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-10-23T00:00:00+09:00",
-    dateModified: "2026-10-23T00:00:00+09:00",
+    dateModified: "2026-12-04T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -258,7 +258,7 @@ export default function MogumoKuchikomiPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-10-23">公開: 2026年10月23日（公式サイトで確認）</time>
+            <time dateTime="2026-10-23">公開: 2026年10月23日（公式サイトで確認）</time>・<time dateTime="2026-12-04">更新: 2026年12月4日（変更締切を公式で再確認）</time>
             <span>
               監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
@@ -280,7 +280,7 @@ export default function MogumoKuchikomiPage() {
 
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">この記事の要点</p>
-          <p className="text-sm leading-relaxed mb-4">モグモは「子どものごはんを考える時間を減らしたい」家庭に向いた冷凍幼児食です。口コミでは「食いつきが良い」「薄型で冷凍庫に入れやすい」という評価が多く、気になる点としては「量が足りないメニューがある」「変更締切が10日前と早い」が挙がっています。定期便は8食5,110円（1食639円）〜で、送料は関東で1,100円からです。</p>
+          <p className="text-sm leading-relaxed mb-4">モグモは「子どものごはんを考える時間を減らしたい」家庭に向いた冷凍幼児食です。口コミでは「食いつきが良い」「薄型で冷凍庫に入れやすい」という評価が多く、気になる点としては「量が足りないメニューがある」「変更締切が早い」（口コミの多くは旧締切の10日前の時期。2026年11月7日から7日前に延長）が挙がっています。定期便は8食5,110円（1食639円）〜で、送料は関東で1,100円からです。</p>
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p>
@@ -288,7 +288,7 @@ export default function MogumoKuchikomiPage() {
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>送料込みで1食約570〜780円（関東）</li><li>変更・解約の締切は10日前と早め</li><li>年長になると量が足りないメニューもある</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>送料込みで1食約570〜780円（関東）</li><li>変更・解約の締切は7日前（11/7に10日前から延長）</li><li>年長になると量が足りないメニューもある</li></ul>
             </div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・在庫は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
@@ -365,14 +365,14 @@ export default function MogumoKuchikomiPage() {
           rows={[
             ["回数の縛り・解約金", "通常の定期便はなし（「継続回数の制限や、解約金はございません」）"],
             ["例外", "がんばる家族応援コース・VIPコース等は所定回数まで解約不可"],
-            ["変更・解約の締切", "次回お届け予定日の10日前（過ぎると次々回から適用）"],
+            ["変更・解約の締切", "次回お届け予定日の7日前（過ぎると次々回から適用）。2026年11月7日以降の締切分から（以前は10日前）"],
             ["手続き", "マイページ →「お問い合わせチャット」（24時間受付）"],
             ["スキップ・休止", "スキップは1回ずつ（連続不可）・休止は最大3か月（過ぎると自動再開）"],
             ["初回注文", "注文後のキャンセル不可"],
             ["支払い", "クレジットカード・NP後払い（手数料277円）・楽天ペイ（新規はAmazon Pay・Paidy不可）"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 特定商取引法に基づく表記・利用規約・公式FAQ（2026年10月23日確認）</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 特定商取引法に基づく表記・利用規約・公式FAQ（2026年10月23日確認）。変更締切は公式お知らせ「商品変更・スキップの締め切りが3日延びます」（2026/11/02）で12月4日に再確認</p>
 
 
         <SectionHeading id="good-reviews">モグモの良い口コミ・評判（出典付き）</SectionHeading>
@@ -445,7 +445,7 @@ export default function MogumoKuchikomiPage() {
           <ul className="space-y-2 text-sm">
             <li>✗ 離乳食期（1歳半未満）の子ども向けを探している（手づかみ離乳食は<Link href="/articles/tedemogu-kuchikomi/" className="text-accent underline">TEDEMOGUの記事</Link>へ）</li>
             <li>✗ 1食の値段を家庭料理並みに抑えたい</li>
-            <li>✗ 予定が読めず、10日前までに変更を決めるのが難しい</li>
+            <li>✗ 予定が読めず、7日前までに変更を決めるのが難しい</li>
           </ul>
         </div>
         <p className="text-sm mb-6 leading-relaxed">
@@ -466,7 +466,7 @@ export default function MogumoKuchikomiPage() {
             モグモは、1歳6ヵ月〜6歳向けに<strong>管理栄養士が監修し、塩分と添加物に配慮した冷凍幼児食</strong>です。実食した家庭の記事では「食いつきが良い」「大人が食べてもおいしい」「冷凍庫に収めやすい」と評価されています。
           </p>
           <p>
-            注意したいのは、送料込みで1食約570〜780円（関東）という価格と、10日前という変更締切です。まずは8食か12食の通常の定期便で子どもの好みと量を確かめ、毎回使い切れるようなら送料無料の応援コースを検討する流れが無理のない始め方です。
+            注意したいのは、送料込みで1食約570〜780円（関東）という価格と、7日前（2026年11月7日〜・以前は10日前）という変更締切です。まずは8食か12食の通常の定期便で子どもの好みと量を確かめ、毎回使い切れるようなら送料無料の応援コースを検討する流れが無理のない始め方です。
           </p>
         </div>
 
