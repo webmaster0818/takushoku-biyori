@@ -5,7 +5,7 @@ import ServiceCapture from "@/components/ServiceCapture";
 const ARTICLE_TITLE =
   "筋肉食堂DELIはまずい？口コミ・評判と「しょっぱい・量が少ない」の声、料金を出典付きで検証【11月13日からお届け停止中】";
 const ARTICLE_DESCRIPTION =
-  "筋肉食堂DELIは2026年11月13日以降のお届けを一時停止中（再開未定・対象注文は全額返金と公式発表）。「まずい」の評判を出典付きの口コミで検証し、停止前の料金・送料、停止中の解約の連絡先、マッスルデリとの違いを解説します。";
+  "筋肉食堂DELIは2026年11月13日以降のお届けを一時停止中（年内再開は難しく2027年2月頃から順次再開を目指すと公式発表・対象注文は全額返金）。「まずい」の評判を出典付きの口コミで検証し、停止前の料金・送料、停止中の解約の連絡先、マッスルデリとの違いを解説します。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/kinnikushokudo-deli-kuchikomi/";
 
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-16T00:00:00+09:00",
+    modifiedTime: "2026-12-03T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -33,7 +33,7 @@ const faqData = [
   {
     question: "筋肉食堂DELIは今注文できる？",
     answer:
-      "2026年11月16日時点では、公式のお知らせ（2026年11月13日）で「11月13日以降の商品のお届けを一時停止」と発表されており、再開時期は未定です。11月13日以降にお届け予定だった注文は運営会社がキャンセルし全額返金、定期便はすべて一時停止中で、再開時は利用者の同意を確認してから再開すると案内されています（公式「お届け停止に関するよくあるご質問」）。",
+      "2026年11月16日時点では、公式のお知らせ（2026年11月13日）で「11月13日以降の商品のお届けを一時停止」と発表されています。公式の最新のお知らせ（2026年12月3日付）では「年内の再開は難しい見込み」で、2027年2月頃からの順次再開を目指すとしています（2026年12月3日確認）。11月13日以降にお届け予定だった注文は運営会社がキャンセルし全額返金、定期便はすべて一時停止中で、再開時は利用者の同意を確認してから再開すると案内されています（公式「お届け停止に関するよくあるご質問」）。",
   },
   {
     question: "筋肉食堂DELIはまずいって本当？",
@@ -356,7 +356,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-16T00:00:00+09:00",
+    dateModified: "2026-12-03T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -430,7 +430,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-11-16">更新: 2026年11月16日（公式のお届け停止のお知らせを確認）</time>
+            <time dateTime="2026-12-03">更新: 2026年12月3日（公式の再開見通しのお知らせを確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -449,7 +449,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
         <div className="border-2 border-red-300 bg-red-50 rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="font-bold text-base mb-2">筋肉食堂DELIは2026年11月13日からお届けを一時停止しています</p>
           <p className="mb-2">
-            公式のお知らせ（2026年11月13日）によると、製造体制の問題で<strong>11月13日以降の商品のお届けを一時停止</strong>し、対象の注文は運営会社がキャンセルして<strong>全額返金</strong>します。定期便はすべて一時停止中で、<strong>再開時期は未定</strong>です。再開する場合は利用者の意向を確認してから再開し、同意なく決済・お届けが行われることはないと案内されています。11月16日時点で公式のコース詳細ページ（ローカーボ・ベーシック・バルクアップ）は表示されません。
+            公式のお知らせ（2026年11月13日）によると、製造体制の問題で<strong>11月13日以降の商品のお届けを一時停止</strong>し、対象の注文は運営会社がキャンセルして<strong>全額返金</strong>します。定期便はすべて一時停止中で、現在はすべての注文の受付を停止しており、<strong>年内の再開は難しく、2027年2月頃からの順次再開を目指す</strong>と公式が12月3日に案内しています（2026年12月3日確認）。再開する場合は利用者の意向を確認してから再開し、同意なく決済・お届けが行われることはないと案内されています。11月16日時点で公式のコース詳細ページ（ローカーボ・ベーシック・バルクアップ）は表示されません。
           </p>
           <p className="mb-2">
             停止中に解約したい場合は、support-deli@kinnikushokudo.jp 宛に「解約希望・契約メールアドレス・契約コース」を送るよう案内されています（電話窓口は準備中）。今回の停止・キャンセルで継続回数の制約や違約金は発生しないとされています。
