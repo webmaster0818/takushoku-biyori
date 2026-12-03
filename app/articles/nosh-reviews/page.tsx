@@ -1181,6 +1181,7 @@ export default function NoshReviewsPage() {
             <li><Link href="/articles/oisix-vs-nosh/" className="text-accent hover:text-accent-dark transition-colors">オイシックス vs nosh(ナッシュ)比較｜ミールキットと冷凍弁当はどっちが向いている？</Link></li>
             <li><Link href="/articles/nosh-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">nosh（ナッシュ）の添加物（おかず79品の原材料表示を集計）</Link></li>
             <li><Link href="/articles/nosh-shoumi-kigen/" className="text-accent hover:text-accent-dark transition-colors">nosh（ナッシュ）の賞味期限（全102メニューの表示を確認）</Link></li>
+            <li><Link href="/articles/allergy-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">アレルギー対応の宅配弁当（12社の公式FAQで比較）</Link></li>
           </ul>
         </div>
 
