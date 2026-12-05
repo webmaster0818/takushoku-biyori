@@ -332,6 +332,8 @@ export default function KaigoshokuTakuhaiPage() {
             <li><Link href="/articles/watami-koureisha-menu/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の高齢者向けメニュー</Link></li>
             <li><Link href="/articles/haishoku-kaigo-hoken/" className="text-accent hover:text-accent-dark transition-colors">配食サービスと介護保険の関係</Link></li>
             <li><Link href="/articles/allergy-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">アレルギー対応の宅配弁当（12社の公式FAQで比較）</Link></li>
+            <li><Link href="/articles/benesse-ouchigohan/" className="text-accent hover:text-accent-dark transition-colors">ベネッセのおうちごはんの料金・コース・送料</Link></li>
+            <li><Link href="/articles/koureisha-tanpakushitsu/" className="text-accent hover:text-accent-dark transition-colors">高齢者のたんぱく質と宅配弁当</Link></li>
           </ul>
         </div>
 

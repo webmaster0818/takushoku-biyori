@@ -512,6 +512,7 @@ export default function WanmairuReviewsPage() {
             { href: "/articles/souryou-yasui-ranking/", label: "送料が安い宅配弁当ランキング" },
             { href: "/articles/koureisha-osusume/", label: "高齢者におすすめの宅配弁当" },
             { href: "/articles/takushoku-ryokin-hakusho/", label: "実質単価で比較する宅配弁当" },
+            { href: "/articles/reitou-bento-gift/", label: "冷凍弁当のギフト（のし・包装を3社で比較）" },
           ].map((link) => (
             <div key={link.href}><Link href={link.href} className="text-accent hover:text-accent-dark text-sm transition-colors">→ {link.label}</Link></div>
           ))}

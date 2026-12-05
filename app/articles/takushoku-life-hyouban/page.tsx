@@ -322,6 +322,7 @@ export default function TakushokuLifeHyoubanPage() {
             <li><Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">置き配に対応した宅配弁当</Link></li>
             <li><Link href="/articles/chikaku-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">近くの宅配弁当の探し方</Link></li>
             <li><Link href="/articles/haishoku-kaigo-hoken/" className="text-accent hover:text-accent-dark transition-colors">配食サービスと介護保険の関係</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent hover:text-accent-dark transition-colors">札幌市の高齢者向け宅配弁当（宅食ライフ2店舗の配達エリア）</Link></li>
           </ul>
         </div>
 

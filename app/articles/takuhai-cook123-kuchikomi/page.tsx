@@ -535,6 +535,8 @@ export default function Page() {
           <li>・<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅配弁当の料金白書（送料込みで比較）</Link></li>
           <li>・<Link href="/articles/kenko-chokkyubin-kuchikomi/" className="text-accent underline">健康直球便（同じ本部が楽天市場で販売する冷凍弁当）</Link></li>
           <li>・<Link href="/articles/allergy-taiou-takuhai-bento/" className="text-accent underline">アレルギー対応の宅配弁当（12社の公式FAQで比較）</Link></li>
+          <li>・<Link href="/articles/koureisha-takuhai-bento-kyoto/" className="text-accent underline">京都市の高齢者向け宅配弁当（11区の配達エリア）</Link></li>
+          <li>・<Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent underline">札幌市の高齢者向け宅配弁当（10区の配達エリア）</Link></li>
         </ul>
       </article>
     </>

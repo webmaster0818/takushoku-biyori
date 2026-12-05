@@ -728,6 +728,9 @@ export default function KoureishaOsusumePage() {
             <li><Link href="/articles/takuhai-cook123-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">宅配クック123の料金・配達料・安否確認｜1食から頼める高齢者向け宅配弁当</Link></li>
             <li><Link href="/articles/lifedeli-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">ライフデリの口コミ・評判｜43都道府県の普通食の価格と治療食の料金</Link></li>
             <li><Link href="/articles/kenko-chokkyubin-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">健康直球便の口コミ・評判（6種類の調整食の冷凍弁当）</Link></li>
+            <li><Link href="/articles/koureisha-tanpakushitsu/" className="text-accent hover:text-accent-dark transition-colors">高齢者のたんぱく質は1日何g？（食事摂取基準2025と宅配弁当の公表値）</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-kyoto/" className="text-accent hover:text-accent-dark transition-colors">京都市の高齢者向け宅配弁当（11区の配達エリア）</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent hover:text-accent-dark transition-colors">札幌市の高齢者向け宅配弁当（10区の配達エリア）</Link></li>
           </ul>
         </div>
       
