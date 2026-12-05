@@ -537,6 +537,7 @@ export default function Page() {
           <li>・<Link href="/articles/allergy-taiou-takuhai-bento/" className="text-accent underline">アレルギー対応の宅配弁当（12社の公式FAQで比較）</Link></li>
           <li>・<Link href="/articles/koureisha-takuhai-bento-kyoto/" className="text-accent underline">京都市の高齢者向け宅配弁当（11区の配達エリア）</Link></li>
           <li>・<Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent underline">札幌市の高齢者向け宅配弁当（10区の配達エリア）</Link></li>
+          <li>・<Link href="/articles/koureisha-takuhai-bento-nagoya/" className="text-accent underline">名古屋市の高齢者向け宅配弁当（16区の配達エリア）</Link></li>
         </ul>
       </article>
     </>

@@ -111,5 +111,6 @@ ARTICLE = {
         ("/articles/takushoku-life-hyouban/", "宅食ライフの評判"),
         ("/articles/souryou-yasui-ranking/", "送料が安い宅配弁当"),
         ("/articles/koureisha-takuhai-bento-kyoto/", "京都市の高齢者向け宅配弁当"),
+        ("/articles/koureisha-takuhai-bento-nagoya/", "名古屋市の高齢者向け宅配弁当"),
     ],
 }

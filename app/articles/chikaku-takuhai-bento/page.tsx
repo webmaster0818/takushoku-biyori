@@ -280,6 +280,7 @@ export default function ChikakuTakuhaiBentoPage() {
             <li><Link href="/articles/takushoku-towa/" className="text-accent hover:text-accent-dark transition-colors">宅食とは</Link></li>
             <li><Link href="/articles/koureisha-takuhai-bento-kyoto/" className="text-accent hover:text-accent-dark transition-colors">京都市の高齢者向け宅配弁当</Link></li>
             <li><Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent hover:text-accent-dark transition-colors">札幌市の高齢者向け宅配弁当</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-nagoya/" className="text-accent hover:text-accent-dark transition-colors">名古屋市の高齢者向け宅配弁当</Link></li>
           </ul>
         </div>
 

@@ -731,6 +731,8 @@ export default function KoureishaOsusumePage() {
             <li><Link href="/articles/koureisha-tanpakushitsu/" className="text-accent hover:text-accent-dark transition-colors">高齢者のたんぱく質は1日何g？（食事摂取基準2025と宅配弁当の公表値）</Link></li>
             <li><Link href="/articles/koureisha-takuhai-bento-kyoto/" className="text-accent hover:text-accent-dark transition-colors">京都市の高齢者向け宅配弁当（11区の配達エリア）</Link></li>
             <li><Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent hover:text-accent-dark transition-colors">札幌市の高齢者向け宅配弁当（10区の配達エリア）</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-nagoya/" className="text-accent hover:text-accent-dark transition-colors">名古屋市の高齢者向け宅配弁当（16区の配達エリア）</Link></li>
+            <li><Link href="/articles/koureisha-shokujiryou/" className="text-accent hover:text-accent-dark transition-colors">高齢者の食事量の目安（食事摂取基準2025と宅配弁当の1食の量）</Link></li>
           </ul>
         </div>
       

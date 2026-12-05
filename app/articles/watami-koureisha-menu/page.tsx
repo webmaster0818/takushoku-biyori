@@ -306,6 +306,8 @@ export default function WatamiKoureishaMenuPage() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/articles/watami-reviews/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の口コミ・評判</Link></li>
             <li><Link href="/articles/watami-takushoku-otameshi/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食のお試し</Link></li>
+            <li><Link href="/articles/koureisha-shokujiryou/" className="text-accent hover:text-accent-dark transition-colors">高齢者の食事量と宅配弁当（まごころシリーズ6商品の1食の量）</Link></li>
+            <li><Link href="/articles/koureisha-takuhai-bento-nagoya/" className="text-accent hover:text-accent-dark transition-colors">名古屋市の高齢者向け宅配弁当（ワタミの宅食の担当営業所）</Link></li>
             <li><Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark transition-colors">高齢者向け宅配弁当の比較</Link></li>
             <li><Link href="/articles/kaigoshoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">介護食の宅配</Link></li>
             <li><Link href="/articles/genenshoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">減塩食の宅配</Link></li>

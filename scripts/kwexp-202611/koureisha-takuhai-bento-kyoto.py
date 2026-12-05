@@ -122,5 +122,6 @@ ARTICLE = {
         ("/articles/takuhai-cook123-kuchikomi/", "宅配クック123の口コミ・評判"),
         ("/articles/haishoku-kaigo-hoken/", "配食サービスと介護保険"),
         ("/articles/koureisha-takuhai-bento-sapporo/", "札幌市の高齢者向け宅配弁当"),
+        ("/articles/koureisha-takuhai-bento-nagoya/", "名古屋市の高齢者向け宅配弁当"),
     ],
 }
