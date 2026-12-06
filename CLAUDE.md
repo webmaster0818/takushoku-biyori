@@ -962,3 +962,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - skip: 配食のふれ愛 口コミ（公式 h-fureai.com「各価格は店舗によって異なります」＝TANAOROSHI 12/5 の条件で作らない）。queue 空欄 0（seniorlunchbox・delivery-nav の作れる語0）
 - 導線: koureisha-osusume→名古屋・食事量、chikaku・cook123・京都・札幌→名古屋、kaigoshoku・watami-koureisha-menu→食事量（watami は名古屋も）、mogumo・tedemogu→カインデスト、nosh-osusume-menu・reitou-bento-mazui→飽きる（[no-lastmod] c5b86a6。京都・札幌は scripts の related に追加して再生成）
 - sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規4本のみ 12-06（/articles/ は既に 12-06）
+
+### 2026-12-06 朝ルーチン: yushoku-net-kuchikomi（ブランド頁で確認日最古 10/11）を公式で再照合 → 全項目一致・確認日を 12/6 に（source 3619bcd / deploy d5bf1143d・precheck 145頁 全項目OK（[16] 参考2件のみ）・計測リンク html 651件 md5 作業前 deploy と一致）
+- ⚠️ you-shoku.net は 12/6 時点で curl（既定 UA）に対し全ページ 404（robots.txt・sitemap.xml だけ 200）。偽 UA は使わず、ヘッドレス Chrome（--headless=new・--dump-dom）で描画した DOM で確認した。WebFetch も 404
+- 公式 12/6: トップ（シンプルミール 3食 1,350円・初回 675円〔税込〕・販売期間表示・「当日朝5時までのご注文は当日配送無料（一部地域を除く）」・配送エリア一覧＝埼玉・千葉・東京・大阪・奈良・兵庫・徳島〔他県はコメントアウト〕・販売会社8社）／/lpo32rakuraku/（画像 alt「初めての方限定、初回10セットまで半額」）／/profile/step.aspx（サービスエリア7都府県・支払いはクレジットカードのみ・キャンセルはお届け当日午前5時までWebのみ・送料無料〔東京23区の一部で110円〕・時間指定不可・手渡し/宅配BOX/玄関前・再配達なし）／商品ページ DEV12017（「翌日以降の配送となります」）＝記事の値はすべて一致・訂正なし
+- 確認日 10/11・10/12・10/24 → 12/6（FAQ・導入文・表の出典注記3・配達エリア見出し）、title【2026年12月最新】・description【2026年12月更新】・modifiedTime/dateModified 12-06。sitemap は本頁のみ 12-06（build 由来の他の変更は作業前の値に戻した）
+- 点検 trust-audit 12/6（C3 5件）を本番原文で照合: 1shoku-200yen-dai・mogumo-kuchikomi・takuhai-vs-conveni・magokoro-care-reviews の「監修: 宅食びより編集部」は判断待ち・不変／magokoro「編集部の見解」（初回お試し）は楽天レビューの声を受けた当サイトの整理で体験の主張なし＝誤検知／/author/「編集部の実食体験ではありません」（否定文）＝誤検知。変更なし
