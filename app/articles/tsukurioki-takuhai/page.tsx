@@ -302,6 +302,7 @@ export default function TsukuriokiTakuhaiPage() {
             <li><Link href="/articles/kyoudoki-yushoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">共働き世帯の平日夕食に宅配弁当を使う</Link></li>
             <li><Link href="/articles/mutenka-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">無添加の宅配弁当</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書</Link></li>
+            <li><Link href="/articles/meal-select/" className="text-accent hover:text-accent-dark transition-colors">ミールセレクト（名店のお惣菜の定期宅配）の料金・配送エリア</Link></li>
           </ul>
         </div>
 

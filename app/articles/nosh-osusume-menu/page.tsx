@@ -501,6 +501,7 @@ export default function NoshOsusumeMenuPage() {
             <li><Link href="/articles/muscle-deli-nosh-hikaku/" className="text-accent hover:text-accent-dark transition-colors">マッスルデリとナッシュの比較</Link></li>
             <li><Link href="/articles/mitsuboshi-osusume-menu/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームのおすすめメニュー</Link></li>
             <li><Link href="/articles/nosh-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">nosh（ナッシュ）の添加物（おかず79品の原材料表示を集計）</Link></li>
+            <li><Link href="/articles/kenko-gochisoubin/" className="text-accent hover:text-accent-dark transition-colors">健康ごちそう便 by ナッシュの料金・送料・メニュー</Link></li>
           </ul>
         </div>
 

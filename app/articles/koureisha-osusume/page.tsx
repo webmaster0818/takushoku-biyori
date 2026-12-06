@@ -733,6 +733,7 @@ export default function KoureishaOsusumePage() {
             <li><Link href="/articles/koureisha-takuhai-bento-sapporo/" className="text-accent hover:text-accent-dark transition-colors">札幌市の高齢者向け宅配弁当（10区の配達エリア）</Link></li>
             <li><Link href="/articles/koureisha-takuhai-bento-nagoya/" className="text-accent hover:text-accent-dark transition-colors">名古屋市の高齢者向け宅配弁当（16区の配達エリア）</Link></li>
             <li><Link href="/articles/koureisha-shokujiryou/" className="text-accent hover:text-accent-dark transition-colors">高齢者の食事量の目安（食事摂取基準2025と宅配弁当の1食の量）</Link></li>
+            <li><Link href="/articles/kenko-gochisoubin/" className="text-accent hover:text-accent-dark transition-colors">健康ごちそう便 by ナッシュ（ごはん付き・塩分2.5g以下）</Link></li>
           </ul>
         </div>
       

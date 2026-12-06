@@ -334,6 +334,7 @@ export default function GreenSpoonSmoothiePage() {
             <li><Link href="/articles/reitou-soup-takuhai/" className="text-accent hover:text-accent-dark transition-colors">冷凍スープの宅配の比較</Link></li>
             <li><Link href="/articles/mutenka-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">無添加の宅配弁当の比較</Link></li>
             <li><Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark transition-colors">宅食料金白書｜各社の料金・送料・1食単価</Link></li>
+            <li><Link href="/articles/green-spoon-chugokusan/" className="text-accent hover:text-accent-dark transition-colors">GREEN SPOONは中国産？全128商品の原材料表示の集計</Link></li>
           </ul>
         </div>
 

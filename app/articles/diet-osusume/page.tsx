@@ -918,6 +918,7 @@ export default function DietOsusumePage() {
               </Link>
             </li>
             <li><Link href="/articles/dietician-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">ダイエティシャン(Dietician)の口コミ・評判と販売終了後の代替サービス</Link></li>
+            <li><Link href="/articles/your-meal/" className="text-accent hover:text-accent-dark transition-colors">YOUR MEAL（ユアミール）の料金・送料・定期の条件</Link></li>
           </ul>
         </div>
       

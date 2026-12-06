@@ -988,6 +988,8 @@ export default function GreenSpoonKuchikomiPage() {
             <li><Link href="/articles/green-spoon-kaiyaku/" className="text-accent hover:text-accent-dark transition-colors">GREEN SPOONの解約方法と締切</Link></li>
             <li><Link href="/articles/green-spoon-smoothie/" className="text-accent hover:text-accent-dark transition-colors">GREEN SPOONのスムージー全13種のカロリーと料金</Link></li>
             <li><Link href="/articles/reitou-soup-takuhai/" className="text-accent hover:text-accent-dark transition-colors">冷凍スープの宅配の比較（GREEN SPOONのスープ18品の栄養成分）</Link></li>
+            <li><Link href="/articles/green-spoon-chugokusan/" className="text-accent hover:text-accent-dark transition-colors">GREEN SPOONは中国産？全128商品の原材料表示の集計</Link></li>
+            <li><Link href="/articles/green-spoon-osusume-menu/" className="text-accent hover:text-accent-dark transition-colors">GREEN SPOONのおすすめメニュー（栄養成分で目的別に整理）</Link></li>
             <li>
               <Link href="/articles/nosh-reviews/" className="text-accent hover:text-accent-dark transition-colors">
                 nosh(ナッシュ)の口コミ・評判は？まずいって本当？
