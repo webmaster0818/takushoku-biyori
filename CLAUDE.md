@@ -972,3 +972,6 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 ### 2026-12-06 20時 kwexp（自サイト GSC 由来の gsc-queue 初回）: 新規0本（ビルド・deploy なし）
 - gsc-queue 1語「宅配 食 ミール タイム」（90日 35回・15.6位）＝既存 /articles/mealtime-kuchikomi/ がサービス概要・定期便の料金・送料・注文方法とカタログで答えている → skip（成長ルーチンの title 即答へ）
 - 競合 queue.csv は空欄0（次の競合の採用・追記は別のサブエージェント。この回は queue.csv を触っていない）。ベネッセ割引表記の件は既存ページを触っていない
+
+### 2026-12-07 0:00 受け皿強化: tedemogu-kuchikomi は変更なし（公式 403）
+- 反映予定日 12/7 だったが、公式 shop.eatbyhand.co.jp が 12/7 0:0x も 403（Cloudflare「Verifying your connection...」・robots.txt も 403）。回避せず1回だけ。公式照合ができないため、差分（growth/ukezara-serp/2026-12-05/writeout.md：送料込み1個あたり・全種セット割引価格・クーポン一覧〔レビュー投稿 500円/5% の食い違い・メルマガ10%〕・おやきのアレルゲン・発送日数・公式レビュー評価・パサつき/薄味・FAQ）はすべて未反映。title/h1【2026年10月】・dateModified 10-23 も据え置き（確認日を進められないため）。ビルド・deploy なし
