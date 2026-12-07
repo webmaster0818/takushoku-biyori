@@ -3,9 +3,9 @@ import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
 const ARTICLE_TITLE =
-  "ヨシケイの口コミ・評判｜弁当はまずい？冷凍弁当シンプルミールとミールキットの料金・新コースを公式で確認【2026年10月最新】";
+  "ヨシケイの口コミ・評判｜弁当はまずい？冷凍弁当シンプルミールとミールキットの料金・新コースを公式で確認【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "ヨシケイの弁当はまずい？冷凍弁当シンプルミール・ミールキットの口コミを出典付きで整理します。量が少ない・薄味などの声と公式の対策、2025年9月の新コース（Smile & table）の料金、お試し5days、配達条件を公式で確認しています。【2026年10月更新】";
+  "ヨシケイの弁当はまずい？冷凍弁当・ミールキットの口コミを出典付きで整理。お試し5daysの2〜4人用価格、置き配・あんしんBOX、1日単位の注文、申込みの流れを公式で確認しています。【2026年12月更新】";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/yoshikei-reviews/";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-21T00:00:00+09:00",
-    modifiedTime: "2026-11-28T00:00:00+09:00",
+    modifiedTime: "2026-12-08T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -45,7 +45,22 @@ const faqData = [
   {
     question: "ヨシケイは毎日注文しないとダメ？締切は？",
     answer:
-      "いいえ。公式FAQでは「１日単位でご注文頂けるメニューと１週間おまかせのメニュー」があるとされ、ヨシケイ東京は「週１日からでもご注文可能」です。注文の締切は地域の会社で異なり、ヨシケイ東京は基本的に前週の水曜17時です。夕食ネットのシンプルミールはお届け当日の朝5時が締切です。",
+      "いいえ。公式FAQでは「１日単位でご注文頂けるメニューと１週間おまかせのメニュー」があるとされ、ヨシケイ東京は「週１日からでもご注文可能」です。注文の締切は地域の会社で異なり、ヨシケイ東京は基本的に前週の水曜17時です。夕食ネットのシンプルミールはお届け当日の朝5時が締切です。配達は月〜金の毎日で、ヨシケイの休業日（土曜など）の分は前日にまとめて届きます（公式FAQ）。",
+  },
+  {
+    question: "留守がちでも受け取れる？置き配はできる？",
+    answer:
+      "できます。公式は「直接のお受け取りだけでなく、クールBOXでの置き配も可能」とし、希望すれば鍵付きの「あんしんBOX」を貸し出しています（設置場所は利用開始時に担当者と相談）。配達は午前10時〜午後5時頃の順次で、配達ルートの都合上、基本的に時間指定はできません。毎日ほぼ同じ時間帯に届き、おおよその時間は事前に知らせてもらえます（2026年12月8日・公式確認）。",
+  },
+  {
+    question: "調味料も届く？",
+    answer:
+      "すべては届きません。公式FAQによると、しょうゆ・みそ・鶏がらスープの素などの調味料（レシピの材料欄で赤文字の記載）は家庭で用意します。ミールキットを始める前に、基本の調味料がそろっているか確認しておくと安心です（2026年12月8日・公式確認）。",
+  },
+  {
+    question: "お試し5daysのあとに勧誘される？",
+    answer:
+      "勧誘の有無や頻度について、公式サイトに記載はありません。公式のお試しページには「申込完了後、スタッフよりメール・お電話にて連絡することがございます」とあり、お試し後に自動で定期購入にはなりません（「定期縛りもなく」）。当サイトが読んだ個人の体験記（note・2026年7月更新）には、お試しのあと勧誘はなかったという記述がありますが、1人の体験で、地域の会社によって対応が違う可能性があります（公式の記載は2026年12月8日確認）。",
   },
   {
     question: "ヨシケイの配達料・支払い方法は？",
@@ -86,6 +101,7 @@ function TableOfContents() {
     { id: "bad-reviews", label: "悪い口コミ・評判" },
     { id: "mazui", label: "ヨシケイの弁当は「まずい」？言われる理由と対策" },
     { id: "price", label: "料金・送料を解説" },
+    { id: "flow", label: "お試し5daysの申込みの流れ" },
     { id: "merits", label: "メリット5つ" },
     { id: "demerits", label: "デメリット4つ" },
     { id: "recommend", label: "おすすめな人・おすすめしない人" },
@@ -133,7 +149,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 export default function YoshikeiReviewsPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2026-11-28T00:00:00+09:00",
+    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2026-12-08T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -160,13 +176,13 @@ export default function YoshikeiReviewsPage() {
           <div className="flex items-center gap-3 mb-4"><span className="inline-block bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">口コミ・評判</span><span className="text-[10px] text-gray-400">PR掲載も含みます</span></div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2026-11-28">更新: 2026年11月28日（料金・お試しを公式で再確認）</time><span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
+            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2026-12-08">更新: 2026年12月8日（お試しの人数別価格・置き配・申込みの流れを公式で確認）</time><span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
         </div>{/* /subhead */}
         {/* 料金早見表（h1直下・2026-11-28 公式で確認） */}
         <section className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
-          <p className="font-bold text-base mb-3">ヨシケイの料金早見表（2人用5日分・2026年11月28日 公式で確認）</p>
+          <p className="font-bold text-base mb-3">ヨシケイの料金早見表（2人用5日分・2026年12月8日 公式で確認）</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -200,34 +216,70 @@ export default function YoshikeiReviewsPage() {
             </table>
           </div>
           <ul className="text-sm leading-relaxed list-disc list-inside space-y-1 mb-3">
-            <li>配達料・入会金・年会費はかかりません。定期の縛りもありません</li>
+            <li>配達料・入会金・年会費はかかりません。定期の縛りもありません。お試し5daysはヨシケイを初めて使う人限定です</li>
             <li>お試しの1食（税込）はコースにより約280〜670円で、週により金額が前後します。申込みは配達日の前週水曜日17:00までです</li>
             <li>ヨシケイ東京には「スマイリークイック」（スマイリーミールと同じレシピをカット野菜で届けるコース・2人用7,130円）もあり、同社のお試しはスマイリークイックとカットミールの2コース（初回限定・通常価格より50%OFF）です</li>
             <li>料金・コースは地域のヨシケイごとに異なります。お住まいの地域の価格は公式サイトでご確認ください</li>
           </ul>
           <p className="text-xs text-warm-gray">
-            ※出典: <a href="https://yoshikei-tokyo.co.jp/service.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 サービス概要</a>（通常価格目安）、<a href="https://yoshikei-dvlp.co.jp/shishoku/smileandtable-a/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ開発 お試し5days</a>・<a href="https://yoshikei-dvlp.co.jp/shishoku/" target="_blank" rel="noopener noreferrer nofollow" className="underline">お試しトップ</a>（お試し価格・締切）。いずれも2026年11月28日確認。ヨシケイ東京の通常価格目安のページには税込・税抜の表記がありません。
+            ※出典: <a href="https://yoshikei-tokyo.co.jp/service.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 サービス概要</a>（通常価格目安）、<a href="https://yoshikei-dvlp.co.jp/shishoku/smileandtable-a/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ開発 お試し5days</a>・<a href="https://yoshikei-dvlp.co.jp/shishoku/" target="_blank" rel="noopener noreferrer nofollow" className="underline">お試しトップ</a>（お試し価格・締切）。いずれも2026年12月8日確認。ヨシケイ東京の通常価格目安のページには税込・税抜の表記がありません。<strong>「通常価格目安」はヨシケイ東京、「お試し5days」はヨシケイ開発（本部）のページの値で、出典が別です。</strong>本部のお試しページにも「通常価格 程度」が載っていますが、ヨシケイ東京の目安とは少し違います（例: ファンミール 本部9,000円程度／東京 約9,200円）。割引率は本部ページの表記です。
+          </p>
+          <p className="font-bold text-sm mt-5 mb-2">お試し5days の人数別価格（5日分の合計・税込・程度）</p>
+          <div className="table-wrapper mb-2">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-accent/10">
+                  <th className="border border-warm-border px-3 py-2 text-left whitespace-nowrap">コース</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">1人用</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">2人用</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">3人用</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">4人用</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["スマイリーミール", "—", "3,450円", "4,350円", "5,500円"],
+                  ["スタンダードミール", "—", "3,700円", "4,650円", "5,950円"],
+                  ["バランスミール", "—", "3,450円", "4,350円", "5,500円"],
+                  ["カットミール", "—", "3,750円", "4,800円", "6,150円"],
+                  ["クイックダイニング", "—", "3,600円", "4,450円", "—"],
+                  ["ファンミール", "—", "6,300円", "7,840円", "10,010円"],
+                  ["タイムリーミール", "3,290円", "6,160円", "8,470円", "—"],
+                ].map((r) => (
+                  <tr key={r[0]}>
+                    <td className="border border-warm-border px-3 py-2 whitespace-nowrap">{r[0]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[1]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[2]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[3]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[4]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray">
+            ※「—」は本部のお試しページにその人数の設定がないものです。公式は「お住まいの地域・ご注文週によって価格が異なる場合がございます。申込画面にて金額をご確認ください」としています。出典: <a href="https://yoshikei-dvlp.co.jp/shishoku/smileandtable-a/" target="_blank" rel="noopener noreferrer nofollow" className="underline">お試し5days（時短メニュー）</a>・<a href="https://yoshikei-dvlp.co.jp/shishoku/smileandtable-b/" target="_blank" rel="noopener noreferrer nofollow" className="underline">お試し5days（手作りメニュー）</a>（2026年12月8日確認）。
           </p>
         </section>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="mb-3">「ヨシケイの弁当はまずい？」「冷凍弁当の口コミは？」「評判はどう？」——ヨシケイは1975年創業（2025年に50周年）の食材宅配で、公式によると全国64社・292営業所（2026年4月現在）で約50万世帯に届けています。主力はミールキット（食材＋レシピ）ですが、レンジで温めるだけの<strong>冷凍弁当「シンプルミール」「ベジミール」</strong>もあります。</p>
           <p className="mb-3">この記事では、<strong>オリコン・App Store・第三者メディアの実食レビューを出典付きで整理</strong>し、「まずい」と言われる理由と公式の対策をまとめました。当サイトは実食をしておらず、味の評価はすべて出典付きの第三者レビューです。</p>
-          <p>あわせて、<strong>2025年9月のメニュー全面リニューアル（Smile &amp; table）後のコースと料金</strong>、お試し5days、配達・支払いの条件を2026年10月16日に公式サイトで確認しました。</p>
+          <p>あわせて、<strong>2025年9月のメニュー全面リニューアル（Smile &amp; table）後のコースと料金</strong>、お試し5days、配達・支払いの条件を2026年10月16日に公式サイトで確認しました。お試し5daysの人数別価格・置き配・申込みの流れは2026年12月8日に公式で再確認しています。</p>
         </div>
 
         {/* 結論ボックス（ファーストビュー） */}
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">ヨシケイが向いている方</p>
-          <p className="text-sm leading-relaxed mb-4">ヨシケイは、<strong>「配達料をかけずに、献立と買い物の手間を減らしたい人」</strong>に向いたサービスです。口コミでは「献立を考えなくてよい」「食材の無駄が減った」という声が多く、味は「無難においしい」という評価が中心です。冷凍弁当のシンプルミールは1食430円前後と手頃な一方、<strong>「量が少ない」という声が最も多い不満</strong>です。料金・支払い方法・締切は地域の会社ごとに違います。</p>
+          <p className="text-sm leading-relaxed mb-4">ヨシケイは、<strong>「配達料をかけずに、献立と買い物の手間を減らしたい人」</strong>に向いたサービスです。口コミでは「献立を考えなくてよい」「食材の無駄が減った」という声が多く、味は「無難においしい」という評価が中心です。冷凍弁当のシンプルミールは1食430円前後（ヨシケイ東京。本部の案内は約450円）と手頃な一方、<strong>「量が少ない」という声が最も多い不満</strong>です。料金・支払い方法・締切は地域の会社ごとに違います。</p>
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>献立・買い物の手間が減る</li><li>配達料・入会金が無料</li><li>冷凍弁当は1食430円前後と手頃</li><li>お試し5daysは約30〜50%OFF・定期縛りなし</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>献立・買い物の手間が減る</li><li>配達料・入会金が無料</li><li>冷凍弁当は1食430〜450円程度と手頃（地域で違う）</li><li>お試し5daysは約30〜50%OFF・定期縛りなし</li></ul>
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>量が少ないという声が多い</li><li>時間指定・再配達はできない地域が多い</li><li>ミールキットは自分で調理が必要</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>量が少ないという声が多い</li><li>配達時間は選べない（不在時は置き配・あんしんBOX）</li><li>ミールキットは自分で調理が必要</li></ul>
             </div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・キャンペーンは地域・注文週により変わります。最新の正確な金額は公式サイトでご確認ください。</p>
@@ -247,14 +299,15 @@ export default function YoshikeiReviewsPage() {
             ["運営", "ヨシケイ開発株式会社（本部）＋全国64社のフランチャイズ・292営業所（2026年4月現在）"],
             ["創業", "1975年（ヨシケイグループ。2025年に50周年）"],
             ["サービス内容", "ミールキット（食材＋レシピ）・調理済みメニュー・冷凍弁当"],
-            ["配送方法", "スマイルスタッフが配達（クールBOX・鍵付きのあんしんBOXの貸し出しあり）。配達は午前10時〜午後5時頃に順次"],
-            ["時間指定・再配達", "基本的に不可（ヨシケイ東京は「時間指定・再配達は行っておりません」）"],
+            ["配送方法", "スマイルスタッフが月〜金の毎日、クールBOX（発泡材）に保冷剤と入れて配達。午前10時〜午後5時頃に順次で、毎日ほぼ同じ時間帯"],
+            ["不在時の受け取り", "直接の受け取りのほか、クールBOXでの置き配が可能。希望すれば鍵付きのあんしんBOXを貸し出し（設置場所は利用開始時に相談）"],
+            ["時間指定・再配達", "基本的に不可（本部のお試しページは「配達ルートの都合上、基本的に時間指定はご遠慮いただいております」、ヨシケイ東京は「時間指定・再配達は行っておりません」とし、玄関前など指定場所に届ける）"],
             ["配達料・入会金", "無料（夕食ネットは東京23区の一部で送料110円の場合あり）"],
             ["注文方法", "ネット・電話・FAXなど（ヨシケイ東京はスマホアプリ・OCR注文用紙も）"],
             ["支払い方法", "地域の会社ごとに異なる（例: ヨシケイ東京は口座振替かヨシケイNICOSカードのみ、ヨシケイ埼玉は現金不可）"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://corporate.yoshikei-dvlp.co.jp/corporate/company/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ開発 会社概要</a>・<a href="https://yoshikei-dvlp.co.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ公式FAQ</a>・<a href="https://yoshikei-tokyo.co.jp/faq.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 よくある質問</a>・<a href="https://yoshikei-sai.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ埼玉 FAQ</a>（2026年10月16日確認）</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://corporate.yoshikei-dvlp.co.jp/corporate/company/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ開発 会社概要</a>・<a href="https://yoshikei-dvlp.co.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ公式FAQ</a>・<a href="https://yoshikei-tokyo.co.jp/faq.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 よくある質問</a>・<a href="https://yoshikei-sai.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ埼玉 FAQ</a>（2026年10月16日確認）。配送方法・不在時の受け取り・時間指定は、<a href="https://yoshikei-dvlp.co.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ公式FAQ</a>・<a href="https://yoshikei-dvlp.co.jp/shishoku/" target="_blank" rel="noopener noreferrer nofollow" className="underline">お試し5days</a>・<a href="https://yoshikei-tokyo.co.jp/faq.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 よくある質問</a>で2026年12月8日に再確認しました。</p>
 
         <SectionHeading id="courses">現在のコースと料金（2025年9月リニューアル後）</SectionHeading>
         <p className="text-sm mb-4 leading-relaxed">ヨシケイは<strong>2025年9月29日号でメニューを全面リニューアル</strong>し、メニューブック名を「すまいるごはん」から「Smile &amp; table（スマイルテーブル）」に変えました。以前の記事や口コミに出てくる「プチママ」「定番」は現在の公式メニュー紹介になく、Lovyuのバリエーションダイニングも2026年9月28日号で販売を終了しています。下の表は、ヨシケイ東京の公式サイトに載っている通常価格の目安です（地域・注文週で変わります）。</p>
@@ -340,7 +393,24 @@ export default function YoshikeiReviewsPage() {
             ["カットミール", "約7,460円", "約29,840円"],
           ]}
         />
-        <p className="text-sm mb-6 leading-relaxed">ヨシケイ東京は3人用・4人用の価格も公開しています（例: スマイリーミール3人用8,610円・4人用11,000円）。配達料はかからないため、上記がそのまま食材の費用になります。初めての方はお試し5days（1食約280〜670円）で始められます。冷凍宅配弁当を含む18社の送料込み実質単価は、編集部が公式サイトを一次調査した<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline">宅食料金白書2026</Link>で比較できます。</p>
+        <p className="text-sm mb-6 leading-relaxed">ヨシケイ東京は3人用・4人用の価格も公開しています（例: スマイリーミール3人用8,610円・4人用11,000円。2026年12月8日再確認）。お試し5daysの3人用・4人用は、上の早見表の人数別価格をご覧ください。配達料はかからないため、上記がそのまま食材の費用になります。初めての方はお試し5days（1食約280〜670円）で始められます。冷凍宅配弁当を含む18社の送料込み実質単価は、編集部が公式サイトを一次調査した<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline">宅食料金白書2026</Link>で比較できます。</p>
+
+        <SectionHeading id="flow">お試し5daysの申込みの流れ</SectionHeading>
+        <ol className="space-y-3 mb-4 text-sm">
+          {[
+            { step: "1. お届け地域を確認する", text: "ヨシケイは地域の会社が配達します。配達エリアは郵便番号で判別され、地域によっては配達できない場合や、販売していないコースがあります。" },
+            { step: "2. コースを1つ選ぶ", text: "お試しで選べるのは1コースです。時短メニュー（カット・ファン・タイムリー・クイックダイニング）と手作りメニュー（スマイリー・スタンダード・バランス）から選びます。" },
+            { step: "3. お届けの週と人数を選び、申込みフォームに入力する", text: "メニューは毎週日替わりです。好みのメニュー週と人数（コースにより1〜4人用）を選んでフォームに入力すれば申込み完了です。申込み後、スタッフからメール・電話で連絡が来ることがあります。キャンセルは配達日の前週の水曜17:00までです（週により異なる場合あり）。" },
+            { step: "4. 月〜金の5日間、毎日届く", text: "スマイルスタッフが夕食の食材をクールBOXで届けます。留守でも置き配ができ、希望すれば鍵付きのあんしんBOXを借りられます。" },
+          ].map((item) => (
+            <li key={item.step} className="bg-cream rounded-lg p-4">
+              <p className="font-bold mb-1">{item.step}</p>
+              <p className="text-foreground/80 leading-relaxed">{item.text}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="text-sm mb-2 leading-relaxed">お試し5daysはヨシケイを初めて使う人限定で、地域によっては別のキャンペーンを行っている場合があります。お試しの前にメニューを見たい場合は、メニューブックを無料で取り寄せられます（公式FAQ）。調味料（しょうゆ・みそ等）は家庭で用意します。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://yoshikei-dvlp.co.jp/shishoku/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ開発 お試し5days（お申込みの流れ・お申込みの前にご確認ください）</a>・<a href="https://yoshikei-dvlp.co.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ公式FAQ</a>（2026年12月8日確認）</p>
 
         <SectionHeading id="merits">メリット5つ</SectionHeading>
         <div className="space-y-3 mb-6">
@@ -349,7 +419,7 @@ export default function YoshikeiReviewsPage() {
             { title: "献立を考える手間が減る", text: "メニューブックから選ぶだけです。メニューは管理栄養士20名を含む29名の栄養士が、栄養バランスや季節感、ボリュームを考えて作っています（公式）。" },
             { title: "食材の無駄が出にくい", text: "その日使う分だけ届くため、「食材のロスがなくなった」（オリコン利用者コメント）という声があります。" },
             { title: "お試しが割安で定期縛りなし", text: "お試し5daysは1食約280〜670円です（コースにより約30〜50%OFF）。公式は「定期縛りもなく」としています。夕食ネットのシンプルミールは初回10セットまで半額です。" },
-            { title: "冷凍弁当が手頃", text: "シンプルミールはヨシケイ東京で3食セット1,290円（1食430円）、夕食ネットで1,350円です（ヨシケイ東京は2026年10月17日、夕食ネットは10月24日確認）。ベジミールは1食で1日の野菜目標量の約2/3がとれます。" },
+            { title: "冷凍弁当が手頃", text: "シンプルミールはヨシケイ東京で3食セット1,290円（1食430円）、夕食ネットで1,350円です（ヨシケイ東京は2026年12月8日に再確認、夕食ネットは10月24日確認）。本部の冷凍弁当ページは「1食あたり約450円」としており、価格は地域の会社で違います。ベジミールは1食で1日の野菜目標量の約2/3がとれます。" },
           ].map((item) => (
             <div key={item.title} className="bg-green-50 rounded-lg p-4">
               <p className="font-bold text-sm mb-1">{item.title}</p>
@@ -363,7 +433,7 @@ export default function YoshikeiReviewsPage() {
           {[
             { title: "ミールキットは調理が必要", text: "カットミールでも約10〜15分の調理が必要です。完全に調理不要がよければ、調理済みのタイムリーミールや冷凍弁当、noshや三ツ星ファームのほうが向いています。" },
             { title: "量が少ないと感じる人が多い", text: "口コミで最も多い不満です。ご飯・汁物や一品を足す前提で考えておくと安心です。" },
-            { title: "時間指定・再配達ができない", text: "配達は午前10時〜午後5時頃に順次で、ヨシケイ東京は「時間指定・再配達は行っておりません」としています。鍵付きのあんしんBOXの貸し出しがあります。" },
+            { title: "時間指定・再配達ができない", text: "配達は午前10時〜午後5時頃に順次で、本部は「基本的に時間指定はご遠慮いただいております」、ヨシケイ東京は「時間指定・再配達は行っておりません」としています。代わりに、留守でもクールBOXでの置き配ができ、希望すれば鍵付きのあんしんBOXを貸してもらえます（公式）。オートロックの建物など置き場所に困る場合は、申込み前に地域のヨシケイに相談しておくと安心です。" },
             { title: "料金・支払い方法・締切が地域で違う", text: "地域の会社ごとに価格や支払い方法（例: ヨシケイ東京は一般のクレジットカード不可）、注文締切が異なります。夕食ネットの冷凍弁当も対象は7都府県です。" },
           ].map((item) => (
             <div key={item.title} className="bg-red-50 rounded-lg p-4">
@@ -410,7 +480,7 @@ export default function YoshikeiReviewsPage() {
           <p className="font-bold text-sm mb-3">ヨシケイ まとめ</p>
           <div className="space-y-2 text-sm leading-relaxed">
             <p>ヨシケイは<strong>配達料・入会金無料</strong>でミールキットと冷凍弁当を届ける食材宅配です。口コミでは「献立を考えなくてよい」「食材の無駄が減った」という声が多く、味は「無難においしい」という評価が中心です。</p>
-            <p>「まずい」という声は少なく、多い不満は量の少なさです。冷凍弁当のシンプルミールは1食430円前後と手頃なので、ご飯や一品を足す前提で使うと満足度が上がります。2025年9月にコースが変わっているため、プチママなど旧コース名の口コミは古い情報として読むのがおすすめです。</p>
+            <p>「まずい」という声は少なく、多い不満は量の少なさです。冷凍弁当のシンプルミールは1食430円前後（ヨシケイ東京。地域により約450円）と手頃なので、ご飯や一品を足す前提で使うと満足度が上がります。2025年9月にコースが変わっているため、プチママなど旧コース名の口コミは古い情報として読むのがおすすめです。</p>
             <p>まずはお試し5days（1食約280〜670円・定期縛りなし）か、夕食ネットのシンプルミール初回半額で、味と量を確かめてみてください。</p>
           </div>
         </div>

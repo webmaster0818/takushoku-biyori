@@ -3,9 +3,9 @@ import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
 const ARTICLE_TITLE =
-  "nosh(ナッシュ)の口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年10月最新】";
+  "nosh(ナッシュ)の口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年12月最新】";
 const ARTICLE_DESCRIPTION =
-  "nosh(ナッシュ)は「まずい」って本当？公開レビューから良い口コミ・悪い口コミを出典付きで紹介し、味の評判を検証します。1食あたりの料金（税込612円〜・club最安492円）、地域別送料、nosh club割引の仕組みも解説します。最新の料金は公式でご確認ください。【2026年10月更新】";
+  "nosh(ナッシュ)は「まずい」って本当？良い・悪い口コミを出典付きで検証。料金（税込612円〜・club最安492円）と送料込み1食の目安、置き配不可・締切4〜5日前など受け取りと解約の注意点も公式で確認しました。【2026年12月更新】";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/nosh-reviews/";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-15T00:00:00+09:00",
-    modifiedTime: "2026-11-28T00:00:00+09:00",
+    modifiedTime: "2026-12-08T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -32,7 +32,7 @@ const faqData = [
   {
     question: "noshの最低注文回数は？1回だけでも解約できる？",
     answer:
-      "noshには最低注文回数の縛りはありません。初回1回だけ注文して解約することも可能です。解約はマイページから完了し、解約金・違約金はかかりません。なお、変更・スキップ・停止・解約はお届け予定日の4〜5日前（地域により異なる）が締切で、初回購入分はキャンセルできません（公式FAQ・2026年10月9日確認）。ただし、解約するとnosh clubのランクが失効するため、一時的に不要な場合は「スキップ」や「停止」を利用するのがおすすめです（公式サイトによると、スキップ・停止は何回行ってもランクは保持されます）。",
+      "noshには最低注文回数の縛りはありません。初回1回だけ注文して解約することも可能です。解約はマイページから完了し、解約金・違約金はかかりません。なお、変更・スキップ・停止・解約はお届け予定日の4〜5日前（地域により異なる）が締切で、初回購入分はキャンセルできません（公式FAQ・2026年12月8日確認）。ただし、解約するとnosh clubのランクが失効するため、一時的に不要な場合は「スキップ」や「停止」を利用するのがおすすめです（公式サイトによると、スキップ・停止は何回行ってもランクは保持されます）。",
   },
   {
     question: "noshの賞味期限はどれくらい？",
@@ -50,9 +50,34 @@ const faqData = [
       "noshの全メニューは糖質30g以下・塩分2.5g以下に設計されており、糖質を抑えた食事管理に向いています。ただし、noshはおかずのみ（ご飯なし）なので、主食を別途用意する必要があります。ダイエット目的なら、ご飯の量を少なめにするなど主食で調整すると管理しやすくなります。食事管理に加えて適度な運動を取り入れることが大切です。効果には個人差があるため、体調に合わせて利用してください。",
   },
   {
+    question: "noshはお試しで1回だけ頼める？",
+    answer:
+      "noshにお試しプランはなく、定期購入のみのサービスです（公式FAQ「お試しについて」）。ただし継続回数の縛りや解約金はないため、1回目が届いたあと、次回お届け予定日の4〜5日前（地域で異なる）までにマイページで停止または解約すれば、実質1回だけの利用にできます。初回分はキャンセルできない点と、停止すると保有クーポン（2回目1,000円・3回目500円OFF）が無効になる点に注意してください（2026年12月8日確認）。",
+  },
+  {
+    question: "noshは置き配や宅配ボックスで受け取れる？",
+    answer:
+      "受け取れません。公式FAQでは、クール便（冷凍）で届けるため置き配・宅配ボックスへの配送には対応しておらず、対面での受け取りが必要と案内されています。不在時は不在連絡票から再配達を依頼します。保管期限を過ぎて返送された商品は廃棄となり、返金・再送はありません。クレジットカードかd払いで支払っている場合は、ヤマト運輸の営業所止めも利用できます（2026年12月8日確認）。",
+  },
+  {
+    question: "noshは楽天市場やAmazonで買える？",
+    answer:
+      "公式サイトで案内されている申込み方法は、公式サイトの「今すぐ始める」、公式アプリ、カスタマーサポートへの電話注文です。楽天市場やAmazonでの販売については、公式サイト・公式FAQに案内がありません（2026年12月8日確認）。初回クーポンやnosh clubの割引は公式の定期購入で案内されているものです。",
+  },
+  {
+    question: "糖尿病でもnoshを利用できる？",
+    answer:
+      "公式FAQでは、全メニューを糖質30g以下で作っており糖尿病の方からの注文も多い一方、「あくまで一般食であり、医薬品的な効果・効能を持つものではありません」とし、血糖値の改善・治療は医師などに相談するよう案内しています（2026年12月8日確認）。食事制限の指示を受けている方は、主治医に相談してから利用を検討してください。",
+  },
+  {
+    question: "苦手な食材を避けて注文できる？",
+    answer:
+      "できます。マイページの「食材フィルタ」に苦手な食材を登録すると、その食材を含まないメニューから選べます。「おまかせ」設定の場合も、登録した食材を含まないメニューが自動で選ばれます（その食材のエキス・成分を含むメニューも除外）。除外が多いと選べるメニューが減り、同じメニューが続くことがあります。アレルギーの除去を保証するものではありません（公式FAQ・2026年12月8日確認）。",
+  },
+  {
     question: "noshのアレルギー対応は？",
     answer:
-      "noshはメニューごとにアレルギー情報を公式サイト・アプリで公開しています。注文時にアレルゲンでフィルタリングして該当メニューを除外することが可能です。ただし、同じ製造ラインで複数のメニューを製造しているため、完全なアレルゲン除去食ではありません。公式FAQでは「アレルギーによって重篤な症状が出る方は、ご利用をお控えいただくようお願いいたします。」と案内されています（2026年11月28日確認）。",
+      "noshはメニューごとにアレルギー情報を公式サイト・アプリで公開しています。注文時にアレルゲンでフィルタリングして該当メニューを除外することが可能です。ただし、同じ製造ラインで複数のメニューを製造しているため、完全なアレルゲン除去食ではありません。公式FAQでは「アレルギーによって重篤な症状が出る方は、ご利用をお控えいただくようお願いいたします。」と案内されています（2026年12月8日確認）。",
   },
 ];
 
@@ -89,6 +114,7 @@ function TableOfContents() {
     { id: "merits", label: "口コミから分かるメリット5つ" },
     { id: "demerits", label: "注意すべきデメリット3つ" },
     { id: "price", label: "noshの料金・送料を解説" },
+    { id: "delivery-cancel", label: "受け取り方とスキップ・停止・解約の締切" },
     { id: "recommend", label: "noshがおすすめな人・おすすめしない人" },
     { id: "comparison", label: "nosh vs 三ツ星ファーム vs ウェルネスダイニング 簡易比較" },
     { id: "faq", label: "よくある質問（FAQ）" },
@@ -360,7 +386,7 @@ export default function NoshReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-04-15T00:00:00+09:00",
-    dateModified: "2026-11-28T00:00:00+09:00",
+    dateModified: "2026-12-08T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -434,7 +460,7 @@ export default function NoshReviewsPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-15">公開: 2026年4月15日</time>
-            <time dateTime="2026-11-28">更新: 2026年11月28日（料金・送料を公式で再確認）</time>
+            <time dateTime="2026-12-08">更新: 2026年12月8日（料金・送料・受け取りと解約の条件を公式で再確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -449,9 +475,9 @@ export default function NoshReviewsPage() {
         </header>
         </div>{/* /subhead */}
 
-        {/* 料金早見表（h1直下・2026-11-28 公式で確認） */}
+        {/* 料金早見表（h1直下・2026-12-08 公式で確認） */}
         <section className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
-          <p className="font-bold text-base mb-3">nosh(ナッシュ)の料金早見表（税込・2026年11月28日 公式で確認）</p>
+          <p className="font-bold text-base mb-3">nosh(ナッシュ)の料金早見表（税込・2026年12月8日 公式で確認）</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -484,10 +510,12 @@ export default function NoshReviewsPage() {
             <li>新規クーポン: 1回目1,500円・2回目1,000円・3回目500円OFF（初回特別価格は1回目の割引を適用した1食あたりの価格です）</li>
             <li>送料（4〜12食・クール便込み）: 関西1,023円〜北海道1,713円。全12地域は<a href="#price" className="text-accent underline">送料の表</a>をご覧ください</li>
             <li>継続割引 nosh club: 最安1食492円（12食プラン・累計280食以上）</li>
-            <li>お試しプランはなく、定期購入のみです。4食プランは現在新規申込みを受け付けていません</li>
+            <li>お試しプランはなく、定期購入のみです（回数の縛り・解約金はなし）。4食プランは現在新規申込みを受け付けていません</li>
+            <li>送料込みの1食は、関東の10食プランで約737円・12食プランで約709円です（<a href="#shipping-included" className="text-accent underline">地域×プランの表</a>）</li>
+            <li>冷凍のクール便のため、置き配・宅配ボックスは使えず対面での受け取りです（<a href="#delivery-cancel" className="text-accent underline">受け取りと締切</a>）</li>
           </ul>
           <p className="text-xs text-warm-gray">
-            ※出典: <a href="https://nosh.jp/" target="_blank" rel="noopener noreferrer" className="underline">nosh公式トップ</a>（注文欄・クーポン表示）、<a href="https://nosh.jp/faq/answer/19" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（料金）</a>、<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="underline">全国送料一覧表（2026年07月27日改訂版）</a>、<a href="https://nosh.jp/club" target="_blank" rel="noopener noreferrer" className="underline">nosh club</a>、<a href="https://nosh.jp/faq/answer/128" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（お試し）</a>。いずれも2026年11月28日確認。価格・クーポンは変更される場合があります。
+            ※出典: <a href="https://nosh.jp/" target="_blank" rel="noopener noreferrer" className="underline">nosh公式トップ</a>（注文欄・クーポン表示）、<a href="https://nosh.jp/faq/answer/19" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（料金）</a>、<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="underline">全国送料一覧表（2026年07月27日改訂版）</a>、<a href="https://nosh.jp/club" target="_blank" rel="noopener noreferrer" className="underline">nosh club</a>、<a href="https://nosh.jp/faq/answer/128" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（お試し・停止/解約）</a>。いずれも2026年12月8日確認。価格・クーポンは変更される場合があります。
           </p>
         </section>
 
@@ -563,10 +591,10 @@ export default function NoshReviewsPage() {
           headers={["項目", "内容"]}
           rows={[
             ["運営会社", "ナッシュ株式会社（2016年設立・大阪市北区）"],
-            ["メニュー数", "約100種類（公式表記・2026年11月22日確認。毎週新メニューが登場）"],
+            ["メニュー数", "約100種類（公式表記・2026年12月8日確認。毎週新メニューが登場）"],
             ["糖質", "全メニュー30g以下"],
             ["塩分", "全メニュー2.5g以下"],
-            ["配送", "ヤマト運輸のクール宅配便（冷凍）。一部地域は佐川急便・業者は選べない（公式FAQ・2026年10月13日確認）"],
+            ["配送", "ヤマト運輸のクール宅配便（冷凍）。一部地域は佐川急便・業者は選べない。置き配・宅配ボックス不可（対面受け取り）（公式FAQ・2026年12月8日確認）"],
             ["配送間隔", "1週/2週/3週に1回"],
             ["解約", "マイページから可能（回数縛りなし）"],
             ["特徴", "自分でメニューを選べる / アプリ対応 / nosh club割引"],
@@ -590,7 +618,7 @@ export default function NoshReviewsPage() {
           通常価格は12食プランが1食あたり最安の<strong>税込612円</strong>（10食プランは620円）。公式サイトでは、<strong>1回目1,500円OFF・2回目1,000円OFF・3回目500円OFF</strong>（3回の合計3,000円）のクーポンが案内されています（2026年11月22日確認）。さらにnosh clubの継続割引で、最安<strong>1食税込492円</strong>（12食プラン・最高ランク時。10食プランは499円）まで下がります。
         </p>
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: nosh公式サイトの表示価格（通常価格は2026年10月9日、初回特別価格・クーポンは2026年11月22日確認）。初回特別価格は、公式サイトの注文欄に表示される1回目（1,500円OFF適用）の1食あたり税込価格です。価格・クーポン内容は変更される場合があります。最新の合計金額は公式サイトでご確認ください。
+          ※出典: nosh公式サイトの表示価格（通常価格・初回特別価格・クーポンとも2026年12月8日確認）。初回特別価格は、公式サイトの注文欄に表示される1回目（1,500円OFF適用）の1食あたり税込価格です。価格・クーポン内容は変更される場合があります。最新の合計金額は公式サイトでご確認ください。
         </p>
 
         <SubHeading>noshの3つの特徴</SubHeading>
@@ -827,7 +855,7 @@ export default function NoshReviewsPage() {
           {
             num: 1,
             title: "送料が地域によって大きく変わる",
-            text: "noshの製造拠点は関西のため、送料は関西が最安（4〜12食で1,023円）、関東は1,166円、北海道は1,713円と地域差があります（2026年10月9日・公式送料一覧より）。10食を月2回配送なら送料だけで関西2,046円〜北海道3,426円になります。対策としては「10食プランでまとめ買いして配送回数を減らす」のが最も有効です。",
+            text: "noshの製造拠点は関西のため、送料は関西が最安（4〜12食で1,023円）、関東は1,166円、北海道は1,713円と地域差があります（2026年12月8日確認・公式送料一覧より）。10食を月2回配送なら送料だけで関西2,046円〜北海道3,426円になります。対策としては「10食プランでまとめ買いして配送回数を減らす」のが最も有効です。",
           },
           {
             num: 2,
@@ -837,7 +865,7 @@ export default function NoshReviewsPage() {
           {
             num: 3,
             title: "冷凍庫のスペースを確保する必要がある",
-            text: "10食分を保管するには、冷凍庫の1段分近いスペースが必要です。口コミでも「他の冷凍食品やアイスクリームを購入するのを控えるようにしていた」（アシタマガジン掲載の利用者の声）という指摘がありました。一人暮らし用の小型冷蔵庫の方は、6食プランにする・配送頻度を調整するなど、冷凍庫の容量を確認してからプランを選びましょう。",
+            text: "10食分を保管するには、冷凍庫の1段分近いスペースが必要です。口コミでも「他の冷凍食品やアイスクリームを購入するのを控えるようにしていた」（アシタマガジン掲載の利用者の声）という指摘がありました。一人暮らし用の小型冷蔵庫の方は、6食プランにする・配送頻度を調整するなど、冷凍庫の容量を確認してからプランを選びましょう。公式FAQによると、メインプレートの容器は横18cm×縦16.5cm×高さ4.5cmです。届く段ボールは公式の送料ページで8〜12食が80サイズ、20食が100サイズと案内されています（いずれも2026年12月8日確認）。",
           },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
@@ -866,7 +894,7 @@ export default function NoshReviewsPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: nosh公式サイト（2026年10月9日確認）。価格は変更される場合があるため、最新の合計金額は公式サイトでご確認ください。
+          ※出典: nosh公式サイト（<a href="https://nosh.jp/faq/answer/19" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（noshの費用について）</a>・2026年12月8日確認）。価格は変更される場合があるため、最新の合計金額は公式サイトでご確認ください。
         </p>
 
         <SubHeading>地域別送料（税込・全12地域）</SubHeading>
@@ -891,7 +919,25 @@ export default function NoshReviewsPage() {
           <strong>送料のポイント：</strong>関西が最安、北海道が最も高くなります。送料は毎回かかるので、<strong>「送料込みの1食あたり」で考えることが重要です</strong>。10食プラン（関東）なら送料込みで1食あたり約737円、関西なら約723円です（プラン合計6,206円＋送料で試算）。まとめ買いで配送回数を減らすほど送料負担は下がります。
         </p>
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: nosh公式サイト「全国送料一覧表」（2026年07月27日改訂版・2026年11月28日確認・クール宅急便料金込み）。4〜12食は同一料金です。4食プランは現在新規申込みを受け付けていません。配送曜日・地域により配送業者が変わる場合があります。
+          ※出典: nosh公式サイト「全国送料一覧表」（2026年07月27日改訂版・2026年12月8日確認・クール宅急便料金込み）。4〜12食は同一料金です。4食プランは現在新規申込みを受け付けていません。配送曜日・地域により配送業者が変わる場合があります。なお公式トップの取り組み紹介には「北海道・沖縄へ配送ルートを刷新し、平均230円値下げ」（2025年9月1日完了の表示）とあります。
+        </p>
+
+        <h3 id="shipping-included" className="text-lg font-bold mt-8 mb-4 pl-3 border-l-4 border-accent scroll-mt-20">送料込みの1食あたり（関東・関西・北海道×プラン）</h3>
+        <ComparisonTable
+          headers={["プラン（合計・税込）", "関東", "関西", "北海道"]}
+          rows={[
+            ["6食（4,318円）", "約914円", "約890円", "約1,005円"],
+            ["8食（5,157円）", "約790円", "約772円", "約859円"],
+            ["10食（6,206円）", "約737円", "約723円", "約792円"],
+            ["12食（7,344円）", "約709円", "約697円", "約755円"],
+            ["20食（12,240円・2回目から）", "約681円", "約674円", "約712円"],
+          ]}
+        />
+        <p className="text-sm mb-2 leading-relaxed">
+          通常価格（クーポン・nosh club割引なし）のプラン合計に、1回分の送料を足して食数で割った当サイトの計算です（1円未満は四捨五入）。送料は4〜12食が関東1,166円・関西1,023円・北海道1,713円、20食が関東1,386円・関西1,243円・北海道1,992円です。同じ食数を食べるなら、<strong>1回あたりの食数を増やして配送回数を減らすほど送料込みの1食は下がります</strong>。
+        </p>
+        <p className="text-xs text-warm-gray mb-6">
+          ※プラン合計は<a href="https://nosh.jp/faq/answer/19" target="_blank" rel="noopener noreferrer" className="underline">公式FAQ（noshの費用について）</a>、送料は<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="underline">全国送料一覧表</a>（いずれも2026年12月8日確認）。ほかの地域は上の送料表の金額で同じように計算できます。初回は1回目1,500円OFFのクーポンで下がり、2回目以降はnosh clubのランクに応じて下がります。
         </p>
 
         <SubHeading>nosh club割引の仕組み</SubHeading>
@@ -907,7 +953,7 @@ export default function NoshReviewsPage() {
             <li>「解約」するとランクが失効するが、「停止」「スキップ」は何回行ってもランクは保持される（公式サイトより）</li>
             <li>10食プランを続ければ着実にランクが上がり、長期利用ほど1食単価が下がる</li>
             <li>最安時は10食プランで1食税込499円です。送料込みでも関東で約616円/食の水準</li>
-            <li>停止から1年以内に再申込がないと会員資格を失います。停止中はクーポンも無効（公式規約・FAQより）</li>
+            <li>停止から1年以内に再申込がないと会員資格を失います。停止中はクーポンも無効（公式規約・FAQより）。手続きの違いは<a href="#delivery-cancel" className="text-accent underline">スキップ・停止・解約の表</a>をご覧ください</li>
           </ul>
         </div>
 
@@ -925,7 +971,45 @@ export default function NoshReviewsPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※公式FAQ記載のプラン合計（8食5,157円・10食6,206円）と関東送料1,166円で編集部が試算しています（2026年10月9日時点）。nosh club割引適用で下がります。正確な請求額は公式サイトでご確認ください。
+          ※公式FAQ記載のプラン合計（8食5,157円・10食6,206円）と関東送料1,166円で編集部が試算しています（2026年12月8日確認）。nosh club割引適用で下がります。正確な請求額は公式サイトでご確認ください。
+        </p>
+
+        {/* ===== 受け取り・締切（2026-12-08 公式FAQで確認） ===== */}
+        <SectionHeading id="delivery-cancel">受け取り方とスキップ・停止・解約の締切</SectionHeading>
+
+        <p className="text-sm mb-4 leading-relaxed">
+          noshは冷凍のクール便で届く定期配送です。始める前に知っておきたい「受け取り」と「止め方」の条件を、公式FAQの記載から整理しました。
+        </p>
+
+        <SubHeading>受け取り：対面のみ・置き配と宅配ボックスは不可</SubHeading>
+        <ul className="text-sm leading-relaxed list-disc list-inside space-y-1.5 mb-4">
+          <li>クール便（冷凍）のため、<strong>置き配・宅配ボックスへの配送には対応していません</strong>。対面での受け取りが必要です</li>
+          <li>不在のときは不在連絡票が入るので、再配達を依頼します</li>
+          <li><strong>配送業者の保管期限を過ぎて返送された商品は廃棄となり、返金・再送はされません</strong></li>
+          <li>受け取れる日が限られる人は、配送日・時間帯（午前中／14-16時／16-18時／18-20時／19-21時）をマイページで変えられます。支払いがクレジットカードかd払いなら、ヤマト運輸の営業所止めも使えます</li>
+          <li>配送はヤマト運輸のクール宅急便（一部地域は佐川急便）で、業者は選べません</li>
+        </ul>
+
+        <SubHeading>締切：お届け日の4〜5日前（地域で異なる）</SubHeading>
+        <p className="text-sm mb-3 leading-relaxed">
+          メニュー・プラン・配送間隔の変更、スキップ、停止、解約は、どれも<strong>お届け予定日の4〜5日前</strong>が締切です（地域で異なるため、正確な日はマイページの配送スケジュールに表示されます）。メールアドレスを登録していると締切日の前日に確認メールが届きます。締切を過ぎた分はカスタマーサポートに連絡しても変更できず、停止・解約は次の配送分からの扱いになります。<strong>初回分はキャンセルできません</strong>。何も変えなければ、前回と同じメニューが次回も届きます。
+        </p>
+        <ComparisonTable
+          headers={["手続き", "何が止まるか", "nosh clubランク", "注意点"]}
+          rows={[
+            ["スキップ", "指定した配送日の1回分だけ", "保持", "次の配送からは通常どおり届く"],
+            ["停止", "定期配送のすべて（マイページは使える）", "保持（再開時もそのまま）", "保有クーポンは無効になる。停止から1年以内に再開しないと会員資格を失う"],
+            ["解約", "定期配送＋アカウント削除", "失効", "マイページにログインできなくなり、注文履歴・領収書も見られなくなる（領収書は手続き前に保存）"],
+          ]}
+        />
+        <p className="text-sm mb-3 leading-relaxed">
+          回数の縛りや解約金はありません。「しばらく要らない」ならスキップか停止、「もう使わない」なら解約、と使い分けるとランクとクーポンを無駄にしにくくなります。電話・問い合わせフォームで停止を頼む場合は、締切日の20時までの連絡が案内されています。
+        </p>
+        <p className="text-sm mb-2 leading-relaxed">
+          <strong>年末年始：</strong>カスタマーサポートの電話は2026年12月30日（水）〜2027年1月1日（金）は終日つながりません。マイページ・アプリでの手続きは締切までに済ませておくと安心です。
+        </p>
+        <p className="text-xs text-warm-gray mb-6">
+          ※出典: nosh公式FAQ「<a href="https://nosh.jp/faq/answer/33" target="_blank" rel="noopener noreferrer" className="underline">配送について</a>」（宅配ボックスや置き配・受け取れず返送になった場合・配送業者・営業所止め）、「<a href="https://nosh.jp/faq/answer/128" target="_blank" rel="noopener noreferrer" className="underline">定期配送の解約について／お試しについて</a>」、「<a href="https://nosh.jp/faq/answer/10" target="_blank" rel="noopener noreferrer" className="underline">変更の締切日について</a>」、「<a href="https://nosh.jp/faq/answer/44" target="_blank" rel="noopener noreferrer" className="underline">配送日時の変更・2回目からの注文方法</a>」、<a href="https://nosh.jp/club" target="_blank" rel="noopener noreferrer" className="underline">nosh club</a>、公式サイトのカスタマーサポート欄（いずれも2026年12月8日確認）。
         </p>
 
         {/* ===== おすすめな人・おすすめしない人 ===== */}

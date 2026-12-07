@@ -3,9 +3,9 @@ import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
 const ARTICLE_TITLE =
-  "GREEN SPOON(グリーンスプーン)の口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年10月最新】";
+  "GREEN SPOON(グリーンスプーン)の口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "GREEN SPOON(グリーンスプーン)は「まずい」？公開レビューの原文では、不満は一部メニューと薄味・野菜の硬さ（加熱ムラ）が中心でした。料金は定期の初回1食724円〜（2回目以降はカテゴリ別で上限852〜963円）、送料1,089円。2026年11月に公式で確認。";
+  "GREEN SPOON(グリーンスプーン)は「まずい」？公開レビューでは不満は一部メニューと薄味・加熱ムラが中心。定期の初回1食724円〜・送料1,089円、デリ弁当の量や容器、解約料がかかる特別プランも2026年12月8日に公式で確認。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/green-spoon-kuchikomi/";
 
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-28T00:00:00+09:00",
+    modifiedTime: "2026-12-08T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -33,7 +33,22 @@ const faqData = [
   {
     question: "GREEN SPOONに注文回数の縛りはある？1回だけ試せる？",
     answer:
-      "公式サイトによると「1回だけのお試しOK！注文回数縛りなし」です。定期プラン（サブスク）が基本ですが、初回受け取り後にスキップや解約が可能で、違約金はありません。ただし初回分は注文確定後の解約・キャンセル不可で、2回目以降の変更締切は地域により次回お届け日の4〜8日前です（特定商取引法に基づく表示・2026年10月10日確認）。初回の特典やキャンペーンは時期により変わるため、公式サイトでご確認ください。",
+      "頼めます。公式サイトは「1回だけのお試しOK！注文回数縛りなし」とし、公式FAQでは「定期購入1回目のお届け後、停止や解約が可能」と案内しています。ただし初回分は注文確定後の解約・キャンセル不可で、2回目の発送を止めるには次回お届け日の4〜8日前（地域により異なる変更締切日）までに手続きが必要です（公式トップ・特定商取引法に基づく表示・2026年12月8日確認）。",
+  },
+  {
+    question: "GREEN SPOONに解約料・違約金はかかる？",
+    answer:
+      "通常の定期便は、回数の約束も、停止・解約の違約金もありません（公式トップの注記・2026年12月8日確認）。ただし「14ヶ月で140食」を約束して割引を受ける特別プランは別です。お得に継続プランは、途中解約や140食に届かなかった場合に8,000円（税込）のプラン解約手数料、冷凍庫プレゼントプランは同じ場合に冷凍庫を17,800円（税込）で買い取る条件です（各プランの公式ページ・2026年12月8日確認）。解約の手順は「GREEN SPOONの解約方法」の記事にまとめています。",
+  },
+  {
+    question: "GREEN SPOONのスムージーを作るのに必要なものは？",
+    answer:
+      "ミキサーかハンドブレンダーと、水などの水分です。届くのは凍った具材で、水分を加えて撹拌して作ります（公式の商品ページに「調理におすすめの水分」の記載あり）。どちらの器具もない場合は作れません。器具の条件や水分量は「GREEN SPOONのスムージー」の記事で公式FAQをもとに整理しています。",
+  },
+  {
+    question: "GREEN SPOONの食材は国産？中国産は使っている？",
+    answer:
+      "中国産の原材料を使う商品があります。当サイトが2026年12月7日に公式の商品ページ128件の原材料欄を集計したところ、中国の表記がある商品は47件で、スムージーは0件でした。カテゴリ別の内訳は「GREEN SPOONは中国産？」の記事をご覧ください。",
   },
   {
     question: "GREEN SPOONの送料はいくら？",
@@ -88,7 +103,7 @@ function TableOfContents() {
     { id: "bad-reviews", label: "GREEN SPOONの悪い口コミ・評判（出典付き）" },
     { id: "mazui", label: "GREEN SPOONはまずい？味の評判を検証" },
     { id: "merits", label: "口コミから分かるメリット5つ" },
-    { id: "demerits", label: "注意すべきデメリット3つ" },
+    { id: "demerits", label: "注意すべきデメリット4つ" },
     { id: "price", label: "GREEN SPOONの料金・送料を解説" },
     { id: "recommend", label: "おすすめな人・おすすめしない人" },
     { id: "comparison", label: "nosh・三ツ星ファームとの簡易比較" },
@@ -349,7 +364,7 @@ export default function GreenSpoonKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-28T00:00:00+09:00",
+    dateModified: "2026-12-08T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -423,7 +438,7 @@ export default function GreenSpoonKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-11-28">更新: 2026年11月28日（料金・送料を公式で再確認）</time>
+            <time dateTime="2026-12-08">更新: 2026年12月8日（料金・送料・デリ弁当・解約条件を公式で確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -481,7 +496,7 @@ export default function GreenSpoonKuchikomiPage() {
             料金は定期BOXの<strong>初回が1食810円（S・8食）／745円（M・12食）／724円（L・20食）</strong>で、2回目以降はカテゴリによって異なり、上限はS 963円・M 886円・L 852円です。定期の送料は全国一律1,089円（北海道・沖縄を除く）。いずれも税込です。
           </p>
           <p className="text-xs text-warm-gray">
-            ※出典: 各記事の本文、GREEN SPOON公式トップページの注記（2026年11月14日確認・11月28日に再確認し同じ表記）。公式トップには、11月28日の時点で初回価格以外のキャンペーン（割引率の表示など）は見当たりませんでした。詳しくは<a href="#mazui" className="text-accent underline">「まずい」の検証</a>へ。
+            ※出典: 各記事の本文、GREEN SPOON公式トップページの注記（2026年11月14日確認・11月28日と12月8日に再確認し同じ表記）。公式トップには、12月8日の時点でも初回価格以外のキャンペーン（割引率の表示など）は見当たりませんでした。詳しくは<a href="#mazui" className="text-accent underline">「まずい」の検証</a>へ。
           </p>
         </section>
 
@@ -563,7 +578,7 @@ export default function GreenSpoonKuchikomiPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: GREEN SPOON公式サイト・特定商取引法に基づく表示・運営会社サイト（2026年10月10日確認）。江崎グリコのグループ入り・会員数・セブン-イレブン販売は2026年7月時点の確認です。
+          ※出典: GREEN SPOON公式サイト・特定商取引法に基づく表示・運営会社サイト（2026年10月10日確認。支払い方法・解約条件は2026年12月8日に特定商取引法に基づく表示で再確認し同じ）。江崎グリコのグループ入り・会員数・セブン-イレブン販売は2026年7月時点の確認です。
         </p>
 
         <SubHeading>料金プラン概要（定期BOX）</SubHeading>
@@ -576,10 +591,33 @@ export default function GreenSpoonKuchikomiPage() {
           ]}
         />
         <p className="text-sm mb-2 leading-relaxed">
-          定期プランは<strong>注文数が増えるほど1食単価が下がる仕組み</strong>で、2回目以降は8〜28食の範囲で自由に変更できます。公式トップの注記では、上の810円・745円・724円は<strong>初回の1食価格（カテゴリにかかわらず同額）</strong>で、2回目以降の通常価格はカテゴリによって異なり、上限はS BOX 963円・M BOX 886円・L BOX 852円（いずれも税込）です（2026年11月14日確認）。
+          定期プランは<strong>注文数が増えるほど1食単価が下がる仕組み</strong>で、2回目以降は8〜28食の範囲で自由に変更できます。公式トップの注記では、上の810円・745円・724円は<strong>初回の1食価格（カテゴリにかかわらず同額）</strong>で、2回目以降の通常価格はカテゴリによって異なり、上限はS BOX 963円・M BOX 886円・L BOX 852円（いずれも税込）です（2026年11月14日確認・12月8日に再確認し同じ）。
         </p>
         <p className="text-xs text-warm-gray mb-6">
           ※出典: GREEN SPOON公式サイトの定期プラン料金データ（2026年10月10日確認・税込）とトップページの価格注記（2026年11月14日確認）。S BOXは8〜11食、M BOXは12〜19食、L BOXは20〜28食の範囲で、食数に応じてBOXが決まります。カテゴリごとの単品価格・最新のキャンペーンは公式サイトでご確認ください。
+        </p>
+
+        <SubHeading>デリ弁当（DELI BENTO）の中身・量・容器</SubHeading>
+        <p className="text-sm mb-4 leading-relaxed">
+          デリ弁当は2025年12月19日に発売された、<strong>メイン・サイド・温野菜サラダの3つを1食にまとめた冷凍弁当</strong>です（公式の発売ページ）。ほかのカテゴリがパウチで届くのに対し、デリ弁当だけは<strong>モールド容器（横約20cm×縦約15cm×高さ約4cm）</strong>で届きます（公式FAQ）。白いご飯は入っておらず、サイドに大麦やマカロニを使う品があります。
+        </p>
+        <ComparisonTable
+          headers={["項目", "デリ弁当（公式の表示）"]}
+          rows={[
+            ["構成", "メイン＋サイド＋温野菜サラダ（5種の野菜・ハーブソルト）"],
+            ["品数", "36品（2026年12月8日 公式のデリ弁当一覧）"],
+            ["1食の重さ", "210〜296g（中央値233g）"],
+            ["エネルギー", "160〜416kcal（中央値約276kcal）"],
+            ["食塩相当量", "1.4〜3.3g（中央値約2.1g）"],
+            ["容器", "モールド容器 約20×15×4cm（パウチは約15×20×厚み4cm）"],
+            ["価格", "初回はカテゴリにかかわらず1食810円（S）／745円（M）／724円（L）。2回目以降はカテゴリ別（上限はS 963円・M 886円・L 852円）"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">
+          ※重さ・エネルギー・食塩相当量は、公式の商品ページの栄養成分表示（推定値）を当サイトが集計した値です（2026年12月7日に35品、12月8日に一覧に加わっていた1品を確認）。容器サイズは公式トップのFAQ、価格は公式トップの注記（いずれも2026年12月8日確認・税込）。デリ弁当だけの2回目以降の価格は公式トップに個別の表示がないため、注文画面でご確認ください。
+        </p>
+        <p className="text-sm mb-6 leading-relaxed">
+          メニューは毎月入れ替わります。公式のお知らせでは2026年8月〜11月に毎月「新メニュー発売」、12月2日には数量限定メニューの発売が告知されています（2026年12月8日確認）。
         </p>
 
         <SubHeading>GREEN SPOONの3つの特徴</SubHeading>
@@ -782,7 +820,7 @@ export default function GreenSpoonKuchikomiPage() {
         ))}
 
         {/* ===== デメリット ===== */}
-        <SectionHeading id="demerits">注意すべきデメリット3つ</SectionHeading>
+        <SectionHeading id="demerits">注意すべきデメリット4つ</SectionHeading>
 
         <p className="text-sm mb-6 leading-relaxed">
           メリットだけでなく、注意が必要な点もあわせてご説明します。
@@ -803,6 +841,11 @@ export default function GreenSpoonKuchikomiPage() {
             num: 3,
             title: "冷凍庫スペースの確保が必要",
             text: "「一人暮らし用の冷蔵庫なら8食分と主食セットだけでも半分程度はスペースを取る」（LIVING SUPPLY）という報告の通り、まとめ買いには冷凍庫の空きが必須です。最初はS BOX（8食）で収納感覚を確かめてから増やすのが現実的です。",
+          },
+          {
+            num: 4,
+            title: "パウチ品はお皿に移して温める＝洗い物が出る",
+            text: "公式の使い方は「お気に入りのお皿に入れてレンジでチン」で、電子レンジでは必ず耐熱容器を使うよう注記されています。デリ弁当以外はパウチで届くため、食べるたびに耐熱の器を1枚使い、洗う手間がかかります（公式トップ・2026年12月8日確認）。デリ弁当はモールド容器で届きます。",
           },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
@@ -829,7 +872,7 @@ export default function GreenSpoonKuchikomiPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: GREEN SPOON公式サイト（2026年10月10日確認）。送料込み単価は全国送料（税込1,089円）で編集部が試算しています。2回目以降は8〜28食で変更可能で、1食価格はカテゴリによって異なります（上限 S 963円・M 886円・L 852円、2026年11月14日 公式トップで確認）。最新は公式サイトでご確認ください。
+          ※出典: GREEN SPOON公式トップの注記（2026年12月8日確認）。送料込み単価は全国送料（税込1,089円）で編集部が試算しています。2回目以降は8〜28食で変更可能で、1食価格はカテゴリによって異なります（上限 S 963円・M 886円・L 852円、2026年12月8日 公式トップで確認）。最新は公式サイトでご確認ください。
         </p>
 
         <SubHeading>送料（2025年9月改定後・税込）</SubHeading>
@@ -845,7 +888,7 @@ export default function GreenSpoonKuchikomiPage() {
           <strong>送料のポイント：</strong>送料は注文ごとにかかるため、<strong>1回の食数を増やして配送回数を減らす</strong>のが実質単価を下げるコツです。L BOX（20食）なら送料負担は1食あたり約54円です。S BOX（8食）だと約136円になります。
         </p>
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: GREEN SPOON公式トップの注記「定期購入の場合は、送料は全国一律990円(税込1,089円) (北海道/沖縄を除く)」と「特定商取引法に基づく表示」の送料の範囲（税込1,089円〜3,289円）を2026年11月28日に確認しています。北海道・沖縄の内訳は2026年7月確認値です（公式FAQがアクセス制限で今回は閲覧できず）。最新の送料は注文画面でご確認ください。
+          ※出典: GREEN SPOON公式トップの注記「定期購入の場合は、送料は全国一律990円(税込1,089円) (北海道/沖縄を除く)」と「特定商取引法に基づく表示」の送料の範囲（税込1,089円〜3,289円）を2026年12月8日に確認しています。北海道・沖縄の内訳は2026年7月確認値です（公式FAQがアクセス制限で今回は閲覧できず）。最新の送料は注文画面でご確認ください。
         </p>
 
         {/* ===== おすすめな人・おすすめしない人 ===== */}
@@ -926,6 +969,9 @@ export default function GreenSpoonKuchikomiPage() {
             <FAQ key={i} question={`Q${i + 1}. ${faq.question}`} answer={faq.answer} />
           ))}
         </div>
+        <p className="text-sm mb-6 leading-relaxed">
+          くわしくは <Link href="/articles/green-spoon-kaiyaku/" className="text-accent underline">GREEN SPOONの解約方法と締切</Link>・<Link href="/articles/green-spoon-smoothie/" className="text-accent underline">スムージー全13種と作り方</Link>・<Link href="/articles/green-spoon-chugokusan/" className="text-accent underline">中国産の表記がある商品の集計</Link> をご覧ください。
+        </p>
 
         {/* ===== まとめ ===== */}
         <SectionHeading id="summary">まとめ：GREEN SPOONはこんな人におすすめ</SectionHeading>

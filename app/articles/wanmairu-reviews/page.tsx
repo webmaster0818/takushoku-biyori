@@ -5,7 +5,7 @@ import ServiceCapture from "@/components/ServiceCapture";
 const ARTICLE_TITLE =
   "わんまいるの口コミ・評判は？まずいって本当？国産食材100%・湯煎解凍の実力を出典付きで検証";
 const ARTICLE_DESCRIPTION =
-  "わんまいるは「まずい」って本当？公開レビューの良い口コミ・悪い口コミを出典付きで紹介し、味の評判を検証します。国産食材100%の冷凍おかず「健幸ディナー」の料金（定期5食6,280円・2026年10月27日公式確認）・送料・湯煎解凍の手間も詳しく解説します。";
+  "わんまいるは「まずい」って本当？良い・悪い口コミを出典付きで検証。健幸ディナーの料金（定期5食6,280円）・送料込み1食・支払い手数料・1食の塩分・美食弁当との違いを2026年12月8日に公式で確認して解説します。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/wanmairu-reviews/";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-21T00:00:00+09:00",
-    modifiedTime: "2026-11-28T00:00:00+09:00",
+    modifiedTime: "2026-12-08T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -35,27 +35,42 @@ const faqData = [
   {
     question: "わんまいるはお試しできる？",
     answer:
-      "少量の単発お試しセットは現在販売されていません。代わりに、健幸ディナー定期お届けコースの初回限定価格として、定期購入価格6,280円から500円引きの5,780円（税込・送料別・1週間分5食）が案内されています。過去に利用したことがある方は対象外です（2026年11月28日・公式の定期購入申込ページで確認）。定期は回数の縛りがないため、初回で味を確かめてから続けるかを決められます。",
+      "少量の単発お試しセットは現在販売されていません。代わりに、健幸ディナー定期お届けコースの初回限定価格として、定期購入価格6,280円から500円引きの5,780円（税込・送料別・1週間分5食）が案内されています。過去に利用したことがある方は対象外です（2026年12月8日・公式の定期購入申込ページの画像表記で確認）。定期は回数の縛りがないため、初回で味を確かめてから続けるかを決められます。なお公式のお試しセット用のページ（/product-buy-form/otameshi）は、12月8日時点で定期購入の申込ページに転送されます。",
   },
   {
     question: "わんまいるは電子レンジで温められる？",
     answer:
-      "メインの「健幸ディナー」は湯煎解凍または流水解凍が基本です（公式サイトにも湯せん・流水解凍と表記）。湯煎のほうが食材の味や食感が良く仕上がるためです。一方、電子レンジ解凍の「美食弁当（ワンプレートのトレータイプ）」も別商品として用意されています（2026年10月27日公式確認）。レンジ完結を優先する場合はトレータイプをご検討ください。",
+      "メインの「健幸ディナー」は湯煎解凍または流水解凍が基本です（公式サイトにも湯せん・流水解凍と表記）。湯煎のほうが食材の味や食感が良く仕上がるためです。一方、電子レンジ解凍の「美食弁当（ワンプレートのトレータイプ）」も別商品として用意されています（2026年12月8日公式確認）。レンジ完結を優先する場合はトレータイプをご検討ください。",
   },
   {
     question: "わんまいるの賞味期限は？",
     answer:
-      "賞味期限は商品ごとに異なり、公式サイトでは「表示ラベルをご確認ください」と案内されています。わんまいるでは賞味期限まで30日以上ある商品を届けるとしています（2026年10月27日公式確認）。主菜・副菜が1品ずつ個包装の冷凍で届くため、必要な分だけ取り出して解凍できます。解凍後の再冷凍はしないよう公式に注意書きがあります。",
+      "賞味期限は商品ごとに異なり、公式サイトでは「表示ラベルをご確認ください」と案内されています。わんまいるでは賞味期限まで30日以上ある商品を届けるとしています（2026年12月8日公式確認）。主菜・副菜が1品ずつ個包装の冷凍で届くため、必要な分だけ取り出して解凍できます。解凍後の再冷凍はしないよう公式に注意書きがあります。",
   },
   {
     question: "わんまいるの配送エリアは？",
     answer:
-      "全国配送可能です（一部離島を除く）。ヤマト運輸のクール宅急便で届きます。送料は本州・四国・九州で1,080円、北海道・沖縄で2,645円です（税込・公式のよくある質問・ご利用ガイド・定期商品ページで2026年11月28日に確認。なお定期購入の申込ページ内の表示には935円／特別配送料金2,500円という税別の金額も残っています。確定額は注文画面でご確認ください）。北海道・沖縄は送料が高いため、まとめ注文で1回あたりの負担を減らすことをおすすめします。",
+      "全国配送可能です（一部離島を除く）。ヤマト運輸のクール宅急便で届きます。送料は本州・四国・九州で1,080円、北海道・沖縄で2,645円です（税込・公式のよくある質問・ご利用ガイド・定期商品ページで2026年12月8日に確認）。なお公式サイト内には、定期購入の申込ページの注記（935円・北海道/沖縄2,500円）やご利用ガイド下部（935円・北海道/沖縄2,145円）など、別の金額が「税込」として残っている箇所があります。どちらが適用されるかは注文画面の金額でご確認ください。北海道・沖縄は送料が高いため、まとめ注文で1回あたりの負担を減らすことをおすすめします。",
   },
   {
     question: "わんまいるは解約金やペナルティはある？",
     answer:
-      "ありません。公式サイトでは「定期期間の縛りは一切有りません」と案内されており、お届けのスキップも可能です。休止・解約はわんまいるサポートセンター（電話0120-548-113・平日10〜16時、メール、お問い合わせフォーム）で受け付けており、次回お届け予定日の6日前までに連絡が必要です（公式FAQ・定期商品ページで2026年11月28日に確認）。公式FAQでは、次回お届け予定の5日前に注文が自動的に確定すると案内されています。",
+      "ありません。公式サイトでは「定期期間の縛りは一切有りません」と案内されており、お届けのスキップも可能です。休止・解約はわんまいるサポートセンター（電話0120-548-113・平日10〜16時、メール、お問い合わせフォーム）で受け付けており、次回お届け予定日の6日前までに連絡が必要です（公式FAQ・定期商品ページで2026年12月8日に確認）。公式FAQでは、次回お届け予定の5日前に注文が自動的に確定すると案内されています。",
+  },
+  {
+    question: "わんまいるは楽天やAmazonでも買える？",
+    answer:
+      "公式サイトのフッターに「わんまいる楽天市場店」「わんまいるYahoo!店」「わんまいるAmazon店」へのリンクがあり、モールの店舗でも購入できます（2026年12月8日確認）。ただし、定期お届けコースの会員価格（都度6,780円→定期6,280円）や初回限定5,780円は、公式サイトの会員特典・定期申込ページの案内です。モールでの品ぞろえ・価格・送料は店舗ごとに異なるため、各店舗の商品ページでご確認ください。",
+  },
+  {
+    question: "高齢の親に送ることはできる？",
+    answer:
+      "できます。公式FAQでは、送り主のクレジットカードで支払えること（子から親へ、親から子へなどの利用）が案内されています。健幸ディナーは湯せん・流水解凍、レンジで温めたい場合はトレー入りの美食弁当があります。献立は1週間に1種類のみで選べず、魚の頭・尾なども選べません。また公式FAQでは、糖尿病・腎臓病に対応した料理は用意していないとしています（いずれも2026年12月8日確認）。食事制限がある方は、主治医や管理栄養士に相談のうえでご検討ください。",
+  },
+  {
+    question: "わんまいるにクーポンはある？",
+    answer:
+      "2026年12月8日に公式サイト（トップ・よくある質問・ご利用ガイド・定期購入の申込ページ）を確認した範囲では、クーポンコードの案内は見当たりませんでした。公式で確認できた割引は、定期の初回限定価格（6,280円から500円引きの5,780円・過去に利用した方は対象外・申込ページの画像表記）と、わんまいる会員の定期価格（都度6,780円→6,280円）、購入金額の1%のポイント付与です。",
   },
 ];
 
@@ -217,7 +232,7 @@ const badReviewCategories: {
     title: "価格が高め（公式料金で確認）",
     reviews: [],
     comment:
-      "健幸ディナー5食セットは定期6,280円（1食約1,256円）＋送料1,080円と、冷凍宅配食の中では高価格帯です（2026年10月27日の公式サイト確認時点）。国産食材100%・手作り調理のコストを「健康への投資」と捉えられるかで評価が分かれます。食費最優先なら低価格帯サービスの方が向いています。",
+      "健幸ディナー5食セットは定期6,280円（1食約1,256円）＋送料1,080円と、冷凍宅配食の中では高価格帯です（2026年12月8日の公式サイト確認時点）。国産食材100%・手作り調理のコストを「健康への投資」と捉えられるかで評価が分かれます。食費最優先なら低価格帯サービスの方が向いています。",
   },
   {
     title: "湯煎解凍の手間がかかる",
@@ -236,14 +251,20 @@ const badReviewCategories: {
       },
     ],
     comment:
-      "湯煎・流水解凍は「味の仕上がり」とトレードオフの手間です。慣れれば主菜・副菜同時湯煎で10〜15分程度ですが、レンジ完結を求める人には不向きです。なお公式にはレンジ調理対応の「美食弁当（トレータイプ）」も別商品として用意されています（2026年10月27日確認）。",
+      "湯煎・流水解凍は「味の仕上がり」とトレードオフの手間です。慣れれば主菜・副菜同時湯煎で10〜15分程度ですが、レンジ完結を求める人には不向きです。なお公式にはレンジ調理対応の「美食弁当（トレータイプ）」も別商品として用意されています（2026年12月8日確認）。",
+  },
+  {
+    title: "献立は週替わりのおまかせで、苦手な品を外せない（公式の仕組みで確認）",
+    reviews: [],
+    comment:
+      "健幸ディナーは毎週決まった献立（主菜1品＋副菜2品×5食）が届く仕組みで、公式FAQは「1週間に1種類のみのご用意」としています。苦手な食材やメニューを個別に外す・差し替える方法は、公式サイト（よくある質問・定期商品ページ）では案内されていません（2026年12月8日確認）。品不足などでメニューが変わる場合がある旨の注記もあります。初回分は定期商品ページに献立が載っているので申込前に確認できます。2回目以降の献立は、公式の「今週のメニュー紹介」ページが12月8日時点で9〜10月分の掲載のままだったため、サポートセンターに問い合わせて、合わない週はスキップ（次回お届け予定日の6日前まで）で調整する使い方になります。",
   },
 ];
 
 export default function WanmairuReviewsPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2026-11-28T00:00:00+09:00",
+    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2026-12-08T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -270,13 +291,13 @@ export default function WanmairuReviewsPage() {
           <div className="flex items-center gap-3 mb-4"><span className="inline-block bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">口コミ・評判</span><span className="text-[10px] text-gray-400">PR掲載も含みます</span></div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2026-11-28">更新: 2026年11月28日（料金・送料を公式で再確認）</time><span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
+            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2026-12-08">更新: 2026年12月8日（料金・送料・支払い手数料・メニューを公式で再確認）</time><span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
         </div>{/* /subhead */}
         {/* 料金早見表（h1直下・2026-11-28 公式で確認） */}
         <section className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
-          <p className="font-bold text-base mb-3">わんまいる「健幸ディナー」の料金早見表（税込・2026年11月28日 公式で確認）</p>
+          <p className="font-bold text-base mb-3">わんまいる「健幸ディナー」の料金早見表（税込・2026年12月8日 公式で確認）</p>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -284,19 +305,23 @@ export default function WanmairuReviewsPage() {
                   <th className="border border-warm-border px-3 py-2 text-left">買い方</th>
                   <th className="border border-warm-border px-3 py-2 text-right">価格</th>
                   <th className="border border-warm-border px-3 py-2 text-right">1食あたり</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">送料込み1食（本州・四国・九州）</th>
+                  <th className="border border-warm-border px-3 py-2 text-right">送料込み1食（北海道・沖縄）</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ["定期 初回（1週間分・5食）", "5,780円", "1,156円"],
-                  ["定期（1週間に1回・5食）", "6,280円", "1,256円"],
-                  ["定期（2週間に1回・10食）", "12,560円", "1,256円"],
-                  ["都度購入（5食）", "6,780円", "1,356円"],
+                  ["定期 初回（1週間分・5食）", "5,780円", "1,156円", "約1,372円", "約1,685円"],
+                  ["定期（1週間に1回・5食）", "6,280円", "1,256円", "約1,472円", "約1,785円"],
+                  ["定期（2週間に1回・10食）", "12,560円", "1,256円", "約1,364円", "約1,521円"],
+                  ["都度購入（5食）", "6,780円", "1,356円", "約1,572円", "約1,885円"],
                 ].map((r) => (
                   <tr key={r[0]}>
                     <td className="border border-warm-border px-3 py-2">{r[0]}</td>
                     <td className="border border-warm-border px-3 py-2 text-right">{r[1]}</td>
                     <td className="border border-warm-border px-3 py-2 text-right">{r[2]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[3]}</td>
+                    <td className="border border-warm-border px-3 py-2 text-right">{r[4]}</td>
                   </tr>
                 ))}
               </tbody>
@@ -307,9 +332,10 @@ export default function WanmairuReviewsPage() {
             <li>送料（1回のお届けごと）: 本州・四国・九州 1,080円、北海道・沖縄 2,645円。注文金額による送料無料の設定はありません</li>
             <li>定期は回数の縛りがなく、休止・解約は次回お届け予定日の6日前までにサポートセンターへ連絡します</li>
             <li>お試しセット（少量の単発セット）は現在販売されていません</li>
+            <li>支払いは代金引換（手数料330円／1万円以上440円）・クレジットカード・Amazon Pay・atone 翌月払い（請求手数料あり）など。銀行振込は定期購入に使えません（詳しくは<a href="#payment" className="text-accent underline">支払い方法と手数料</a>）</li>
           </ul>
           <p className="text-xs text-warm-gray">
-            ※出典: わんまいる公式 <a href="https://www.onemile.jp/product/370" target="_blank" rel="noopener noreferrer" className="underline">定期お届けコース（1週間）</a>・<a href="https://www.onemile.jp/product/371" target="_blank" rel="noopener noreferrer" className="underline">（2週間）</a>・<a href="https://www.onemile.jp/product-buy-form/teiki-dinner" target="_blank" rel="noopener noreferrer" className="underline">定期購入の申込ページ</a>（初回価格は同ページの画像の表記）・<a href="https://www.onemile.jp/fs/q_a" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://www.onemile.jp/fs/info" target="_blank" rel="noopener noreferrer" className="underline">ご利用ガイド</a>。いずれも2026年11月28日確認。1食あたりは当サイトが5食で割って算出しています。
+            ※出典: わんまいる公式 <a href="https://www.onemile.jp/product/370" target="_blank" rel="noopener noreferrer" className="underline">定期お届けコース（1週間）</a>・<a href="https://www.onemile.jp/product/371" target="_blank" rel="noopener noreferrer" className="underline">（2週間）</a>・<a href="https://www.onemile.jp/product-buy-form/teiki-dinner" target="_blank" rel="noopener noreferrer" className="underline">定期購入の申込ページ</a>（初回価格は同ページの画像の表記）・<a href="https://www.onemile.jp/fs/q_a" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>・<a href="https://www.onemile.jp/fs/info" target="_blank" rel="noopener noreferrer" className="underline">ご利用ガイド</a>。いずれも2026年12月8日確認。1食あたりは当サイトが食数で割って算出し、送料込み1食は1回のお届けにつき送料1回分（本州・四国・九州1,080円／北海道・沖縄2,645円）を足して食数で割った当サイトの計算です（2週間分10食は1回のお届けとして計算。代引き等の手数料は含みません）。
           </p>
         </section>
 
@@ -348,7 +374,7 @@ export default function WanmairuReviewsPage() {
             ["食材", "国産食材100%・調理工程で合成保存料・合成着色料不使用（公式FAQ）"],
             ["調理方法", "湯煎解凍 or 流水解凍"],
             ["配送", "ヤマト運輸クール宅急便"],
-            ["送料", "本州・四国・九州1,080円、北海道・沖縄2,645円（公式FAQ・2026年10月27日確認）"],
+            ["送料", "本州・四国・九州1,080円、北海道・沖縄2,645円（公式FAQ・2026年12月8日確認）"],
             ["定期購入", "あり（1週間に1回1週間分／2週間に1回2週間分のコース。回数しばりなし・スキップ可）"],
             ["解約・休止", "いつでも可（回数しばりなし）・次回お届け予定日の6日前までにサポートセンターへ連絡（電話・メール・フォーム）"],
           ]}
@@ -446,11 +472,26 @@ export default function WanmairuReviewsPage() {
           </p>
         </div>
 
+        <SubHeading>味の濃さの目安：1食（主菜＋副菜2品）の塩分</SubHeading>
+        <p className="text-sm mb-3 leading-relaxed">「薄味」「物足りない」という評価の根拠として、公式の定期商品ページに載っている初回お届けメニュー（2026年12月8日に表示されていた5セット）の栄養表示から、1食ぶんの塩分を当サイトで足し合わせました。</p>
+        <ComparisonTable
+          headers={["セット（主菜）", "主菜", "副菜2品", "1食の塩分"]}
+          rows={[
+            ["北海道産 天然ぶりと大根の旨煮", "1.4g", "0.1g＋0.3g", "1.8g"],
+            ["北海道産カレイ一夜干しの塩焼き", "1.2g", "0.5g＋0.3g", "2.0g"],
+            ["みやぎ森林鶏の筑前煮", "1.7g", "1.0g＋1.0g", "3.7g"],
+            ["国産若鶏モモ肉のローストチキン", "1.3g", "0.0g＋0.4g", "1.7g"],
+            ["鳥取県産大山豚とキャベツの味噌炒め（回鍋肉）", "1.0g", "0.6g＋0.7g", "2.3g"],
+          ]}
+        />
+        <p className="text-sm mb-3 leading-relaxed">5食の幅は<strong>1.7〜3.7g、平均2.3g</strong>で、公式FAQの「献立5食の平均で塩分3.5g未満」の範囲に収まっています。和食の煮物（筑前煮）は副菜も含めて塩分が高めで、洋風のローストチキンや焼き魚は低めでした。週ごとに献立が変わるため、ほかの週では幅が変わります。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.onemile.jp/product/370" target="_blank" rel="noopener noreferrer" className="underline">わんまいる公式 健幸ディナー定期お届けコース（1週間）</a>の初回お届けメニュー欄（2026年12月8日確認）。1食の塩分は当サイトの合計値です。量（グラム数）は、公式が2025年8月のお知らせで「主菜・副菜の容量表記を外す（栄養成分の表記のみにする）」とし、よくある質問でも「量のお届け基準値は設定していない」としているため、この記事では比べていません。セット全体の大きさは、公式FAQで縦18cm×横25cm×幅7cmほど（食パン2斤くらい）と案内されています。</p>
+
         <SectionHeading id="price">料金・送料を解説</SectionHeading>
         <p className="text-xs text-warm-gray mb-4">
-          ※本セクションの料金・送料は2026年11月28日に編集部がわんまいる公式サイト（onemile.jp）で直接確認した金額（税込）です。最新の金額・キャンペーンは公式サイトでご確認ください。
+          ※本セクションの料金・送料・支払い手数料は2026年12月8日に編集部がわんまいる公式サイト（onemile.jp）で直接確認した金額（税込）です。最新の金額・キャンペーンは公式サイトでご確認ください。
         </p>
-        <SubHeading>健幸ディナーの料金（2026年11月28日公式確認）</SubHeading>
+        <SubHeading>健幸ディナーの料金（2026年12月8日公式確認）</SubHeading>
         <ComparisonTable
           headers={["プラン", "セット内容", "価格（税込）", "1食あたり"]}
           rows={[
@@ -460,12 +501,38 @@ export default function WanmairuReviewsPage() {
             ["定期 初回限定（1週間分）", "5食セット（定期購入価格から500円引き・過去に利用した方は対象外）", "5,780円", "約1,156円"],
           ]}
         />
-        <SubHeading>送料（2026年11月28日公式確認）</SubHeading>
+        <SubHeading>送料（2026年12月8日公式確認）</SubHeading>
         <ComparisonTable
           headers={["エリア", "送料（税込）"]}
           rows={[["本州・四国・九州", "1,080円"], ["北海道", "2,645円"], ["沖縄", "2,645円"]]}
         />
-        <p className="text-sm mb-6 leading-relaxed">送料込みの実質1食単価は、定期購入の場合<strong>本州で約1,472円、北海道・沖縄で約1,785円</strong>です。冷凍宅配食の中でも明確に高価格帯ですが、国産食材100%・手作り調理というクオリティを「健康への投資」として選ぶ層に支持されています。なお、編集部が主要18社の料金・送料を公式サイトで直接確認して送料込み1食実質単価に正規化した<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline">宅食料金白書2026</Link>も公開しているので、他社との価格感の比較に活用してください。</p>
+        <p className="text-sm mb-6 leading-relaxed">送料込みの実質1食単価は、定期購入（1週間に1回・5食）の場合<strong>本州・四国・九州で約1,472円、北海道・沖縄で約1,785円</strong>です（当サイト計算）。送料は注文数に関わらず1回のお届けごとに一律なので、2週間に1回・10食のコースにすると本州で約1,364円まで下がります。冷凍宅配食の中でも明確に高価格帯ですが、国産食材100%・手作り調理というクオリティを「健康への投資」として選ぶ層に支持されています。なお、編集部が主要18社の料金・送料を公式サイトで直接確認して送料込み1食実質単価に正規化した<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline">宅食料金白書2026</Link>も公開しているので、他社との価格感の比較に活用してください。</p>
+
+        <div id="payment" className="scroll-mt-20" />
+        <SubHeading>支払い方法と手数料（2026年12月8日公式確認）</SubHeading>
+        <ComparisonTable
+          headers={["支払い方法", "手数料（税込）", "注意点"]}
+          rows={[
+            ["代金引換", "1万円未満 330円／1万円以上 440円", "ご利用ガイドでは3万円以上は代引き不可"],
+            ["クレジットカード", "なし", "VISA・Master・JCB・アメックス・ダイナース。1回払いのみ。請求確定は発送日"],
+            ["Amazon Pay", "なし", "あとから他の支払い方法へ変えるには新たな申込みが必要"],
+            ["atone 翌月払い（コンビニ／口座振替）", "請求手数料あり（下記）", "翌月にまとめて支払い。利用上限額あり"],
+            ["銀行振込", "振込手数料は利用者負担", "定期購入には使えない。7日以内に入金が確認できないとキャンセル"],
+          ]}
+        />
+        <p className="text-sm mb-3 leading-relaxed">atone 翌月払いの請求手数料は、公式のご利用ガイドで「2026年8月ご利用分（9月ご請求）以降」として、コンビニ端末／銀行ATM（Pay-easy）249円、電子バーコード（コンビニ）249円、はがき請求書（コンビニ）349円、口座振替99円と案内されています。公式のよくある質問のページには、変更前の「請求手数料209円（2025年8月1日以降の新規登録者は口座振替も99円）」の記載が残っているため、実際の金額はatoneの請求内容でご確認ください。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: わんまいる公式 <a href="https://www.onemile.jp/fs/info" target="_blank" rel="noopener noreferrer" className="underline">ご利用ガイド</a>・<a href="https://www.onemile.jp/fs/q_a" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>（2026年12月8日確認）。手数料が掛からないのはクレジットカードとAmazon Payです。</p>
+
+        <SubHeading>健幸ディナー・美食弁当・単品の違い（2026年12月8日公式確認）</SubHeading>
+        <ComparisonTable
+          headers={["買い方", "中身・温め方", "価格（税込）"]}
+          rows={[
+            ["健幸ディナー（定期）", "主菜1品＋副菜2品×5食（15袋）。湯せん・流水解凍。献立は週替わりのおまかせ", "1週間分5食 6,280円（初回5,780円）・2週間分10食 12,560円"],
+            ["美食弁当（トレータイプ・定期）", "主菜1品＋副菜2品を1トレーに詰めた冷凍弁当（おかずのみ）。電子レンジ解凍。食材・調味料まで食品添加物無添加（公式の自社基準）", "定期一覧に 6,280円・12,560円の2コース"],
+            ["単品（都度注文）", "惣菜・汁物などを1品から購入", "例: 12月8日の売れ筋5品は 354〜590円"],
+          ]}
+        />
+        <p className="text-sm mb-6 leading-relaxed">美食弁当はトレー1食分が縦15cm×横20cm×厚み3.5cmで、1か月分の1食平均で「たんぱく質15g以上・糖質30g以下・塩分2.5g未満・300kcal以下」と案内されています。健幸ディナーは湯せん・流水解凍のぶん皿に盛り付けて食べる形、美食弁当はレンジで温めてトレーのまま食べられる形です。単品は定期と同時に申し込めず、定期の荷物に同梱したい場合は購入時の備考欄に「定期同梱希望」と書く案内です（出典: <a href="https://www.onemile.jp/product-buy-form/tray-type" target="_blank" rel="noopener noreferrer" className="underline">美食弁当の定期申込ページ</a>・<a href="https://www.onemile.jp/product/list/70_75" target="_blank" rel="noopener noreferrer" className="underline">美食弁当の定期一覧</a>・<a href="https://www.onemile.jp/product/370" target="_blank" rel="noopener noreferrer" className="underline">健幸ディナー定期商品ページ</a>・よくある質問、2026年12月8日確認）。</p>
 
         <SectionHeading id="howto">湯煎解凍の手順と美味しく食べるコツ</SectionHeading>
         <div className="space-y-3 mb-6">
@@ -526,7 +593,7 @@ export default function WanmairuReviewsPage() {
           <p className="font-bold text-sm mb-3">わんまいる まとめ</p>
           <div className="space-y-2 text-sm leading-relaxed">
             <p>わんまいるは<strong>国産食材100%・手作り調理</strong>にこだわった、冷凍宅食の中でもプレミアムなサービスです。</p>
-            <p>1食約1,256円〜（定期5食6,280円・2026年10月27日公式確認）と価格は高めですが、「ほっこりする美味しさ」といった出典付きの評価は他社にない魅力です。特に煮魚や煮物などの和食は、口コミで高い評価を得ています。</p>
+            <p>1食約1,256円〜（定期5食6,280円・送料込みは本州で約1,472円・2026年12月8日公式確認）と価格は高めですが、「ほっこりする美味しさ」といった出典付きの評価は他社にない魅力です。特に煮魚や煮物などの和食は、口コミで高い評価を得ています。</p>
             <p>湯煎解凍は慣れれば10〜15分で完了します。レンジ加熱とは仕上がりの差を実感できるはずです。最新のお試し・キャンペーン情報は公式サイトで確認のうえ、まずは1回分でその味を確かめてみてください。</p>
           </div>
         </div>
