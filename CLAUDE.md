@@ -993,3 +993,7 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 🚨訂正: レビュー投稿クーポン 500円→5%（公式FAQ）、支払いの LINE Pay を削除（公式FAQは PayPay のみ）
 - 追加: 全種セット 8,406円（セール表示）・おにぎり3種セット・送料込み1個あたり表・クーポン表・発送目安・ギフト・公式お客様の声の短い引用2件・FAQ4問、title【2026年12月】・最終更新日表示・dateModified/sitemap 本頁のみ 12-07
 - 残り（商品ページ 429）: おやきのアレルゲン・公式レビュー★・パサつき口コミ・定期価格の再確認。詳細 growth/ukezara-serp/2026-12-07/tedemogu.md
+
+### 2026-12-08 0:00 受け皿強化: nosh・ヨシケイ・わんまいる・GREEN SPOON・モグモを公式 12/8 で再照合し 12/4 差分を反映（source 520eb2c / deploy 6830cee7d・precheck 150頁 全項目OK・計測リンク 651→651 md5 一致）
+- 差分メモ: ~/.openclaw/workspace/growth/ukezara-serp/2026-12-08/takushoku.md。🚨訂正はわんまいる送料FAQの「税別」誤記のみ（公式は税込）
+- sitemap は5本のみ 12-08（build 由来の他の変更は作業前の値に戻した）。Indexing 5/5 200
