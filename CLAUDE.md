@@ -997,3 +997,7 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 ### 2026-12-08 0:00 受け皿強化: nosh・ヨシケイ・わんまいる・GREEN SPOON・モグモを公式 12/8 で再照合し 12/4 差分を反映（source 520eb2c / deploy 6830cee7d・precheck 150頁 全項目OK・計測リンク 651→651 md5 一致）
 - 差分メモ: ~/.openclaw/workspace/growth/ukezara-serp/2026-12-08/takushoku.md。🚨訂正はわんまいる送料FAQの「税別」誤記のみ（公式は税込）
 - sitemap は5本のみ 12-08（build 由来の他の変更は作業前の値に戻した）。Indexing 5/5 200
+
+### 2026-12-08 深夜2時 kwexp（競合 mothers-mkt.jp・delivery-lunch.news.mynavi.jp の queue・初回＝12/7 自動採用）: 新規0本（ビルド・deploy なし）
+- 空欄4語すべて skip: おまめし 口コミ（公式 omamesi.jp お知らせ 2026/09/15＝2026年12月15日閉店・12/15以降の定期受注は全てキャンセル＝朝に確認）／ウーディッシュ（ニチレイフーズ公式楽天ショップ一覧「在庫限り・9月販売終了」・商品ページ wd07 404・wellness.nichirei.co.jp に掲載なし。既存 nichirei-foods-direct-kuchikomi に注記を足すかは朝に確認）／モアザンデリ（公式サイトが見つからず販売継続を確認できない＝朝に確認）／匠の和ごころ御膳 口コミ（販売元ベルーナグルメ公式 belluna-gourmet.com 403＝回避せず・ほほえみ御膳と同じ扱い）
+- queue 空欄 0（mothers-mkt・delivery-lunch の作れる語0）
