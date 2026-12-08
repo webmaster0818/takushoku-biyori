@@ -189,6 +189,7 @@ ARTICLE = {
         ("/articles/medimeal-kuchikomi/", "メディミールの口コミ・評判"),
         ("/articles/shokutakubin-reviews/", "食宅便の口コミ・評判"),
         ("/articles/sugisapo-deli-kuchikomi/", "スギサポdeliの口コミ・評判（スギ薬局の冷凍宅配食）"),
+        ("/articles/kenko-kanrishoku-joint/", "健康管理食ジョイントの料金・送料・定期の条件"),
         ("/articles/takushoku-ryokin-hakusho/", "宅食料金白書"),
         ("/articles/kenko-chokkyubin-kuchikomi/", "健康直球便の口コミ・評判（たんぱく・塩分調整食ほか）"),
         ("/articles/tounyoubyou-takuhai-bento/", "糖尿病の方向けの宅配弁当（7コースの栄養基準）"),

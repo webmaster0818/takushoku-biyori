@@ -335,6 +335,7 @@ export default function KaigoshokuTakuhaiPage() {
             <li><Link href="/articles/benesse-ouchigohan/" className="text-accent hover:text-accent-dark transition-colors">ベネッセのおうちごはんの料金・コース・送料</Link></li>
             <li><Link href="/articles/koureisha-tanpakushitsu/" className="text-accent hover:text-accent-dark transition-colors">高齢者のたんぱく質と宅配弁当</Link></li>
             <li><Link href="/articles/koureisha-shokujiryou/" className="text-accent hover:text-accent-dark transition-colors">高齢者の食事量と宅配弁当</Link></li>
+            <li><Link href="/articles/kenko-kanrishoku-joint/" className="text-accent hover:text-accent-dark transition-colors">健康管理食ジョイントの料金・送料・定期の条件</Link></li>
           </ul>
         </div>
 
