@@ -1013,3 +1013,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - skip: ハーモグ（hemog.jp は売り出し中ドメイン・アーカイブは 2023/6 で 301＝販売継続を確認できない・朝に確認）／グッドミールラボ（HANKYU FOOD 通販が緊急点検で 503・定期便サイト subsc.hh-online.jp は「サービス終了のお知らせ」＝販売状況を確認できない・朝に確認）／冷凍弁当 ボリューム（内容量 g を公表する社が少なく「ボリューム」の公式基準もない＝高級・美味しい と同じ判断・朝に確認）。queue 空欄 0（pote-chil の作れる語0）
 - 導線: kaigoshoku・jinzobyo→ジョイント（[no-lastmod] eb5335e）
 - sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規1本と /articles/ のみ 12-09。build 約12秒
+
+### 2026-12-09 朝ルーチン: magokoro-care-reviews のボリューム欄（まごころケア食 約180g）を公式で照合＋点検 C3 返信 ✅本番（source 107ec70・637960f / deploy 1cc3b6a1d・precheck 154頁 全項目OK（[16] 参考2件のみ）・計測リンク html 651→651）
+- 公式 12/9（magokoro-care-shoku.com はヘッドレス Chrome・ASP ドメインは host-resolver で遮断）: 商品ページ /products/detail/2（健康バランス）・/faq.html とも内容量（g）の記載なし。記載は容器サイズのみ（FAQ：5コース 縦15.8×横18×高さ2.8cm／商品ページ：縦16.5×横18×高さ3.05cm＝公式内で食い違い）。180g の出どころは OZmall /healthcare/food/article/40178/（「健康バランス食」コースでも180g）。
+- 変更: 比較表のボリューム「約180g」→「公式に記載なし（OZmallの記事では健康バランス食180g）」、悪い口コミ見出し・デメリット見出しの「（約180g）」を外し、本文を OZmall の値と明記・公式FAQの容器サイズを追記、表下注記・更新日・dateModified 12/9。nosh 約250g・三ツ星 約200〜280g・ウェルネス 約200g は未照合のまま（次回）。
+- ⚠️ prebuild（generate-sitemap.mjs）が sitemap の lastmod を30本書き換えた→ 637960f で作業前の値に戻し本頁のみ 12-09。Indexing 429 → sitemap 再送。
+- 点検 trust-audit 12/9: shokutakubin-reviews「当サイトが確認した範囲では、実食レビューメディアの評価は…」＝第三者メディア（OZmall 等）の実食評価の紹介で当サイトの体験主張ではない＝誤検知／「監修:」（shokutakubin・super-vs-takuhai-reitou-bento）は判断待ち・不変。
