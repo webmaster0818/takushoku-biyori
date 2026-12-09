@@ -1191,6 +1191,7 @@ export default function MitsuboshiFarmReviewsPage() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/articles/mitsuboshi-tenkabutsu/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームの添加物（全メニューの原材料表示を集計）</Link></li>
             <li><Link href="/articles/mitsuboshi-app/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームのアプリでできること</Link></li>
+            <li><Link href="/articles/mitsuboshi-plan-henkou/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームのコース変更（プラン・食数の変更手順）</Link></li>
             <li><Link href="/articles/mitsuboshi-tapioca/" className="text-accent hover:text-accent-dark transition-colors">三ツ星ファームのタピオカ（黒糖・抹茶の作り方と栄養成分）</Link></li>
             <li>
               <Link
