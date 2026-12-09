@@ -1019,3 +1019,10 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 変更: 比較表のボリューム「約180g」→「公式に記載なし（OZmallの記事では健康バランス食180g）」、悪い口コミ見出し・デメリット見出しの「（約180g）」を外し、本文を OZmall の値と明記・公式FAQの容器サイズを追記、表下注記・更新日・dateModified 12/9。nosh 約250g・三ツ星 約200〜280g・ウェルネス 約200g は未照合のまま（次回）。
 - ⚠️ prebuild（generate-sitemap.mjs）が sitemap の lastmod を30本書き換えた→ 637960f で作業前の値に戻し本頁のみ 12-09。Indexing 429 → sitemap 再送。
 - 点検 trust-audit 12/9: shokutakubin-reviews「当サイトが確認した範囲では、実食レビューメディアの評価は…」＝第三者メディア（OZmall 等）の実食評価の紹介で当サイトの体験主張ではない＝誤検知／「監修:」（shokutakubin・super-vs-takuhai-reitou-bento）は判断待ち・不変。
+
+### 2026-12-10 深夜2時 kwexp（競合 mugimrblog.com・shokuji-takuhai.com の queue・初回＝12/9 自動採用）: 新規2記事 ✅本番反映（source 8a0613b・8e12339 / deploy 213ceacd3・本番反映約2分・precheck 153頁 全項目OK（[16] 参考2件のみ。1回目 [11b] description 164字→短縮して再ビルド）・trust-audit check_page 新規2ページ指摘0・heading-lint 既存「まとめ」のみ・計測リンク html 652→656＝新規 wellness-dining-soup の W3533K 4件のみ増・他は作業前 deploy と md5 一致）
+- 三ツ星ファーム コース変更 56 → `mitsuboshi-plan-henkou`（公式FAQ Helpfeel「プラン変更について」＝停止→プラン追加／お得なプラン中は電話・メール、「お得なプランに変更する際の利用条件」の条件表画像〔冷凍庫→よりどり・長期→よりどり・冷凍庫→長期＝手数料あり、長期→冷凍庫＝なし・回数リセット、14⇔21食＝なし・回数引き継ぎ〕、/plans・longtermplan/04・freezer/02 の価格〔よりどり 6,485/11,458/14,918・お得2プラン 14食9,946/21食12,650〕で差額表を当サイト計算。FAQ 内の「次回出荷予定日の4日前に確定」と「お届け予定日の7日前」は両方の文言のまま）。公式リンクのみ（計測リンクなし・mitsuboshi-app と同じ）
+- ウェルネスダイニング スープ 40 → `wellness-dining-soup`（/soup/products/s520/＝からだ想いスープ〔旧 野菜を楽しむスープ食を袋タイプにリニューアル〕・7メニュー・平均栄養価・7/14/21食 5,378/10,681/15,973円、?repeat=1 の定期送料〔14・21食無料・7食440円・都度880円〕、/faq/soup/、おみおつけ o610）。公式内の食い違い3点（FAQ の容器サイズ・定期送料の8/12食表記・ページ名）を記事に併記。計測リンクは wellness-dining-coupon と同じ W3533K を転記（開いていない）。0:00 受け皿で wellness-dining-reviews に入ったスープ料金の1行とは、メニュー・栄養・送料込み単価・おみおつけ比較で書き分け
+- 導線: mitsuboshi-farm-reviews→コース変更、wellness-dining-reviews→スープ（関連記事・[no-lastmod]）
+- sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規2本と /articles/ のみ 12-10。build 約12秒
+- queue 空欄 0（mugimrblog・shokuji-takuhai の作れる語0）
