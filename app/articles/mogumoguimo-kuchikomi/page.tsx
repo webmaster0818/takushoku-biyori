@@ -6,6 +6,8 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "赤ちゃん用の歯固め干し芋「MOGUMOGUいも（もぐもぐいも）」の口コミ・評判を、楽天・Amazonのレビューと実際に与えた家庭の記事から出典付きで紹介します。九州産紅はるかのみ・添加物不使用、生後6ヵ月頃からという公式表示、価格と購入先、与えるときの注意点を2026年10月23日の公式情報で確認しました。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mogumoguimo-kuchikomi/";
+const AFF_URL = "https://t.felmat.net/fmcl?ak=X99865.1.B143560C.B1357443"; // felmat 12/10
+const AFF_IMP = "https://t.felmat.net/fmimp/X99865.B143560C.B1357443";
 const OFFICIAL_URL = "https://cart.hanna-saku.jp/shop/products/mogumoguimo-01";
 
 export const metadata: Metadata = {
@@ -147,8 +149,8 @@ function SourcedReview({ review, tone }: { review: SourcedReviewItem; tone: "goo
 function OfficialButton({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
-      <p className="text-[10px] text-gray-400 mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+      <a href={AFF_URL} target="_blank" rel="nofollow noopener sponsored" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+      <p className="text-[10px] text-gray-400 mt-2">PR・本記事はアフィリエイト広告を含みます</p>
     </div>
   );
 }
@@ -284,8 +286,9 @@ export default function MogumoguimoKuchikomiPage() {
             </div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・在庫は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
-          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">MOGUMOGUいも 公式サイトで在庫・価格を見る →</a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          <a href={AFF_URL} target="_blank" rel="nofollow noopener sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">MOGUMOGUいも 公式サイトで在庫・価格を見る →</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
+          <div className="text-center mt-4"><a href="https://t.felmat.net/fmcl?ak=X99865.1.E143928P.B1357443" target="_blank" rel="nofollow noopener sponsored"><img src="https://t.felmat.net/fmimg/X99865.E143928P.B1357443" width="300" height="250" alt="MOGUMOGUいも" style={{ border: 0, maxWidth: "100%", height: "auto" }} /></a></div>
         </div>
 
         <TableOfContents />

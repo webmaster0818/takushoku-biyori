@@ -6,6 +6,8 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "子どものための無添加おやつ定期便「MOGUMOGUおやつ便（もぐもぐおやつ便）」の中身・料金・解約方法を、2026年10月23日の公式情報で確認しました。月2,980円（税込・送料込み）でMOGUMOGUいも3つと毎月変わる国産おやつ3つが届きます。口コミ・注意点・向いている家庭も出典付きで解説します。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mogumogu-oyatsubin-kuchikomi/";
+const AFF_URL = "https://t.felmat.net/fmcl?ak=O10310C.1.5146549A.B1357443"; // felmat 12/10
+const AFF_IMP = "https://t.felmat.net/fmimp/O10310C.5146549A.B1357443";
 const OFFICIAL_URL = "https://cart.hanna-saku.jp/shop/products/mogumoguoyatsu-002_first";
 
 export const metadata: Metadata = {
@@ -147,8 +149,8 @@ function SourcedReview({ review, tone }: { review: SourcedReviewItem; tone: "goo
 function OfficialButton({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
-      <p className="text-[10px] text-gray-400 mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+      <a href={AFF_URL} target="_blank" rel="nofollow noopener sponsored" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+      <p className="text-[10px] text-gray-400 mt-2">PR・本記事はアフィリエイト広告を含みます</p>
     </div>
   );
 }
@@ -279,8 +281,8 @@ export default function MogumoguOyatsubinKuchikomiPage() {
             </div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・在庫は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
-          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">MOGUMOGUおやつ便 公式サイトで内容を見る →</a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          <a href={AFF_URL} target="_blank" rel="nofollow noopener sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">MOGUMOGUおやつ便 公式サイトで内容を見る →</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />
