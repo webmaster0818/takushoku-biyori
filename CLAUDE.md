@@ -1026,3 +1026,8 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 導線: mitsuboshi-farm-reviews→コース変更、wellness-dining-reviews→スープ（関連記事・[no-lastmod]）
 - sitemap: build が既存URLの lastmod を動かしたため作業前の値に戻し、新規2本と /articles/ のみ 12-10。build 約12秒
 - queue 空欄 0（mugimrblog・shokuji-takuhai の作れる語0）
+
+### 2026-12-10 朝ルーチン: nosh のボリューム「約250g」を公式FAQで照合＋点検 C3 返信 ✅本番（source 9f1f7d5 / deploy b56967735・precheck 153頁 全項目OK（[16] 参考2件のみ）・計測リンク html 656→656 md5 一致・本番反映約5分）
+- 公式 12/10: nosh.jp/faq/answer/104「プレミアムメニュー・ボリュームメニューとは」（JS 描画＝ヘッドレス Chrome・ASP ドメインは host-resolver で遮断）＝「通常メニューの重量が平均240gのところ、製品重量300gを目指したボリューム満点のメニュー」。/faq/answer/50 はメインプレート容器 18×16.5×4.5cm。/menu の data-menu-food-weight（非表示の属性）は主菜 販売中85品で 230〜307g・中央値237g（記事には使わず、FAQ の文言だけを使用）
+- 変更: magokoro-care-reviews 比較表の nosh ボリューム「約250g」→「通常メニューは平均240g（ボリュームメニューは300gが目安）」・デメリット本文・表下注記（12/10 確認）・更新日/dateModified 12/10、shokutakubin-reviews 本文の「nosh（約250g）」→公式FAQの平均240g。三ツ星 約200〜280g・ウェルネス 約200g は未照合のまま（次回）。sitemap は magokoro のみ 12-10（build 由来の書き換えは戻した）。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 点検 trust-audit 12/10（4頁）: 「監修: 宅食びより編集部」3頁は判断待ち・不変／mamano-kyushoku-reviews「筆者の家族で実食 幼児も食べ」＝HAPPINESS! magazine（ティップネス）記事の要約表の行で第三者の体験（表の前置きに「当サイトの要約」と明記）＝誤検知／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
