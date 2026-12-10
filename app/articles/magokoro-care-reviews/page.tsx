@@ -149,7 +149,7 @@ function StarRating({ count }: { count: number }) {
 export default function MagokoroCareReviewsPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-04-16T00:00:00+09:00", dateModified: "2026-12-09T00:00:00+09:00",
+    datePublished: "2026-04-16T00:00:00+09:00", dateModified: "2026-12-10T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -179,7 +179,7 @@ export default function MagokoroCareReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-16">公開: 2026年4月16日</time>
-            <time dateTime="2026-12-09">更新: 2026年12月9日</time>
+            <time dateTime="2026-12-10">更新: 2026年12月10日</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
@@ -417,7 +417,7 @@ export default function MagokoroCareReviewsPage() {
 
         {[
           { num: 1, title: "味のクオリティはnosh・三ツ星ファームに劣る", text: "味のレベルはnoshや三ツ星ファームに一歩及びません。まごころケア食は「家庭料理的な素朴な味わい」で、レストラン級の感動体験はありません。ただし「まずい」というレベルでは全くなく、毎日食べても飽きない安定した味付けです。価格差（nosh612円 vs まごころ394円）を考えれば十分なクオリティと言えます。" },
-          { num: 2, title: "ボリュームが少なめ", text: "OZmallの記事では健康バランス食で180gとされ、宅配弁当の中でもやや少なめです（公式は内容量を公表していません）。nosh（約250g）、三ツ星ファーム（約200〜280g）と比べるとコンパクト。成人男性はもちろん、女性でも「おかずだけでは足りない」と感じる可能性が十分にあります。ご飯・汁物・サラダを別途用意する前提で考えましょう。ダイエット目的なら逆にちょうど良いサイズ感です。" },
+          { num: 2, title: "ボリュームが少なめ", text: "OZmallの記事では健康バランス食で180gとされ、宅配弁当の中でもやや少なめです（公式は内容量を公表していません）。nosh（公式FAQで通常メニューの重量は平均240g）、三ツ星ファーム（約200〜280g）と比べるとコンパクト。成人男性はもちろん、女性でも「おかずだけでは足りない」と感じる可能性が十分にあります。ご飯・汁物・サラダを別途用意する前提で考えましょう。ダイエット目的なら逆にちょうど良いサイズ感です。" },
           { num: 3, title: "メニューが選べない・副菜のバリエーション不足", text: "おまかせ制でメニューは選べません。noshのように「好きなものだけ選ぶ」楽しみはなく、副菜が似たパターンになりがちです。食事を「楽しみ」として捉えたい方には物足りないかもしれません。ただし、コストを最優先に考えるなら、この点は許容範囲でしょう。" },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
@@ -521,7 +521,7 @@ export default function MagokoroCareReviewsPage() {
             ["1食あたり最安", "394円〜", "612円〜", "711円〜", "約752円〜（税込÷食数）"],
             ["初回お試し", "1食190円（14食2,660円）", "1回目1,500円・2回目1,000円・3回目500円OFF（合計3,000円）", "14食・21食は初回送料無料", "お試し注文は送料無料"],
             ["味の評価", "★★★☆☆", "★★★★☆", "★★★★★", "★★★☆☆"],
-            ["ボリューム", "公式に記載なし（OZmallの記事では健康バランス食180g）", "約250g", "約200〜280g", "約200g"],
+            ["ボリューム", "公式に記載なし（OZmallの記事では健康バランス食180g）", "通常メニューは平均240g（ボリュームメニューは300gが目安）", "約200〜280g", "約200g"],
             ["メニュー選択", "おまかせ", "自由に選べる", "自由に選べる", "おまかせ"],
             ["送料", "980円", "1,023円〜（地域別）", "990円（北海道・沖縄2,500円）", "定期14・21食 無料（7食440円）"],
             ["定期の解約の締切", "次回お届け日の6日前16時まで", "お届け予定日の4〜5日前（地域で異なる）・初回分はキャンセル不可", "次回出荷予定日の4日前まで・初回分は解約不可", "次回お届け予定日の1週間前まで（契約期間の縛りなし）"],
@@ -531,7 +531,7 @@ export default function MagokoroCareReviewsPage() {
           ]}
         />
 
-        <p className="text-xs text-warm-gray -mt-4 mb-6">※nosh・三ツ星ファーム・ウェルネスダイニングの1食あたり最安・初回お試し・送料・解約の締切・冷凍庫の条件は、2026年12月8日に各社の公式サイトで確認しました（税込。1食あたりは税込価格÷食数で算出）。まごころケア食の値は2026年12月7日の確認です。ウェルネスダイニングのアプリは2026年10月14日の確認です。ボリュームの欄のうち、まごころケア食は2026年12月9日に公式サイト（商品ページ・よくある質問）で内容量の記載がないことを確認しました。nosh・三ツ星ファーム・ウェルネスダイニングのボリュームは今回の再確認の対象外です。</p>
+        <p className="text-xs text-warm-gray -mt-4 mb-6">※nosh・三ツ星ファーム・ウェルネスダイニングの1食あたり最安・初回お試し・送料・解約の締切・冷凍庫の条件は、2026年12月8日に各社の公式サイトで確認しました（税込。1食あたりは税込価格÷食数で算出）。まごころケア食の値は2026年12月7日の確認です。ウェルネスダイニングのアプリは2026年10月14日の確認です。ボリュームの欄のうち、まごころケア食は2026年12月9日に公式サイト（商品ページ・よくある質問）で内容量の記載がないことを確認しました。noshは2026年12月10日に公式のよくある質問（「プレミアムメニュー・ボリュームメニューとは」）で、通常メニューの重量が平均240g、ボリュームメニューは製品重量300gを目指したメニューと記載されていることを確認しました。三ツ星ファーム・ウェルネスダイニングのボリュームは今回の再確認の対象外です。</p>
 
         <div className="table-wrapper mb-6">
           <table className="w-full text-sm border-collapse">
