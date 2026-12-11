@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-01T00:00:00+09:00",
+    modifiedTime: "2026-12-11T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -48,7 +48,12 @@ const faqData = [
   {
     question: "お試しはありますか？メニューは選べますか？",
     answer:
-      "お試し専用のセットは公式サイトの商品一覧にはありません（2026年10月24日時点）。定期便の初回が25%OFFになるため、4食の定期便（4,110円）が最も安く始められる方法です。初回のメニューは選べず、プランごとの候補からランダムに届きます。定期便の2回目以降はマイページからメニューを選べます。",
+      "お試し専用のセットは公式サイトの商品一覧にはありません（2026年10月24日時点・12月11日も同じ）。定期便の初回が25%OFFになるため、4食の定期便（4,110円）が最も安く始められる方法です。初回のメニューは選べず、プランごとの候補からランダムに届きます（12月11日の商品ページでは、初回の候補は4プラン合わせて14品）。定期便の2回目以降はマイページからメニューを選べます。",
+  },
+  {
+    question: "クーポンや割引はありますか？",
+    answer:
+      "公式サイトで確認できる割引は、定期便の初回25%OFF・2回目以降10%OFFです。お弁当の商品ページ・特定商取引法に基づく表記・配送ポリシーに、クーポンコードの配布の記載はありません（2026年12月11日確認）。公式の案内ページ（mamakyu.com）のよくあるご質問には「お誕生日月に特別な特典」とだけ書かれています。利用者ブログ（きのこもちブログ・2026年12月1日更新）には、公式LINEのアンケートに答えるとクーポンがもらえる、定期便を続けると不定期にプレゼントが届くとの記載がありますが、当サイトはLINE内の案内を確認していません。",
   },
   {
     question: "定期便の解約・休止はいつまでに手続きが必要ですか？",
@@ -243,7 +248,7 @@ export default function MamanoKyushokuReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-01T00:00:00+09:00",
+    dateModified: "2026-12-11T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -284,7 +289,7 @@ export default function MamanoKyushokuReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
-            <time dateTime="2026-12-01" className="font-medium text-foreground/70">最終更新: 2026年12月1日（置き配の可否は12月1日、送料・お届け日数・解約条件・受け取りの注意は11月20日、料金・プラン・栄養価は10月24日に公式サイトで確認）</time>
+            <time dateTime="2026-12-11" className="font-medium text-foreground/70">最終更新: 2026年12月11日（料金・プラン・栄養価・送料・お届け日数・解約条件・受け取りの注意・お弁当以外の商品は12月11日、置き配の可否は12月1日に公式サイトで確認）</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
@@ -298,7 +303,7 @@ export default function MamanoKyushokuReviewsPage() {
             <strong>ママの休食</strong>は、株式会社MYPLATEが運営する、妊娠中・育児中のママ向けの冷凍宅配弁当です。管理栄養士と産婦人科医がメニューを監修し、ごはんとおかずのワンプレートを容器ごと電子レンジで約5分温めて食べます。
           </p>
           <p className="mb-3">
-            この記事では、<strong>ママの休食の口コミ・評判</strong>を、口コミサイト「みん評」の投稿（全4件）と、第三者メディアの実食レビューから<strong>出典付きで</strong>紹介します。あわせて、<strong>2026年10月1日の価格改定後の料金・送料</strong>、4つのプランの平均栄養価、解約の条件を2026年10月24日に公式サイトで確認しました。
+            この記事では、<strong>ママの休食の口コミ・評判</strong>を、口コミサイト「みん評」の投稿（全4件）と、第三者メディアの実食レビューから<strong>出典付きで</strong>紹介します。あわせて、<strong>2026年10月1日の価格改定後の料金・送料</strong>、4つのプランの平均栄養価、申し込みの流れ、解約の条件を公式サイトで確認しました（最新の確認は2026年12月11日）。
           </p>
           <p className="text-xs text-warm-gray">
             ※当サイトの編集部は実食していません。味の評価は出典元の記載です。
@@ -312,7 +317,7 @@ export default function MamanoKyushokuReviewsPage() {
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良い評判と公式の特長</p><ul className="space-y-1 list-disc list-inside"><li>「冷凍食品のイメージと違う」と味を評価する口コミが多い</li><li>1食で1日分の約1/3の葉酸と鉄がとれる設計（公式）</li><li>管理栄養士・産婦人科医の監修、着色料・香料・保存料・人工甘味料・化学調味料不使用</li><li>定期便の回数縛りなし・管理栄養士へのLINE栄養相談が無料</li></ul></div>
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 悪い評判と注意点</p><ul className="space-y-1 list-disc list-inside"><li>通常購入で1食1,310〜1,370円＋送料858円〜（2026年10月改定後）</li><li>初回はメニューを選べない（ランダム）</li><li>食物アレルギーには非対応</li></ul></div>
           </div>
-          <p className="text-xs text-warm-gray mb-4">※料金・送料は2026年10月24日に公式サイトで確認した税込価格です。最新の金額は公式サイトでご確認ください。</p>
+          <p className="text-xs text-warm-gray mb-4">※料金・送料は2026年12月11日に公式サイトで確認した税込価格です（10月24日の確認時と同じ金額）。最新の金額は公式サイトでご確認ください。</p>
           <a href="https://t.felmat.net/fmcl?ak=R4568K.1.O82687A.B1357443" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ママの休食 公式サイトで最新の料金・お試しを見る →</a>
         </div>
 
@@ -328,7 +333,7 @@ export default function MamanoKyushokuReviewsPage() {
         <ServiceCapture id="mamano" />{/* svc-cap-202610 */}
 
         <p className="text-sm mb-6 leading-relaxed">
-          ママの休食は、「ママとご家族に休養と栄養を」をコンセプトにした冷凍宅配食です。1食は国産ごはん・主菜1品・副菜3品のワンプレートで、妊娠中・育児中など、ライフステージ別に4つのプランから選びます。公式サイトでは提携産院が多数あること、産科病院での提供実績があることも紹介されています。
+          ママの休食は、「ママとご家族に休養と栄養を」をコンセプトにした冷凍宅配食です。1食はごはんとおかずを合わせて4〜5品目のワンプレートで、妊娠中・育児中など、ライフステージ別に4つのプランから選びます。公式サイトでは提携産院が多数あること、産科病院での提供実績があることも紹介されています。
         </p>
 
         <SubHeading>ママの休食の基本スペック</SubHeading>
@@ -339,7 +344,7 @@ export default function MamanoKyushokuReviewsPage() {
             ["公式サイト", "shop.mamakyu.com（旧 mamanokyushoku.com は現在アクセスできません）"],
             ["プラン", "プレママ向け／育児ママ向け／お子さま向け／からだづくり"],
             ["セット", "4食・8食・12食（お子さま向け・からだづくりは4食のみ）"],
-            ["1食の内容", "国産ごはん＋主菜1品＋副菜3品"],
+            ["1食の内容", "ごはん＋おかずの計4〜5品目（商品ページの表記）"],
             ["監修", "管理栄養士・産婦人科医"],
             ["添加物", "着色料・香料・保存料・人工甘味料・化学調味料不使用"],
             ["製造", "国際規格「FSSC22000」等の取得工場"],
@@ -348,13 +353,14 @@ export default function MamanoKyushokuReviewsPage() {
             ["容器サイズ", "20.5cm×15.5cm×3.6cm"],
             ["配送", "ヤマト運輸のクール宅急便（全国）"],
             ["注文から届くまで", "配送日の指定がなければ注文から1〜2営業日で発送。土日祝を除く平日11時までの注文なら最短2〜3日で届く。配送希望日・時間帯を指定でき、指定した場合は希望日の1〜3営業日前に発送"],
-            ["お弁当以外の商品", "ドーナツ・パン（冷凍・お弁当と同じクール宅急便）、ポン菓子（常温・クリックポストでポスト投函、4袋ごとに送料185円）"],
+            ["お弁当以外の商品", "お惣菜（冷凍・500gパック＝約3〜4人前・5種・1,728〜1,944円）、ママ休パスタ（2種・各660円）、ベイクドドーナツ・パン（冷凍・お弁当と同じクール宅急便）、ポン菓子（常温・クリックポストでポスト投函、4袋ごとに送料185円）。パスタやドーナツを一緒に買うと送料が少しお得になると商品ページに記載"],
+            ["ギフト", "お弁当ギフト（4食・メッセージ別・5,800円）など。冷凍で届く"],
             ["問い合わせ", "メール（お客様相談室）と公式LINE。電話での問い合わせは受け付けていない"],
             ["アレルギー対応", "なし"],
             ["栄養相談", "会員は公式LINE「ママ休ほけんしつ」で管理栄養士に無料で何度でも相談可"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: ママの休食 公式サイト（トップ・お弁当の商品ページ・お弁当へのこだわり・よくあるご質問・特定商取引法に基づく表記。2026年10月24日確認）。「注文から届くまで」「お弁当以外の商品」「問い合わせ」は<a href="https://shop.mamakyu.com/policies/legal-notice" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>と<a href="https://shop.mamakyu.com/policies/shipping-policy" target="_blank" rel="noopener noreferrer nofollow" className="underline">配送ポリシー</a>です（2026年11月20日確認）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: ママの休食 公式サイト（トップ・お弁当の商品ページ・お弁当へのこだわり・よくあるご質問・特定商取引法に基づく表記。2026年10月24日確認）。「1食の内容」「お弁当以外の商品」「ギフト」は各商品ページ、「注文から届くまで」「問い合わせ」は<a href="https://shop.mamakyu.com/policies/legal-notice" target="_blank" rel="noopener noreferrer nofollow" className="underline">特定商取引法に基づく表記</a>と<a href="https://shop.mamakyu.com/policies/shipping-policy" target="_blank" rel="noopener noreferrer nofollow" className="underline">配送ポリシー</a>です（2026年12月11日確認）。</p>
 
         <SubHeading>ママの休食の3つの特徴</SubHeading>
         <div className="space-y-3 mb-6">
@@ -387,7 +393,7 @@ export default function MamanoKyushokuReviewsPage() {
             ["からだづくり", "健康・体力づくり", "504kcal", "23.1g", "糖質56.5g・鉄5.5mg・食物繊維5.9g", "1.7g"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: ママの休食 公式サイト お弁当の商品ページ（2026年10月24日確認）。プレママ向け・育児ママ向け・お子さま向けは2026年4月時点、からだづくりは2024年2月時点の平均栄養価です。プレママ向けのメニューには、非加熱のチーズやハム、水銀量の多い魚などは使用していません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: ママの休食 公式サイト お弁当の商品ページ（2026年10月24日確認・12月11日に同じ値であることを再確認）。プレママ向け・育児ママ向け・お子さま向けは2026年4月時点、からだづくりは2024年2月時点の平均栄養価です。プレママ向けのメニューには、非加熱のチーズやハム、水銀量の多い魚などは使用していません。</p>
 
         <SectionHeading id="price">料金・送料（2026年10月改定後）</SectionHeading>
 
@@ -404,7 +410,7 @@ export default function MamanoKyushokuReviewsPage() {
             ["12食", "15,720円（1食1,310円）", "11,790円（1食983円）", "14,148円（1食1,179円）"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式サイト お弁当の商品ページ（通常購入・定期便初回の価格は購入画面の表示。2回目以降は通常価格の10%OFFで当サイトが計算。1食は円未満四捨五入）。2026年10月24日確認。送料は別途かかります。お子さま向け・からだづくりは4食セットのみです。⚠️公式トップには「定期購入4食セット 3,960円〜」の表示が残っていますが、これは改定前の価格（5,280円）の25%OFFで、商品ページの定期便初回は4,110円です。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式サイト お弁当の商品ページ（通常購入・定期便初回の価格は購入画面の表示。2回目以降は通常価格の10%OFFで当サイトが計算。1食は円未満四捨五入）。2026年10月24日確認、12月11日に同じ金額・同じ割引率（初回25%OFF・2回目以降10%OFF）であることを再確認。送料は別途かかります。お子さま向け・からだづくりは4食セットのみです。⚠️公式サイト内には、改定前の価格（4食5,280円・8食10,320円・12食15,120円）のままの旧いお弁当の商品ページも残っています（12月11日確認）。公式トップの「定期購入4食セット 3,960円〜」（10月24日確認）も改定前の価格の25%OFFです。他サイトで改定前の金額を見かけた場合も、注文時は購入画面の金額をご確認ください。</p>
 
         <SubHeading>送料（クール宅急便・税込）</SubHeading>
         <ComparisonTable
@@ -418,7 +424,7 @@ export default function MamanoKyushokuReviewsPage() {
             ["沖縄", "1,650円", "2,090円", "2,860円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式サイト 配送ポリシー（2026年10月24日確認、2026年11月20日に同じ金額であることを再確認）。ドーナツ・パンなど他の冷凍商品を同時に購入すると箱のサイズが変わります。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式サイト 配送ポリシー（2026年10月24日確認、11月20日・12月11日に同じ金額であることを再確認）。ドーナツ・パンなど他の冷凍商品を同時に購入すると箱のサイズが変わります。</p>
 
         <SubHeading>送料込みの1食あたり（関東・中部の場合）</SubHeading>
         <ComparisonTable
@@ -432,10 +438,10 @@ export default function MamanoKyushokuReviewsPage() {
         <p className="text-xs text-warm-gray mb-6">※（セット価格＋送料）÷食数で当サイトが計算（円未満四捨五入）。他の地域は上の送料表の値で計算してください。</p>
 
         <div className="bg-cream rounded-lg p-4 text-sm leading-relaxed mb-6">
-          <p className="font-bold mb-2">定期便の条件（特定商取引法に基づく表記・2026年10月24日確認）</p>
+          <p className="font-bold mb-2">定期便の条件（特定商取引法に基づく表記・2026年10月24日確認、12月11日に再確認）</p>
           <ul className="space-y-1 list-disc list-inside">
             <li>お届け間隔は7日おき・14日おき・1ヶ月に1回から選択</li>
-            <li>回数の縛りはなし。停止・解約・変更は次回配送日の6営業日前までにマイページまたは公式LINEで手続き</li>
+            <li>回数の縛りはなし。停止・解約・変更は次回配送日の6営業日前までにマイページまたは公式LINEで手続き（お弁当の商品ページでは、解約の連絡先を「公式LINEまたはメール」と案内）</li>
             <li>初回の注文はキャンセル不可。2回目以降は次回配送予定日の4日前に決済</li>
             <li>初回のメニューはプランごとの候補からランダム。2回目以降はマイページで選択、または「おまかせ」</li>
             <li>支払いはクレジットカード（VISA・Mastercard・JCB・AMEX）とShop Pay</li>
@@ -444,10 +450,21 @@ export default function MamanoKyushokuReviewsPage() {
         </div>
 
         <div className="bg-cream rounded-lg p-4 text-sm leading-relaxed mb-6">
-          <p className="font-bold mb-2">受け取れなかった場合の扱い（配送ポリシー・2026年11月20日確認）</p>
+          <p className="font-bold mb-2">申し込みの流れ（公式のお弁当の商品ページ・2026年12月11日確認）</p>
+          <ol className="space-y-1 list-decimal list-inside">
+            <li>プランを選ぶ（プレママ向け／育児ママ向け／お子さま向け／からだづくり）</li>
+            <li>セット数を選ぶ（4食・8食・12食。お子さま向け・からだづくりは4食のみ）</li>
+            <li>「通常の購入」か「定期購入」を選ぶ。定期購入はお届けサイクル（7日おき・14日おき・1ヶ月に1回）も選ぶ</li>
+            <li>カートに追加して購入手続きへ。配送希望日・時間帯を指定できます（特定商取引法に基づく表記）。支払いはクレジットカードかShop Pay</li>
+          </ol>
+          <p className="text-xs text-warm-gray mt-2">※ カート以降の購入手続きの画面は、公式サイトが巡回を拒否している範囲のため確認していません。入力項目は購入時の画面でご確認ください。</p>
+        </div>
+
+        <div className="bg-cream rounded-lg p-4 text-sm leading-relaxed mb-6">
+          <p className="font-bold mb-2">受け取れなかった場合の扱い（配送ポリシー・2026年11月20日確認、12月11日に再確認）</p>
           <ul className="space-y-1 list-disc list-inside">
             <li>不在などで届けられない場合は、メールまたはLINEで連絡が来ます。返信がないまま配送会社の保管期間が過ぎると、返品扱いになります</li>
-            <li>返品扱いになった商品は、食品のため再配達されません。<strong>商品代金の50%と、往復の送料は利用者の負担</strong>です</li>
+            <li>返品扱いになった商品は、食品のため再配達されません。<strong>商品代金の50%と、往復の送料は利用者の負担</strong>です。受け取れなかったときは、荷物の保管期限内に配送業者へ再配達を依頼するよう案内されています</li>
             <li>発送後にお届け先を変更（転送）する場合は、転送費用が着払いでかかります</li>
             <li>届いた商品に不備（破損・注文と違う商品など）があった場合は、到着後7日以内にお客様相談室へ連絡します。利用者の都合による返品・交換は原則としてできません</li>
           </ul>
@@ -478,17 +495,18 @@ export default function MamanoKyushokuReviewsPage() {
 
         <SubHeading>第三者メディア・利用者ブログの評価</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          みん評とHonNe以外に、実際に注文して書かれた記事を2件確認しました（2026年11月20日確認）。いずれもアフィリエイト広告を含む記事で、評価は各記事の筆者の主観です。当サイトの要約で、本文の転載ではありません。
+          みん評とHonNe以外に、実際に注文して書かれた記事を3件確認しました（2026年12月11日確認）。いずれもアフィリエイト広告を含む記事で、評価は各記事の筆者の主観です。当サイトの要約で、本文の転載ではありません。
         </p>
         <ComparisonTable
           headers={["記事（更新日）", "利用の内容", "評価が高かった点", "注意点として挙げた点"]}
           rows={[
             ["HAPPINESS! magazine（ティップネス・2026年11月11日更新）", "4食セットを注文し、筆者の家族で実食", "幼児も食べられる味付け・夕食の家事が減る・常備用なら費用負担が小さい", "濃い味が好きな人には物足りない・毎日使うと費用がかさむ"],
-            ["きのこもちブログ（個人・2026年1月5日）", "2年以上、月2回程度の継続利用", "主菜の味付け・管理栄養士に無料で相談できる", "温めムラ・お弁当のメニュー数（筆者の集計で2025年11月時点21種類）・ほうれん草やあさり、豆類が副菜に多い・初回はメニューを選べない"],
+            ["きのこもちブログ（個人・2026年12月1日更新）", "2年以上、月2回程度の継続利用", "主菜の味付け（ハンバーグ）・管理栄養士に無料で相談できる・定期便の継続特典（不定期のプレゼント）", "温めムラ・お弁当のメニュー数（筆者の集計で2026年12月時点16種類）・ほうれん草やあさり、豆類が副菜に多い・初回はメニューを選べない"],
+            ["LiPro（ライプロ・2026年11月27日更新）", "プレママ向けを2食実食", "野菜の量・白米と玄米のミックスごはん・塩分が控えめ", "具材が小ぶりなメニューがある・濃い味が好きな人には薄く感じる可能性"],
           ]}
         />
         <p className="text-xs text-warm-gray mb-6 leading-relaxed">
-          出典: <a href="https://online.tipness.co.jp/feature/home_meal/moms-break/" target="_blank" rel="noopener noreferrer nofollow" className="underline">HAPPINESS! magazine「ママの休食を試しに食べてみた」</a>／<a href="https://kinocomochi.com/mamakyu-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline">きのこもちブログ「ママの休食の評判」</a>。両記事とも料金は2026年10月の価格改定前の時期に書かれた部分があるため、料金は上の「料金・送料」の表をご覧ください。
+          出典: <a href="https://online.tipness.co.jp/feature/home_meal/moms-break/" target="_blank" rel="noopener noreferrer nofollow" className="underline">HAPPINESS! magazine「ママの休食を試しに食べてみた」</a>／<a href="https://kinocomochi.com/mamakyu-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline">きのこもちブログ「ママの休食の評判」</a>／<a href="https://meals.iid.co.jp/mamakyu-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline">LiPro「ママの休食をお試ししてみた私の口コミ」</a>。料金は記事の時期によって2026年10月の価格改定前の金額が載っている場合があるため、上の「料金・送料」の表をご覧ください。メニュー数・継続特典は各記事の筆者の記載で、公式ページでは確認していません。
         </p>
         <div className="bg-cream rounded-lg p-4 text-sm leading-relaxed mb-6">
           <p className="font-bold mb-1">編集部の整理</p>
@@ -537,7 +555,7 @@ export default function MamanoKyushokuReviewsPage() {
 
         {[
           { num: 1, title: "1食あたりの価格が一般的な宅配弁当の2倍以上", text: "通常購入で1食1,310〜1,370円、送料を含めると関東でも約1,405〜1,585円です。noshの1食612円〜と比べると2倍以上です。定期便の12食セットなら2回目以降は送料込みで約1,274円（関東）まで下がります。" },
-          { num: 2, title: "初回はメニューを選べず、品数も大手より少ない", text: "初回はプランごとの候補からランダムに届きます。公式トップのメニュー一覧は25品（2026年10月24日・パスタやパンなどの単品を含む）で、noshの100種類以上と比べると選択肢は少なめです。" },
+          { num: 2, title: "初回はメニューを選べず、品数も大手より少ない", text: "初回はプランごとの候補からランダムに届きます。2026年12月11日の商品ページでは、初回の候補はプレママ向け4食で7品・12食で13品、お子さま向けで5品、4プラン合わせて14品でした。公式トップのメニュー一覧は25品（2026年10月24日・パスタやパンなどの単品を含む）で、noshの100種類以上と比べると選択肢は少なめです。" },
           { num: 3, title: "食物アレルギーには非対応", text: "公式FAQでは「食物アレルギーへの対応はしておりません」とされ、重篤な症状が出る方は利用を控えるよう案内されています。気になる場合はLINE栄養相談で事前に確認してください。" },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
