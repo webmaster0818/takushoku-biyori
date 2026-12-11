@@ -294,6 +294,8 @@ export default function TheKindestRinyushokuPage() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/articles/mogumo-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">モグモの口コミ・評判</Link></li>
             <li><Link href="/articles/tedemogu-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">てでもぐの口コミ・評判</Link></li>
+            <li><Link href="/articles/mogumoguimo-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">MOGUMOGUいも（歯固め干し芋）の口コミ・評判</Link></li>
+            <li><Link href="/articles/mogumogu-oyatsubin-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">MOGUMOGUおやつ便（子どものおやつ定期便）の口コミ・評判</Link></li>
             <li><Link href="/articles/takushoku-atobarai/" className="text-accent hover:text-accent-dark transition-colors">宅食の後払い</Link></li>
           </ul>
         </div>
