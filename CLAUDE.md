@@ -1031,3 +1031,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 公式 12/10: nosh.jp/faq/answer/104「プレミアムメニュー・ボリュームメニューとは」（JS 描画＝ヘッドレス Chrome・ASP ドメインは host-resolver で遮断）＝「通常メニューの重量が平均240gのところ、製品重量300gを目指したボリューム満点のメニュー」。/faq/answer/50 はメインプレート容器 18×16.5×4.5cm。/menu の data-menu-food-weight（非表示の属性）は主菜 販売中85品で 230〜307g・中央値237g（記事には使わず、FAQ の文言だけを使用）
 - 変更: magokoro-care-reviews 比較表の nosh ボリューム「約250g」→「通常メニューは平均240g（ボリュームメニューは300gが目安）」・デメリット本文・表下注記（12/10 確認）・更新日/dateModified 12/10、shokutakubin-reviews 本文の「nosh（約250g）」→公式FAQの平均240g。三ツ星 約200〜280g・ウェルネス 約200g は未照合のまま（次回）。sitemap は magokoro のみ 12-10（build 由来の書き換えは戻した）。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 点検 trust-audit 12/10（4頁）: 「監修: 宅食びより編集部」3頁は判断待ち・不変／mamano-kyushoku-reviews「筆者の家族で実食 幼児も食べ」＝HAPPINESS! magazine（ティップネス）記事の要約表の行で第三者の体験（表の前置きに「当サイトの要約」と明記）＝誤検知／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
+
+### 2026-12-11 朝ルーチン: magokoro-care-reviews のボリューム欄（三ツ星 約200〜280g・ウェルネス 約200g）を公式で照合＋点検 C3 返信 ✅本番（source 1aa8358・c83ddda / deploy b8e57e26f・precheck 153頁 全項目OK（[16] 参考2件のみ）・計測リンク html 345→345 md5 一致・本番反映約4分）
+- 公式 12/11（ヘッドレス Chrome・ASP ドメインは host-resolver で遮断）: 三ツ星 faq.mitsuboshifarm.jp（Helpfeel）で「量／グラム／重さ／ボリューム／内容量」を検索＝1食の重量の FAQ なし。「冷凍弁当のトレイのサイズについて」＝縦17.7cm×横18cm×高さ4cm（パルプモールド）。/menus は kcal・糖質・たんぱく質のみ（重量は「満腹310g超」の商品名1件だけ）。ウェルネス /kikubari/products/k140/（栄養バランス）＝内容量「1食（主菜1品＋副菜3品）」・容器 縦15×横20×高さ3cm、/faq/kikubari/ も容器サイズのみ。約200〜280g・約200g は出どころ不明
+- 変更: 比較表のボリューム 三ツ星「公式に記載なし（トレイは縦17.7×横18×高さ4cm）」・ウェルネス「公式に記載なし（主菜1品＋副菜3品・容器は縦15×横20×高さ3cm）」、デメリット本文の「三ツ星ファーム（約200〜280g）」→ 容器の高さ比較（まごころ 2.8〜3.05cm／三ツ星 4cm）、表下注記・更新日/dateModified 12/11。比較表のボリューム欄は4社とも公式照合済みになった
+- sitemap: 作業前から public/sitemap.xml に未コミット差分があり、中身は本番 deploy の sitemap と同一だった（12/10 MOGUMOGU の build 由来）→ 本番と同じ値に揃え magokoro のみ 12-11（c83ddda）。Indexing 1本 200
+- 点検 trust-audit 12/11（C3 4件）: kinnikushokudo-deli・souryou-yasui-ranking・muscle-deli の「監修: 宅食びより編集部」は判断待ち・不変／muscle-deli「当サイトはマッスルデリを試食しておらず」・/author/「編集部の実食体験ではありません」＝否定文＝誤検知
