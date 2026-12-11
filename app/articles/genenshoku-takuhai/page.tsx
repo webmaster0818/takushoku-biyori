@@ -284,6 +284,7 @@ export default function GenenshokuTakuhaiPage() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/articles/shokurakuzen-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">食楽膳の口コミ・評判（プラス・レギュラー50品の栄養値と料金）</Link></li>
             <li><Link href="/articles/jinzobyo-takuhai-bento/" className="text-accent hover:text-accent-dark transition-colors">腎臓病向けの宅配弁当4社を比較</Link></li>
+            <li><Link href="/articles/tanita-karada-club/" className="text-accent hover:text-accent-dark transition-colors">タニタの宅配弁当「からだ倶楽部」の料金・配達エリア・献立</Link></li>
             <li><Link href="/articles/reitou-bento-eiyou-baransu/" className="text-accent hover:text-accent-dark transition-colors">冷凍弁当の栄養バランス</Link></li>
             <li><Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark transition-colors">高齢者向けの宅配弁当</Link></li>
             <li><Link href="/articles/kaigoshoku-takuhai/" className="text-accent hover:text-accent-dark transition-colors">介護食の宅配7社を比較</Link></li>

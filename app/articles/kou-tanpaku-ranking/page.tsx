@@ -484,6 +484,8 @@ export default function KouTanpakuRankingPage() {
           <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/diet-osusume/" className="text-accent hover:text-accent-dark underline font-medium text-sm">ダイエットおすすめ宅配</Link>
           <span className="text-warm-gray text-sm mx-2">|</span>
+          <Link href="/articles/kyukyoku-broccoli-toriniku/" className="text-accent hover:text-accent-dark underline font-medium text-sm">究極のブロッコリーと鶏胸肉の料金・定期便</Link>
+          <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/toushitsu-seigen-osusume/" className="text-accent hover:text-accent-dark underline font-medium text-sm">糖質制限おすすめ宅配</Link>
           <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/nosh-reviews/" className="text-accent hover:text-accent-dark underline font-medium text-sm">nosh口コミ・評判</Link>

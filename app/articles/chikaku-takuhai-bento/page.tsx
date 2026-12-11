@@ -274,6 +274,7 @@ export default function ChikakuTakuhaiBentoPage() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/articles/takushoku-life-hyouban/" className="text-accent hover:text-accent-dark transition-colors">宅食ライフの評判</Link></li>
             <li><Link href="/articles/takuhai-cook123-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">宅配クック123の口コミ・料金</Link></li>
+            <li><Link href="/articles/tanita-karada-club/" className="text-accent hover:text-accent-dark transition-colors">タニタの宅配弁当「からだ倶楽部」（1都3県・冷蔵）</Link></li>
             <li><Link href="/articles/watami-reviews/" className="text-accent hover:text-accent-dark transition-colors">ワタミの宅食の口コミ・評判</Link></li>
             <li><Link href="/articles/coopdeli-kuchikomi/" className="text-accent hover:text-accent-dark transition-colors">コープデリの口コミ</Link></li>
             <li><Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark transition-colors">高齢者向け宅配弁当の比較</Link></li>
