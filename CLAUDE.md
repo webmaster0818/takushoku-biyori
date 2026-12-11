@@ -1046,3 +1046,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 両ページ: ヘッダーの「提携しておらず、記事内のリンクは広告ではありません」（12/10 felmat 設置で事実と食い違い）→「PR・本記事はアフィリエイト広告を含みます。」（モグモと同じ）。計測リンク href・imp・ボタン下の PR 表記は不変
 - 導線 [no-lastmod]: モグモ・TEDEMOGU→おやつ便、カインデスト→いも・おやつ便（関連記事）
 - sitemap: build が / と /articles/ を 12-11 にしたため 12-10 に戻し、2ページのみ 12-11
+
+### 2026-12-11 20時 kwexp（競合 home-gohan.net の queue・初回＝12/11 自動採用）: 新規2記事（source 4ffb475・5f670c6・c076f02 / deploy 0e8ccc50d・precheck 155頁 全項目OK（[16] 参考2件のみ）・trust-audit check_page 新規2ページ指摘0・heading-lint 既存「まとめ」のみ・計測リンク html 690→690 md5 作業前 deploy と一致）
+- 究極のブロッコリーと鶏胸肉 2,880 → `kyukyoku-broccoli-toriniku`（qbt-jp.com＝Shopify。/collections/all・products/*.js の selling_plan で 6/12/24個 4,080/7,920/15,360円・定期初回 3,586/6,960/13,498・9回目以降 3,091/6,000/11,636、送料1,000円〔沖縄1,600〕で送料込み1食を当サイト計算。栄養 135g・107kcal・P19.9g。締切表記が公式内で3通り＝併記。6個定期初回 説明文3,585⇔データ3,586 を併記。特商法＝DORAYAKI〔販売責任者〕・Akari〔運営〕、11/20 KARTE 漏えい可能性のお知らせを事実のみ記載）。12/10 に新商品として再登録（旧 135g 商品 600円/食は一覧に非表示）
+- タニタ 宅配弁当 88 → `tanita-karada-club`（karada-club.info＋shopping.stork-web.com〔レパスト〕。5日分14,850円税・宅配料込、2026年12月/2027年1月メニュー PDF・公式通販に 12/21〜1/29 の5週分が販売中＝継続を確認。12月20日分の kcal・塩分を集計〔1日888〜1,105kcal・1食塩分すべて3.0g以下〕。1月は12月の4週と同じ献立。体験コース 2,376円は 2023 年からの画像＝要電話確認と明記。2022/4 価格改定 PDF 13,500円）
+- 導線 [no-lastmod]: kou-tanpaku-ranking→QBT、genenshoku・chikaku→からだ倶楽部（関連記事）
+- sitemap: build が / を 12-11 にしたため 12-10 に戻し、新規2本と /articles/ のみ 12-11。queue 空欄 0（home-gohan の作れる語0）
