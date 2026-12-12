@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-16T00:00:00+09:00",
-    modifiedTime: "2026-11-15T00:00:00+09:00",
+    modifiedTime: "2026-12-12T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -33,7 +33,7 @@ const faqData = [
   {
     question: "食宅便は値上げした？",
     answer:
-      "公式サイトは2025年4月3日からの価格改定を告知していました。公式サイトの記録（Internet Archive）では、おまかせコース7食（定期）が4,173円から4,830円に、らくらく定期便の送料が390円から940円に、都度便の送料が780円から1,330円に上がっています（いずれも税込）。2026年11月7日の公式の金額も同じで、2026年に入ってからの改定は確認できませんでした。",
+      "公式サイトは2025年4月3日からの価格改定を告知していました。公式サイトの記録（Internet Archive）では、おまかせコース7食（定期）が4,173円から4,830円に、らくらく定期便の送料が390円から940円に、都度便の送料が780円から1,330円に上がっています（いずれも税込）。2026年12月12日の公式の金額も同じで、2026年に入ってからの改定は確認できませんでした。",
   },
   {
     question: "食宅便のお試しセットはある？",
@@ -143,7 +143,7 @@ function StarRating({ count }: { count: number }) {
 export default function ShokutakubinReviewsPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-04-16T00:00:00+09:00", dateModified: "2026-11-15T00:00:00+09:00",
+    datePublished: "2026-04-16T00:00:00+09:00", dateModified: "2026-12-12T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -173,7 +173,7 @@ export default function ShokutakubinReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-16">公開: 2026年4月16日</time>
-            <time dateTime="2026-11-07">更新: 2026年11月7日（料金・送料は11月7日に公式で確認）</time>
+            <time dateTime="2026-12-12">更新: 2026年12月12日（料金・送料・容器サイズは12月12日に公式で確認）</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
@@ -198,7 +198,7 @@ export default function ShokutakubinReviewsPage() {
             公式サイトは2025年3月の時点で「4月3日（木）からの価格改定」を告知していました。改定の前後で、らくらく定期便の7食セットと送料は次のように変わっています。現在の金額は2025年5月の記録と同じで、2026年3月・6月・7月の記録とも一致するため、2026年に入ってからの改定は確認できませんでした。
           </p>
           <ComparisonTable
-            headers={["税込", "2025年3月24日の記録", "2025年5月13日の記録", "現在（2026年11月7日）"]}
+            headers={["税込", "2025年3月24日の記録", "2025年5月13日の記録", "現在（2026年12月12日）"]}
             rows={[
               ["おまかせコース 7食（定期）", "4,173円", "4,830円", "4,830円"],
               ["低糖質セレクト 7食（定期）", "4,173円", "5,180円", "5,180円"],
@@ -210,7 +210,7 @@ export default function ShokutakubinReviewsPage() {
             ]}
           />
           <p className="text-xs text-warm-gray">
-            出典: 公式サイトの記録（Internet Archive）<a href="https://web.archive.org/web/20250324002737/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2025年3月24日</a>／<a href="https://web.archive.org/web/20250513184310/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2025年5月13日</a>／<a href="https://web.archive.org/web/20260310121923/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2026年3月10日</a>、現在の値は<a href="https://shokutakubin.com/shop/r/rmenuall/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式の定期コース一覧</a>（2026年11月7日確認）。2025年3月の記録では5食セットの送料は780円で、都度便・定期とも同額でした。
+            出典: 公式サイトの記録（Internet Archive）<a href="https://web.archive.org/web/20250324002737/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2025年3月24日</a>／<a href="https://web.archive.org/web/20250513184310/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2025年5月13日</a>／<a href="https://web.archive.org/web/20260310121923/https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer nofollow" className="underline">2026年3月10日</a>、現在の値は<a href="https://shokutakubin.com/shop/r/rmenuall/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式の定期コース一覧</a>（2026年12月12日確認）。2025年3月の記録では5食セットの送料は780円で、都度便・定期とも同額でした。
           </p>
         </div>
 
@@ -260,12 +260,12 @@ export default function ShokutakubinReviewsPage() {
             ["おこのみセレクト", "好きなメニューを自分で選択（単品購入）", "メニューにより異なる", "−"],
             ["低糖質セレクト", "糖質10g以下", "5,180円", "740円"],
             ["塩分&カロリーケア", "塩分とカロリーに配慮", "5,180円", "740円"],
-            ["たんぱくケア", "たんぱく質13g以下", "5,180円", "740円"],
+            ["たんぱくケア", "たんぱく質10.2g程度・塩分2.0g未満", "5,180円", "740円"],
             ["やわらかい食事", "やわらかく調理", "5,180円", "740円"],
           ]}
         />
         <p className="text-sm mb-6 leading-relaxed">
-          おまかせコースは<strong>7食4,830円（1食あたり690円）</strong>で、らくらく定期便も通常便も同額です。低糖質セレクト・塩分&カロリーケア・たんぱくケア・やわらかい食事は7食5,180円です（1食740円）。nosh（通常価格の最安は12食プランの612円・2026年10月10日・公式確認）より1食あたりやや高く、三ツ星ファーム（711円〜（2026年10月9日・公式確認））とほぼ同水準です。らくらく定期便にすると送料が1,330円→940円に下がります（2026年10月12日・公式確認）。
+          おまかせコースは<strong>7食4,830円（1食あたり690円）</strong>で、らくらく定期便も通常便も同額です。低糖質セレクト・塩分&カロリーケア・たんぱくケア・やわらかい食事は7食5,180円です（1食740円）。nosh（通常価格の最安は12食プランの612円・2026年10月10日・公式確認）より1食あたりやや高く、三ツ星ファーム（711円〜（2026年10月9日・公式確認））とほぼ同水準です。らくらく定期便にすると送料が1,330円→940円に下がります（2026年12月12日・公式確認）。
         </p>
 
         <SubHeading>食宅便の3つの特徴</SubHeading>
@@ -353,7 +353,7 @@ export default function ShokutakubinReviewsPage() {
               "OZmallのアンケートには「味は美味しくても量が少ないのが難点」（30代男性）「特に主菜はもう少しボリュームが欲しい」（60代女性）という回答があり、みんなのランキングも「量に関しては少ないという意見が目立ちました」としています。",
               "HonNeの実食でも「ボリュームは少なめ」とされています。一方でOZmallには「1人用には適量だと思う」（60代女性）という回答もあります。",
             ],
-            comment: "食宅便の1食あたりは約200g。品数が多い分、1品ずつの量は控えめです。ご飯・汁物を別途用意する前提で設計されています。ボリュームを求める方は、ご飯を大盛りにするか、もう1品簡単なおかずを追加するのがおすすめです。",
+            comment: "食宅便の公式サイトには1食の重量の記載がなく、公式FAQに記載があるのはトレイのサイズ（縦18cm×横17.7cm×高さ3.3cm）のみです。品数が多い分、1品ずつの量は控えめです。ご飯・汁物を別途用意する前提で設計されています。ボリュームを求める方は、ご飯を大盛りにするか、もう1品簡単なおかずを追加するのがおすすめです。",
           },
           {
             title: "都度購入の送料が高い（1,330円）",
@@ -411,7 +411,7 @@ export default function ShokutakubinReviewsPage() {
         <p className="text-sm mb-6 leading-relaxed">注意点も率直にお伝えします。</p>
 
         {[
-          { num: 1, title: "1品ずつのボリュームが控えめ", text: "品数が多い分、1品ずつの量は少なめです。トータルの重量は約200gで、nosh（公式FAQで通常メニューの重量は平均240g）を下回ります。成人男性は確実に物足りなさを感じます。ご飯と汁物を別途用意する前提で考えましょう。ダイエット目的なら逆にちょうどよいサイズですが、がっつり食べたい方には不向きです。" },
+          { num: 1, title: "1品ずつのボリュームが控えめ", text: "品数が多い分、1品ずつの量は少なめです。1食の重量は公式に記載がなく、公式FAQではトレイのサイズを縦18cm×横17.7cm×高さ3.3cmとしています（noshは公式FAQで通常メニューの重量を平均240gとしています）。口コミでも、量が少ないという声が見られます。ご飯と汁物を別途用意する前提で考えましょう。ダイエット目的なら逆にちょうどよいサイズですが、がっつり食べたい方には不向きです。" },
           { num: 2, title: "都度購入の送料が高い（1,330円）", text: "都度購入の送料1,330円は業界でもやや高めです。5食セットだと1食あたりの送料負担が266円にもなります。らくらく定期便（940円）に切り替えるだけで送料を約30%カットできるので、継続利用する方は必ず定期便を選びましょう。ウェルネスダイニングの定期14食・21食送料無料と比べると見劣りしますが、nosh（関西1,023円〜・関東1,166円・2026年10月10日・公式確認）よりは安い水準です。" },
           { num: 3, title: "送料込みの1食単価はnoshより高め", text: "おまかせコース7食4,830円＋らくらく定期便の送料940円で、送料込みの1食あたりは約824円です。nosh（12食・関東の送料込みで約709円）より1食100円以上高くなります。品数の多さと医療食品メーカーの安心感に価値を感じるかどうかが判断の分かれ目です。なお、公式の「食宅便アプリ」でも注文や配送スケジュールの変更ができます（2026年10月12日・公式確認）。" },
         ].map((demerit) => (
@@ -521,7 +521,7 @@ export default function ShokutakubinReviewsPage() {
           ]}
         />
 
-        <p className="text-xs text-warm-gray -mt-4 mb-6">※食宅便は2026年10月12日、nosh・ウェルネスダイニングは2026年10月10日に公式サイトで確認（税込。ウェルネスダイニングの1食あたりは税込価格÷食数で算出）。</p>
+        <p className="text-xs text-warm-gray -mt-4 mb-6">※食宅便は2026年12月12日、nosh・ウェルネスダイニングは2026年10月10日に公式サイトで確認（税込。ウェルネスダイニングの1食あたりは税込価格÷食数で算出）。</p>
 
         <div className="table-wrapper mb-6">
           <table className="w-full text-sm border-collapse">

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-03T00:00:00+09:00",
+    modifiedTime: "2026-12-12T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -364,7 +364,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 export default function TakushokuRyokinHakushoPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-03T00:00:00+09:00",
+    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-12T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -427,7 +427,7 @@ export default function TakushokuRyokinHakushoPage() {
         <SectionHeading id="methodology">調査方法（全18社を公式サイトで直接確認）</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-2">
           <li><strong>調査対象:</strong> 宅配弁当・宅食（冷凍弁当・冷蔵惣菜・夕食宅配・ミールキット）18ブランド</li>
-          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました。ウェルネスダイニングは2026年12月3日に公式サイトで6コースの料金と送料を再確認し〈変更なし〉、この日から定期注文の送料〈7食440円・14食・21食無料〉で計算しています。それまでは都度注文の送料880円で計算していました）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
+          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました。ウェルネスダイニングは2026年12月3日に公式サイトで6コースの料金と送料を再確認し〈変更なし〉、この日から定期注文の送料〈7食440円・14食・21食無料〉で計算しています。それまでは都度注文の送料880円で計算していました。食宅便は2026年12月12日に公式サイトで5コースの7食セット価格と送料〈らくらく定期便940円・都度便1,330円〉を再確認し、変更はありませんでした）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
           <li><strong>情報源:</strong> 各社公式サイトのみを直接確認しています。<strong>比較サイト・まとめ記事からの転記は一切していません</strong></li>
           <li><strong>実質単価の計算式:</strong> (代表プランの税込料金＋代表送料)÷食数。送料は各社の代表値（地域別の場合は関東など公式の代表表記）を採用し、送料無料・配達料込みのサービスは0円として計算</li>
           <li><strong>代表プラン:</strong> 各社の基準となる最小〜標準プラン（1回限りのお試し特価は比較対象から除外）</li>
