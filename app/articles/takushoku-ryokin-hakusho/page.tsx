@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-12T00:00:00+09:00",
+    modifiedTime: "2026-12-13T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -55,6 +55,7 @@ type Brand = {
   verified_at: string;
   verified: boolean;
   notes?: string;
+  status_note?: string;
 };
 
 const BRANDS = hakusho.brands as unknown as Brand[];
@@ -364,7 +365,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 export default function TakushokuRyokinHakushoPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-12T00:00:00+09:00",
+    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-13T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -427,7 +428,7 @@ export default function TakushokuRyokinHakushoPage() {
         <SectionHeading id="methodology">調査方法（全18社を公式サイトで直接確認）</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-2">
           <li><strong>調査対象:</strong> 宅配弁当・宅食（冷凍弁当・冷蔵惣菜・夕食宅配・ミールキット）18ブランド</li>
-          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました。ウェルネスダイニングは2026年12月3日に公式サイトで6コースの料金と送料を再確認し〈変更なし〉、この日から定期注文の送料〈7食440円・14食・21食無料〉で計算しています。それまでは都度注文の送料880円で計算していました。食宅便は2026年12月12日に公式サイトで5コースの7食セット価格と送料〈らくらく定期便940円・都度便1,330円〉を再確認し、変更はありませんでした）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
+          <li><strong>確認日:</strong> {VERIFIED_DATE}（初回調査は2026年7月4日。本ページの数値は税込で、15社は2026年10月12日、Dr.つるかめキッチン・メディミール・FIT FOOD HOMEの3社は2026年10月11日に公式サイトで再確認した値です（FIT FOOD HOMEは2026年11月14日、メディミールは2026年11月18日、Dr.つるかめキッチンは2026年11月19日にも公式サイトで料金・送料を確認し、変更はありませんでした。Dr.つるかめキッチン・メディミールは定期なら送料無料であることを2026年11月24日に公式サイトで確認し、この日から実質単価を定期の送料（無料）で計算しています。それまでは定期価格に都度の送料を足して計算していました。ウェルネスダイニングは2026年12月3日に公式サイトで6コースの料金と送料を再確認し〈変更なし〉、この日から定期注文の送料〈7食440円・14食・21食無料〉で計算しています。それまでは都度注文の送料880円で計算していました。食宅便は2026年12月12日に公式サイトで5コースの7食セット価格と送料〈らくらく定期便940円・都度便1,330円〉を再確認し、変更はありませんでした。筋肉食堂DELIは2026年12月13日に公式サイトで3コースの定期・お試し価格と全地域の送料を再確認し、変更はありませんでした〈ただし2026年11月13日から全注文の受付を停止中〉）。10月の再確認で反映した主な変更＝ワタミの宅食ダイレクトの送料改定（2026年10月1日〜・本州990円）、ウェルネスダイニング全コースとツクリオ4人前プランの値上げ、noshの送料表改訂、ヨシケイのお試し価格の表記変更、FIT FOOD HOMEの単品価格訂正、メディミール都度21食の送料無料。GREEN SPOONの食数別価格など、公式で確定できない値は引き続き「−」です）</li>
           <li><strong>情報源:</strong> 各社公式サイトのみを直接確認しています。<strong>比較サイト・まとめ記事からの転記は一切していません</strong></li>
           <li><strong>実質単価の計算式:</strong> (代表プランの税込料金＋代表送料)÷食数。送料は各社の代表値（地域別の場合は関東など公式の代表表記）を採用し、送料無料・配達料込みのサービスは0円として計算</li>
           <li><strong>代表プラン:</strong> 各社の基準となる最小〜標準プラン（1回限りのお試し特価は比較対象から除外）</li>
@@ -462,6 +463,7 @@ export default function TakushokuRyokinHakushoPage() {
                       ) : (
                         row.brand.name
                       )}
+                      {row.brand.status_note && <span className="block text-[11px] text-warm-gray font-normal">受付停止中（下記参照）</span>}
                     </td>
                     <td className="border border-warm-border px-3 py-2">
                       {row.plan.plan_name}
@@ -502,6 +504,9 @@ export default function TakushokuRyokinHakushoPage() {
             <li>Dr.つるかめキッチンは代表プランが定期コース価格のため、表は定期の送料（無料）で計算しています。都度購入は7食{yen(brandOf("tsurukame-kitchen").plans[3].price_jpy as number)}円（送料770円込み）で、1食{yen(Math.round((brandOf("tsurukame-kitchen").plans[3].price_jpy as number) / 7))}円になります。</li>
             <li>メディミールは初回・定期便が送料無料のため、表は定期便の送料（無料）で計算しています。2回目以降を都度で注文する場合は7食・14食に送料880円がかかり、7食なら1食{yen(calcUnit(brandOf("medimeal").plans[0].price_jpy as number, 880, 7))}円になります（21食は送料無料）。</li>
             <li>ウェルネスダイニングは定期注文の送料で計算しています（定期は7食のみ送料440円、14食・21食は送料無料）。定期21食なら1食{yen(calcUnit(brandOf("wellness-dining").plans[2].price_jpy as number, 0, 21))}円、都度注文（送料880円）の7食なら1食{yen(calcUnit(brandOf("wellness-dining").plans[0].price_jpy as number, 880, 7))}円になります（2026年12月3日 公式FAQで確認）。</li>
+            {BRANDS.filter((b) => b.status_note).map((b) => (
+              <li key={`status-${b.slug}`}>{b.name}は{b.status_note}。</li>
+            ))}
             <li>ツクリオは2人前×3食＝6食分として換算しています（おかずのセットで1人前1食分あたりの価格）。</li>
             <li>コープデリ・おうちコープの夕食宅配は1食単位の定期（週3日以上等の条件あり）で、2食以上の注文で1食あたり割引があります。</li>
           </ul>

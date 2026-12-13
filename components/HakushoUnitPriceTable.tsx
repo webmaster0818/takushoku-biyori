@@ -18,6 +18,7 @@ type Brand = {
   shipping?: { representative_jpy?: number | null; note?: string } | null;
   first_discount?: string | null;
   verified_at?: string;
+  status_note?: string;
 };
 
 // ブランドslug → サイト内の口コミ・評判記事（内部導線。存在するもののみ）
@@ -120,6 +121,7 @@ export function HakushoUnitPriceTable({
                     ) : (
                       b.name
                     )}
+                    {b.status_note && <span className="block text-[11px] text-warm-gray font-normal">受付停止中（表下参照）</span>}
                   </td>
                   <td className="border-b border-warm-border px-3 py-2 text-sm text-center font-semibold">
                     約{Math.round(best.unit).toLocaleString()}円<span className="text-xs text-warm-gray font-normal">／食（{best.planName}）</span>
@@ -142,6 +144,10 @@ export function HakushoUnitPriceTable({
         {rows
           .filter(({ b }) => SUBSCRIPTION_SHIP_ONETIME_NOTE[b.slug])
           .map(({ b }) => `${SUBSCRIPTION_SHIP_ONETIME_NOTE[b.slug]}。`)
+          .join("")}
+        {rows
+          .filter(({ b }) => b.status_note)
+          .map(({ b }) => `${b.name}は${b.status_note}。`)
           .join("")}
         {extraNote}
       </p>
