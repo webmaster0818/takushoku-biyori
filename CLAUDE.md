@@ -1059,3 +1059,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - sitemap: build が / を 12-12 にしたため 12-10 に戻し、shokutakubin-reviews・白書・/articles/ のみ 12-12
 - 点検 trust-audit 12/12（C3 5件）: taihei・otameshi-set-osusume・nosh-ryoukin-souryou・reitouko-chiisai の「監修: 宅食びより編集部」は判断待ち・不変／taihei「編集部が作成しています」は公式情報からの比較表の作成者表示で体験の主張なし＝誤検知／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
 - 報告のみ: 同記事の比較表「味の評価」★列・概要表「管理栄養士 約1万人以上」は今回未照合
+
+### 2026-12-13 朝ルーチン: 筋肉食堂DELI（白書 verified_at 10/12＝最古群）を公式で再照合＋受付停止中の注記を白書・目的別ハブに（source 533fc05・f582cba / deploy 127eed80f・precheck 155頁 全項目OK（[16] 参考2件のみ）・計測リンク html 690→690 md5 作業前 deploy と一致・本番反映約6分）
+- 公式 12/13（curl・UA 指定なし・すべて 200）: /shop/products/basic・low-carb・bulk-up の定期7/14/21食・お試し7食の税込価格、/shop/faq の送料表（全地域×7/14/21食）＝白書・口コミ記事の値とすべて一致。1食の重量（g）は公式に記載なし（記載は1食平均の PFC のみ）。公式トップの「期間限定 1食805円〜」表示は 12/13 時点でなし（記事の FAQ・デメリットにある言及は未修正＝次回）。トップ・FAQ に「現在、ご注文の受付を停止しております」・2027年2月頃からの順次再開を目指す（HubSpot の公式 FAQ・お知らせ 2026.11.13 と同じ）
+- 変更: data の kinnikushokudo-deli に verified_at 12-13・reverify_note・status_note（受付停止中）を追加。白書のメイン表のサービス名の下に「受付停止中（下記参照）」・補足欄に停止の文、確認日注記に 12/13 の一文、dateModified 12-13。HakushoUnitPriceTable（diet・sango・koureisha の3ハブ）は status_note がある社に「受付停止中（表下参照）」と表下の文を出す（筋肉食堂DELI が表に出るのは diet のみ）。口コミ記事 kinnikushokudo-deli-kuchikomi は 12/3 に停止を反映済みで今回は触っていない
+- sitemap: build が / と /articles/ を 12-13 にしたため作業前の値に戻し、白書のみ 12-13。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 点検 trust-audit 12/13（C3 4件）: 1shoku-200yen-dai・mogumo-kuchikomi・magokoro-care-reviews の「監修: 宅食びより編集部」は判断待ち・不変（magokoro の「編集部の見解 初回お試し」は公式情報の整理の見出しで体験の主張なし＝誤検知）／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
