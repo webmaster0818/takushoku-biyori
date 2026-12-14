@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "マッスルデリ（Muscle Deli）のメニュー一覧｜全77品の栄養成分をプラン別に公式の掲載値で集計【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "マッスルデリ（Muscle Deli）の公式メニュー一覧に掲載されている全77品（LOW FAT 61品・LOW CARB 16品）の栄養成分を2026年12月14日に集計しました。LEAN・MAINTAIN・GAINのプラン別の数値、塩分の少ないメニュー、公式の「おすすめ」表示、新メニューと販売終了予定のメニューを整理しています。";
+  "マッスルデリ（Muscle Deli）の公式メニュー一覧の全77品（LOW FAT 61品・LOW CARB 16品）の栄養成分を2026年12月14日に集計。LEAN・MAINTAIN・GAINのプラン別の数値、塩分の少ないメニュー、公式の「おすすめ」表示、新メニューと販売終了予定を整理しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/muscle-deli-menu/";
 // 2026-12-02 felmat 6292（Muscle Deli お試し購入）の計測リンク。href・計測画像は提供コードのまま（文言のみサイト側）
 const OFFICIAL_URL = "https://t.felmat.net/fmcl?ak=O62928.1.3103514N.B1357443";
