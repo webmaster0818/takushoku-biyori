@@ -1065,3 +1065,10 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 変更: data の kinnikushokudo-deli に verified_at 12-13・reverify_note・status_note（受付停止中）を追加。白書のメイン表のサービス名の下に「受付停止中（下記参照）」・補足欄に停止の文、確認日注記に 12/13 の一文、dateModified 12-13。HakushoUnitPriceTable（diet・sango・koureisha の3ハブ）は status_note がある社に「受付停止中（表下参照）」と表下の文を出す（筋肉食堂DELI が表に出るのは diet のみ）。口コミ記事 kinnikushokudo-deli-kuchikomi は 12/3 に停止を反映済みで今回は触っていない
 - sitemap: build が / と /articles/ を 12-13 にしたため作業前の値に戻し、白書のみ 12-13。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 点検 trust-audit 12/13（C3 4件）: 1shoku-200yen-dai・mogumo-kuchikomi・magokoro-care-reviews の「監修: 宅食びより編集部」は判断待ち・不変（magokoro の「編集部の見解 初回お試し」は公式情報の整理の見出しで体験の主張なし＝誤検知）／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
+
+### 2026-12-14 朝ルーチン: 筋肉食堂DELI 口コミ記事の「期間限定 1食805円〜」を公式で確認し事実どおりに（source d1a02c6・90a5eb6 / deploy 41ab74a91・precheck 155頁 全項目OK（[16] 参考2件のみ）・計測リンク html 690→690 md5 作業前 deploy と一致・本番反映約7分）
+- 公式 12/14（curl・UA 指定なし・すべて 200）: トップ・/shop/products/low-carb・basic・bulk-up・/shop/faq のいずれにも「期間限定」「805」の表示なし（コースページは表示され、21食の「1食あたり」はローカーボ 920円（税込994円）等＝記事の表と一致）。トップ・各コースページ・FAQ に「現在、ご注文の受付を停止しております」・2027年2月頃からの順次再開を目指す
+- 変更: kinnikushokudo-deli-kuchikomi の3か所（FAQ「初回割引やお試しセット」・料金早見表下の送料段落・デメリット2）の「公式トップには『期間限定 1食805円～』の表示がありますが条件不明」→「10/10 確認時点で公式トップにあった表示は 12/14 確認時点ではない（現在は全注文の受付停止中）」。更新表示・dateModified・modifiedTime 12-14。白書 data の notes の 805 記述は表示されないので不変
+- sitemap: build が / と /articles/ を 12-14 にしたため作業前の値に戻し、本記事のみ 12-14。Indexing 枠切れ（0/55）→ sitemap 再送信
+- 点検 trust-audit 12/14（C3 5件）: takuhai-vs-conveni・wellness-dining-reviews・nosh-vs-watami・nosh-coupon の「監修: 宅食びより編集部」は判断待ち・不変／wellness-dining-reviews の「筆者の実食」は第三者メディア（宅食レビュー通信 byわんまいる）の調べ方の説明、「実食評価ではありません」は否定文＝誤検知／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
+- 報告のみ: 同記事の停止のお知らせ枠「11月16日時点で公式のコース詳細ページは表示されません」は 12/14 時点では表示される（受付停止の案内つき）。日付つきの記述のため今回は不変
