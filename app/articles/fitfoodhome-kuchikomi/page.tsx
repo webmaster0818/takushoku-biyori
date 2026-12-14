@@ -8,6 +8,8 @@ const ARTICLE_DESCRIPTION =
   "FIT FOOD HOME(フィットフードホーム)は「まずい」って本当？公開レビューから良い口コミ・悪い口コミを出典付きで紹介し、味の評判を検証します。無添加調理の冷凍おかずの料金（おかず1個1,188円〜・まとめ割で1,129円〜・2026年11月14日公式確認）、送料、定期の割引条件も解説します。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/fitfoodhome-kuchikomi/";
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+8DAGI+57YO+BX3J6"; // a8 12/14
+const AFF_IMP = "https://www12.a8.net/0.gif?a8mat=4BIQIA+8DAGI+57YO+BX3J6";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -478,14 +480,14 @@ export default function FitFoodHomeKuchikomiPage() {
             ※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。
           </p>
           <a
-            href="https://store.tavenal.com/"
+            href={AFF_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition"
           >
             FIT FOOD HOME公式ストアで最新の料金・メニューを見る →
-          </a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          </a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />

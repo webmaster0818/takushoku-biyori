@@ -8,6 +8,8 @@ const ARTICLE_DESCRIPTION =
   "メディミールは「まずい」って本当？公開レビューから良い口コミ・悪い口コミを出典付きで紹介し、味の評判を検証します。管理栄養士チームが手がける制限食6コースの料金（カロリー制限食7食5,270円・定期送料無料）・送料・解約条件も2026年11月18日確認の公式データで解説します。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/medimeal-kuchikomi/";
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+76F8Y+4ICQ+5YZ76"; // a8 12/14
+const AFF_IMP = "https://www15.a8.net/0.gif?a8mat=4BIQIA+76F8Y+4ICQ+5YZ76";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -503,14 +505,14 @@ export default function MedimealKuchikomiPage() {
             ※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。
           </p>
           <a
-            href="https://medimeal.net/"
+            href={AFF_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition"
           >
             メディミール公式サイトで最新の料金・コースを見る →
-          </a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          </a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />

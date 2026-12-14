@@ -8,6 +8,8 @@ const ARTICLE_DESCRIPTION =
   "シェフの無添つくりおき（AIVICK）の口コミ・評判を出典付きで検証します。「まずい」「味が薄い」という声は本当か、実食レビューメディアの評価を引用しながら中立に解説します。プラン内容・料金の目安・冷蔵ならではの注意点も整理しました。最新の料金は公式サイトでご確認ください。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/chef-mutenka-tsukurioki-kuchikomi/";
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+8YQ2A+57YO+5YJRM"; // a8 12/14
+const AFF_IMP = "https://www18.a8.net/0.gif?a8mat=4BIQIA+8YQ2A+57YO+5YJRM";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -205,7 +207,7 @@ export default function ChefMutenkaTsukuriokiKuchikomiPage() {
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>薄味が物足りないと感じる人もいる</li><li>1人1食換算では冷凍弁当より割高</li><li>冷蔵配送のため消費期限が短い（お届け日を含めて4日間）</li></ul></div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・プラン・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。</p>
-          <a href="https://store.tavenal.com/tsukurioki/" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">シェフの無添つくりおき 公式サイトで最新の料金・初回特典を見る →</a>
+          <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">シェフの無添つくりおき 公式サイトで最新の料金・初回特典を見る →</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
           <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
@@ -413,7 +415,7 @@ export default function ChefMutenkaTsukuriokiKuchikomiPage() {
             <p>冷凍弁当の代替ではなく、家族の夕食のおかずをまとめて届けるサービスのため、共働き・子育て世帯に向いています。1食あたりの価格を重視する場合は冷凍弁当が適しています。</p>
             <p>初回は<strong>26%OFF＋送料無料</strong>の限定価格が案内されています（2026年11月28日 公式）。初回分はキャンセルできないため、内容を確認したうえでお申し込みください。</p>
           </div>
-          <a href="https://store.tavenal.com/tsukurioki/" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition mt-4">シェフの無添つくりおき 公式サイトで初回特典を見る →</a>
+          <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition mt-4">シェフの無添つくりおき 公式サイトで初回特典を見る →</a><img src={AFF_IMP} width="1" height="1" alt="" style={{ border: "none" }} />
           <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
