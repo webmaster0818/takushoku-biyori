@@ -3,9 +3,9 @@ import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
 const ARTICLE_TITLE =
-  "メディミールの口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年10月最新】";
+  "メディミールの口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年12月最新】";
 const ARTICLE_DESCRIPTION =
-  "メディミールは「まずい」って本当？公開レビューから良い口コミ・悪い口コミを出典付きで紹介し、味の評判を検証します。管理栄養士チームが手がける制限食6コースの料金（カロリー制限食7食5,270円・定期送料無料）・送料・解約条件も2026年11月18日確認の公式データで解説します。";
+  "メディミールの口コミ・評判を出典付きで中立に整理し、「まずい」は本当かを検証します。運営はベストリハ株式会社。制限食6コースの料金（カロリー制限食7食5,270円）、定期便の送料無料・回数縛りなし、送料込みの1食単価を2026年12月15日に公式で確認しました。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/medimeal-kuchikomi/";
 const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+76F8Y+4ICQ+5YZ76"; // a8 12/14
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-18T00:00:00+09:00",
+    modifiedTime: "2026-12-15T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -40,12 +40,12 @@ const faqData = [
   {
     question: "メディミールに定期縛りや解約金はある？",
     answer:
-      "最低利用回数の縛りはなく、解約金もありません。次回お届けの7日前までに連絡すれば、いつでも解約・一時休止が可能です（2026年11月18日の公式サイト確認時点）。定期便は送料無料になるため、まず定期で1回試して合わなければ解約する方法も取れます。",
+      "最低利用回数の縛りはなく、解約金もありません。次回お届けの7日前までに連絡すれば、いつでも解約・一時休止が可能です（2026年12月15日の公式サイト確認時点）。定期便は送料無料になるため、まず定期で1回試して合わなければ解約する方法も取れます。",
   },
   {
     question: "メディミールの送料はいくら？",
     answer:
-      "初回注文と定期便は送料無料です。2回目以降の都度注文は7食・14食セットが880円（税込・沖縄・離島は1,100円）で、21食セットは送料無料です（公式「よくあるご質問」の「税抜10,000円以上で送料無料」による。2026年11月18日の公式サイト確認時点）。商品価格自体は初回・定期・都度とも同一のため、実質的な差は送料の有無のみです。継続するなら定期便が明確にお得です。最新の送料条件は公式サイトでご確認ください。",
+      "初回注文と定期便は送料無料です。2回目以降の都度注文は7食・14食セットが880円（税込・沖縄・離島は1,100円）で、21食セットは送料無料です（公式「よくある質問」の「税抜10,000円以上で送料無料」、「初めての方へ」ページの「税込10,800円以上で送料無料」による。2026年12月15日の公式サイト確認時点）。商品価格自体は初回・定期・都度とも同一のため、実質的な差は送料の有無のみです。継続するなら定期便が明確にお得です。最新の送料条件は公式サイトでご確認ください。",
   },
   {
     question: "メディミールのコースは何種類？",
@@ -56,6 +56,41 @@ const faqData = [
     question: "メディミールは管理栄養士に相談できる？",
     answer:
       "公式サイトによると、メディミールは「管理栄養士『監修』ではなく、商品開発から調理まですべて管理栄養士が担当」しており、電話オペレーターもすべて管理栄養士と明記されています。食事制限に関する疑問を注文窓口でそのまま相談できる体制は、制限食サービスの中でも特徴的です。相談サービスの詳細条件は公式サイトでご確認ください。",
+  },
+  {
+    question: "メディミールの運営会社はどこ？",
+    answer:
+      "ベストリハ株式会社です。公式サイトの特定商取引法に基づく表記では、販売業者の所在地は東京都荒川区町屋、運営会社の本社は東京都千代田区神田錦町、設立は2011年9月1日と記載されています。同社はデイサービスや訪問看護も運営しており、冷凍弁当のほかに自社デイサービスの食事も毎日作っていると公式サイトで説明されています（2026年12月15日確認）。",
+  },
+  {
+    question: "メディミールは全国に届く？何日で届く？",
+    answer:
+      "ヤマト運輸のクール便で全国に配送しています。公式の「よくある質問」では、ご注文から最短2〜5日前後でのお届けで、お届け希望日の指定もできます。最短を希望する場合はお届け希望日を「指定なし」にするよう案内されています。注文ごとに製造するため、まれに1週間ほどかかる場合があるとの記載もあります（2026年12月15日確認）。",
+  },
+  {
+    question: "メディミールの賞味期限と保存方法は？",
+    answer:
+      "製造から6か月以内です。届いたらすぐに冷凍庫（-18℃以下）で保存します。容器は1個あたりA5サイズ（縦15cm×横20cm×高さ3.3cm）で、注文した食数が1回でまとめて届くため、公式サイトでは冷凍庫の空き容量に合わせた食数選びをすすめています（2026年12月15日確認）。",
+  },
+  {
+    question: "メディミールのメニューは選べる？アレルギーには対応している？",
+    answer:
+      "1品ずつは選べず、セット単位での選択です。メニューは管理栄養士がバランスを考えて選ぶおまかせ制で、事前に内容を知らせることはできないと公式に記載されています。アレルギーや食べられない食材は注文時などに相談でき、アレルギー・禁食などの個別対応は会員特典として案内されています（2026年12月15日確認）。",
+  },
+  {
+    question: "メディミールの支払い方法は？",
+    answer:
+      "クレジットカード（手数料無料）、代金引換（手数料330円）、後払い（手数料440円）の3つです。後払いは定期購入では選べません（2026年12月15日の公式サイト確認時点）。",
+  },
+  {
+    question: "メディミールに保存料は使われている？",
+    answer:
+      "公式サイトでは、調理過程で保存料・合成着色料・合成甘味料は一切使用せずに製造していると説明しています。冷凍状態での保管と急速冷却機の使用で品質を保っているとのことです（2026年12月15日確認）。",
+  },
+  {
+    question: "メディミールの定期便はスキップや食数の変更ができる？",
+    answer:
+      "できます。次回発送予定日の7日前までに連絡すれば一時休止（スキップ）でき、食数やコースの変更も可能です。配送間隔は「2週間ごと」「1か月ごと」など複数のパターンから選べます。解約金などの費用はかかりません（2026年12月15日の公式「会員特典・定期特典」ページ確認時点）。",
   },
 ];
 
@@ -354,7 +389,7 @@ export default function MedimealKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-18T00:00:00+09:00",
+    dateModified: "2026-12-15T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -428,7 +463,7 @@ export default function MedimealKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-11-18">更新: 2026年11月18日（公式で再確認）</time>
+            <time dateTime="2026-12-15">更新: 2026年12月15日（公式で再確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -443,6 +478,30 @@ export default function MedimealKuchikomiPage() {
         </header>
         </div>{/* /subhead */}
 
+        {/* 答えの表：公式値（2026-12-15） */}
+        <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
+          <p className="font-bold text-base mb-3">メディミールとは？公式サイトの値でまとめた早見表（税込・2026年12月15日確認）</p>
+          <ComparisonTable
+            headers={["項目", "公式サイトの内容"]}
+            rows={[
+              ["サービス", "制限食の冷凍宅配弁当（1食ずつ冷凍・電子レンジで温めて食べる）"],
+              ["運営会社", "ベストリハ株式会社（デイサービス・訪問看護も運営。販売業者の所在地は東京都荒川区町屋）"],
+              ["コース", "カロリー制限食 / たんぱく質＆塩分制限食 / 糖質制限食 / 塩分制限食 / バランス健康食 / ムースやわらか食（各7食・14食・21食）"],
+              ["料金（制限食4コース）", "7食5,270円 / 14食9,698円 / 21食14,018円"],
+              ["料金（バランス健康食・ムースやわらか食）", "7食4,622円 / 14食9,158円 / 21食13,478円"],
+              ["初回お試し", "カロリー制限食・たんぱく質＆塩分制限食のページに初回3食セット2,797円の掲載あり"],
+              ["送料", "初回・定期便は無料 / 2回目以降の都度注文は880円（沖縄・離島1,100円）、税込10,800円以上は無料"],
+              ["送料込みの1食あたり（当サイト計算）", "定期便：約668〜753円（制限食4コース）・約642〜660円（バランス健康食） / 都度7食：約879円（制限食4コース）"],
+              ["定期便の縛り・解約", "最低利用回数なし・解約金なし。お届け7日前までの連絡で解約・一時休止"],
+              ["配送", "全国・ヤマト運輸のクール便。ご注文から最短2〜5日前後"],
+              ["電話相談", "対応はすべて管理栄養士（平日10:00〜17:00、土日祝休み）"],
+            ]}
+          />
+          <p className="text-xs text-warm-gray">
+            ※出典: <a href="https://medimeal.net/restricted/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">メディミール公式 制限食一覧</a>・<a href="https://medimeal.net/first/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">初めての方へ</a>・<a href="https://medimeal.net/privilege/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">会員特典・定期特典</a>・<a href="https://medimeal.net/QA/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">よくある質問</a>（2026年12月15日確認）。送料込みの1食あたりは公式の価格・送料から当サイトが計算した値です（1円未満四捨五入）。最新の金額は公式サイトでご確認ください。
+          </p>
+        </div>
+
         {/* Lead */}
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="mb-3">
@@ -452,13 +511,13 @@ export default function MedimealKuchikomiPage() {
             この記事では、<strong>公開されている実在のレビュー記事を出典付きで整理</strong>し、メディミールの良い口コミ・悪い口コミの両方を中立に検証します。「まずい」と言われる理由についても解説します。
           </p>
           <p>
-            さらに、<strong>料金体系・送料・解約条件</strong>を2026年11月18日確認の公式データで解説します。メディミールが自分（またはご家族）に合うかどうか、この記事で判断できます。
+            さらに、<strong>料金体系・送料・解約条件</strong>を2026年12月15日確認の公式データで解説します。メディミールが自分（またはご家族）に合うかどうか、この記事で判断できます。
           </p>
         </div>
 
         {/* 早見表＋「まずい」の答え（2026-11-06） */}
         <div className="border border-warm-border rounded-xl p-5 mb-8 bg-white">
-          <p className="font-bold text-base mb-3">メディミールの料金・送料の早見表（税込・2026年11月18日公式確認）</p>
+          <p className="font-bold text-base mb-3">メディミールの料金・送料の早見表（税込・2026年12月15日公式確認）</p>
           <ComparisonTable
             headers={["コース", "7食", "14食", "21食", "定期便の1食あたり"]}
             rows={[
@@ -473,7 +532,7 @@ export default function MedimealKuchikomiPage() {
             <strong>「まずい」の答え：</strong>「まずい」と明言した口コミは、編集部の確認範囲では見つかりませんでした。スマートフードナビの記事筆者はカロリー制限食の実食で「制限食というのを忘れるくらい味付けがしっかりしている」、HAPPINESS! magazineは糖質制限食7食の実食で「糖質制限食とは思えないほどの美味しさでした」と評価しています。不満が出ているのは味より量で、スマートフードナビ掲載の利用者の声に「量が少な過ぎてうーんって感じでした」とあります。
           </p>
           <p className="text-xs text-warm-gray">
-            ※出典: <a href="https://medimeal.net/restricted/calorie/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">メディミール公式 コースページ</a>・<a href="https://medimeal.net/QA/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">よくある質問</a>／<a href="https://smart-food-navi.jp/food-delivery/medimeal-testing-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-accent">スマートフードナビ</a>・<a href="https://online.tipness.co.jp/feature/home_meal/medimeal/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-accent">HAPPINESS! magazine（ティップネス運営）</a>（いずれも2026年11月6日確認）。当サイトは実食していません。
+            ※出典: <a href="https://medimeal.net/restricted/calorie/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">メディミール公式 コースページ</a>・<a href="https://medimeal.net/QA/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">よくある質問</a>／<a href="https://smart-food-navi.jp/food-delivery/medimeal-testing-review/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-accent">スマートフードナビ</a>・<a href="https://online.tipness.co.jp/feature/home_meal/medimeal/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-accent">HAPPINESS! magazine（ティップネス運営）</a>（公式サイトの料金・送料は2026年12月15日、第三者レビューは2026年11月6日確認）。当サイトは実食していません。
           </p>
         </div>
 
@@ -522,26 +581,47 @@ export default function MedimealKuchikomiPage() {
         <ServiceCapture id="medimeal" />{/* svc-cap-202610 */}
 
         <p className="text-sm mb-6 leading-relaxed">
-          メディミールは、介護・リハビリ事業を手がけるベストリハ株式会社（東京都荒川区）が運営する制限食専門の冷凍宅配食サービスです。公式サイトによると、管理栄養士による「監修」にとどまらず、<strong>商品開発から調理まですべて管理栄養士が担当し、電話オペレーターもすべて管理栄養士</strong>という体制が最大の特徴。カロリー制限食・たんぱく質＆塩分制限食など6コースを展開しています。
+          メディミールは、デイサービスや訪問看護を手がけるベストリハ株式会社（本社：東京都千代田区、メディミールの販売業者所在地：東京都荒川区）が運営する制限食専門の冷凍宅配食サービスです。公式サイトによると、管理栄養士による「監修」にとどまらず、<strong>商品開発から調理まですべて管理栄養士が担当し、電話オペレーターもすべて管理栄養士</strong>という体制が最大の特徴。カロリー制限食・たんぱく質＆塩分制限食など6コースを展開しています。
         </p>
 
         <SubHeading>メディミールの基本スペック</SubHeading>
         <ComparisonTable
           headers={["項目", "内容"]}
           rows={[
-            ["運営会社", "ベストリハ株式会社（東京都荒川区）"],
+            ["運営会社", "ベストリハ株式会社（本社：東京都千代田区神田錦町／販売業者所在地：東京都荒川区町屋・設立2011年9月）"],
             ["サービス形態", "制限食専門の冷凍宅配弁当（定期・都度どちらも可）"],
             ["コース", "カロリー制限食 / たんぱく質＆塩分制限食 / 糖質制限食 / 塩分制限食 / バランス健康食 / ムースやわらか食"],
             ["食数", "7食・14食・21食セットから選択"],
             ["開発・調理", "管理栄養士がすべて担当（公式サイトより）"],
             ["電話相談", "電話オペレーターはすべて管理栄養士（公式サイトより）"],
             ["送料", "初回・定期便は無料 / 2回目以降の都度注文は7食・14食880円（沖縄・離島1,100円）・21食は無料"],
-            ["支払い", "クレジットカード / 代金引換（手数料330円） / 後払い（手数料440円）"],
-            ["解約", "最低利用回数なし・お届け7日前までの連絡でいつでも解約/休止可"],
+            ["支払い", "クレジットカード（手数料無料） / 代金引換（手数料330円） / 後払い（手数料440円・定期購入では選択不可）"],
+            ["解約", "最低利用回数なし・解約金なし・お届け7日前までの連絡でいつでも解約/休止可"],
+            ["配送", "全国・ヤマト運輸のクール便。最短2〜5日前後、お届け日時の指定も可"],
+            ["定期便の間隔", "「2週間ごと」「1か月ごと」など複数のパターンから選択。食数・コースの変更も可"],
+            ["賞味期限・容器", "製造から6か月以内（-18℃以下で冷凍保存） / 容器はA5サイズ（縦15cm×横20cm×高さ3.3cm）"],
+            ["メニュー数", "全150種以上（公式サイトより）。メニューはおまかせで、1品ずつは選べない"],
+            ["会員特典", "新規会員登録で100ポイント、購入金額（税込）の1%ポイント（インターネット注文のみ）、アレルギー・禁食の個別対応"],
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: メディミール公式サイト（2026年11月18日時点の編集部確認）。最新情報は公式サイトでご確認ください。
+          ※出典: メディミール公式サイト（<a href="https://medimeal.net/first/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">初めての方へ</a>・<a href="https://medimeal.net/QA/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">よくある質問</a>・<a href="https://medimeal.net/privilege/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">会員特典・定期特典</a>・<a href="https://medimeal.net/hpgen/HPB/shop/business.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">特定商取引法に基づく表記</a>、2026年12月15日時点の編集部確認）。最新情報は公式サイトでご確認ください。
+        </p>
+
+        <SubHeading>コース別の栄養基準（1食あたり・公式値）</SubHeading>
+        <ComparisonTable
+          headers={["コース", "公式サイトに記載の基準"]}
+          rows={[
+            ["カロリー制限食", "250kcal以下・炭水化物20g以下・塩分2.5g以下（1日1,600kcalを基準に開発）"],
+            ["たんぱく質＆塩分制限食", "たんぱく質10g以下・塩分2g以下・カリウム500mg以下・カロリー300kcal以上"],
+            ["糖質制限食", "300kcal以下・糖質15g以下・塩分2.5g以下"],
+            ["塩分制限食", "300kcal以下・塩分2g以下"],
+            ["バランス健康食", "300kcal以下・塩分2.5g以下（1日1,800kcalを基準に開発）"],
+            ["ムースやわらか食", "平均313kcal・たんぱく質5.5g・塩分2.1g（朝食用3品セットは平均234kcal）"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">
+          ※出典: <a href="https://medimeal.net/restricted/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">メディミール公式 制限食一覧</a>・<a href="https://medimeal.net/restricted/mousse/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ムースやわらか食</a>（2026年12月15日確認）。持病で食事制限がある方は、主治医の指示とあわせてコースを選んでください。
         </p>
 
         <SubHeading>メディミールの3つの特徴</SubHeading>
@@ -670,7 +750,7 @@ export default function MedimealKuchikomiPage() {
           {
             num: 3,
             title: "定期便は送料無料＆回数縛りなし",
-            text: "商品価格は初回・定期・都度で同一のため、送料無料の定期便が実質最安です。最低利用回数の縛りや解約金はなく、7日前までの連絡でいつでも解約・休止できます（2026年11月18日の公式確認時点）。",
+            text: "商品価格は初回・定期・都度で同一のため、送料無料の定期便が実質最安です。最低利用回数の縛りや解約金はなく、7日前までの連絡でいつでも解約・休止できます（2026年12月15日の公式確認時点）。",
           },
           {
             num: 4,
@@ -701,7 +781,7 @@ export default function MedimealKuchikomiPage() {
           {
             num: 2,
             title: "1食約753円〜と価格は高め",
-            text: "カロリー制限食7食5,270円（1食約753円・2026年11月18日公式確認）は、低価格帯の冷凍弁当（1食400円台〜）と比べると高めです。ただし定期便なら送料無料のため、送料込みで比較すると差は縮まります。",
+            text: "カロリー制限食7食5,270円（1食約753円・2026年12月15日公式確認）は、低価格帯の冷凍弁当（1食400円台〜）と比べると高めです。ただし定期便なら送料無料のため、送料込みで比較すると差は縮まります。",
           },
           {
             num: 3,
@@ -724,7 +804,7 @@ export default function MedimealKuchikomiPage() {
         <SectionHeading id="price">メディミールの料金・送料を解説</SectionHeading>
 
         <p className="text-xs text-warm-gray mb-4">
-          ※本セクションの料金・送料は、編集部が2026年11月18日にメディミール公式サイトで直接確認した金額（税込）です。最新の金額は公式サイトでご確認ください。
+          ※本セクションの料金・送料は、編集部が2026年12月15日にメディミール公式サイトで直接確認した金額（税込）です。最新の金額は公式サイトでご確認ください。
         </p>
 
         <SubHeading>コース別料金（税込・初回/定期/都度とも同一価格）</SubHeading>
@@ -743,7 +823,36 @@ export default function MedimealKuchikomiPage() {
           糖質制限食・塩分制限食はカロリー制限食と、ムースやわらか食はバランス健康食と同じ価格です（各コースページで確認）。<strong>商品価格は注文方法によらず同一で、差が出るのは送料のみ</strong>です。
         </p>
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: メディミール公式サイト各コースページ（2026年11月18日確認）。
+          ※出典: メディミール公式サイト各コースページ（2026年12月15日確認）。
+        </p>
+
+        <SubHeading>お試し・ムースやわらか食の追加セット（税込）</SubHeading>
+        <ComparisonTable
+          headers={["セット", "価格", "掲載ページ"]}
+          rows={[
+            ["初回3食セット", "2,797円", "カロリー制限食・たんぱく質＆塩分制限食"],
+            ["ムース食 1日3食セット（朝・昼・夕／21食入り）", "12,398円", "ムースやわらか食"],
+            ["ムース食 朝食7食セット（3品入り）", "4,298円", "ムースやわらか食"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">
+          ※出典: <a href="https://medimeal.net/restricted/calorie/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">カロリー制限食</a>・<a href="https://medimeal.net/restricted/protein/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">たんぱく質＆塩分制限食</a>・<a href="https://medimeal.net/restricted/mousse/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">ムースやわらか食</a>の各公式ページ（2026年12月15日確認）。初回3食セットは初回購入向けの商品です。
+        </p>
+
+        <SubHeading>送料込みの1食あたり（当サイト計算・税込）</SubHeading>
+        <ComparisonTable
+          headers={["コース・食数", "定期便（送料無料）", "2回目以降の都度注文（送料込み）"]}
+          rows={[
+            ["制限食4コース 7食", "約753円", "約879円（5,270円＋880円）"],
+            ["制限食4コース 14食", "約693円", "約756円（9,698円＋880円）"],
+            ["制限食4コース 21食", "約668円", "約668円（送料無料）"],
+            ["バランス健康食・ムースやわらか食 7食", "約660円", "約786円（4,622円＋880円）"],
+            ["バランス健康食・ムースやわらか食 14食", "約654円", "約717円（9,158円＋880円）"],
+            ["バランス健康食・ムースやわらか食 21食", "約642円", "約642円（送料無料）"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">
+          ※公式サイトの価格と送料（本州などの880円で計算。沖縄・離島は1,100円）から当サイトが計算した値で、1円未満を四捨五入しています。公式サイトに記載の金額ではありません。
         </p>
 
         <SubHeading>送料</SubHeading>
@@ -833,7 +942,7 @@ export default function MedimealKuchikomiPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※各社公式サイトの公開情報をもとに編集部が作成しています（メディミールの列は2026年11月18日、Dr.つるかめキッチンの列は2026年10月11日、ウェルネスダイニングの列は2026年10月10日に公式で確認）。最新情報は各公式サイトでご確認ください。
+          ※各社公式サイトの公開情報をもとに編集部が作成しています（メディミールの列は2026年12月15日、Dr.つるかめキッチンの列は2026年10月11日、ウェルネスダイニングの列は2026年10月10日に公式で確認）。最新情報は各公式サイトでご確認ください。
         </p>
 
         {/* ===== FAQ ===== */}
