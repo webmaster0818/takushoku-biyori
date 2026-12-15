@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-14T00:00:00+09:00",
+    modifiedTime: "2026-12-15T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -356,7 +356,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-14T00:00:00+09:00",
+    dateModified: "2026-12-15T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -430,7 +430,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-14">更新: 2026年12月14日（公式トップの期間限定価格の表示がないことを確認）</time>
+            <time dateTime="2026-12-15">更新: 2026年12月15日（公式のコース詳細ページの表示と受付停止の案内を確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -449,7 +449,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
         <div className="border-2 border-red-300 bg-red-50 rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="font-bold text-base mb-2">筋肉食堂DELIは2026年11月13日からお届けを一時停止しています</p>
           <p className="mb-2">
-            公式のお知らせ（2026年11月13日）によると、製造体制の問題で<strong>11月13日以降の商品のお届けを一時停止</strong>し、対象の注文は運営会社がキャンセルして<strong>全額返金</strong>します。定期便はすべて一時停止中で、現在はすべての注文の受付を停止しており、<strong>年内の再開は難しく、2027年2月頃からの順次再開を目指す</strong>と公式が12月3日に案内しています（2026年12月3日確認）。再開する場合は利用者の意向を確認してから再開し、同意なく決済・お届けが行われることはないと案内されています。11月16日時点で公式のコース詳細ページ（ローカーボ・ベーシック・バルクアップ）は表示されません。
+            公式のお知らせ（2026年11月13日）によると、製造体制の問題で<strong>11月13日以降の商品のお届けを一時停止</strong>し、対象の注文は運営会社がキャンセルして<strong>全額返金</strong>します。定期便はすべて一時停止中で、現在はすべての注文の受付を停止しており、<strong>年内の再開は難しく、2027年2月頃からの順次再開を目指す</strong>と公式が12月3日に案内しています（2026年12月3日確認）。再開する場合は利用者の意向を確認してから再開し、同意なく決済・お届けが行われることはないと案内されています。公式のコース詳細ページ（ローカーボ・ベーシック・バルクアップ）は、11月16日の確認時点では表示されませんでしたが、12月15日の確認時点では料金とともに表示され、各ページに受付停止の案内が掲載されています（2026年12月15日確認）。
           </p>
           <p className="mb-2">
             停止中に解約したい場合は、support-deli@kinnikushokudo.jp 宛に「解約希望・契約メールアドレス・契約コース」を送るよう案内されています（電話窓口は準備中）。今回の停止・キャンセルで継続回数の制約や違約金は発生しないとされています。
