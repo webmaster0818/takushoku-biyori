@@ -1072,3 +1072,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - sitemap: build が / と /articles/ を 12-14 にしたため作業前の値に戻し、本記事のみ 12-14。Indexing 枠切れ（0/55）→ sitemap 再送信
 - 点検 trust-audit 12/14（C3 5件）: takuhai-vs-conveni・wellness-dining-reviews・nosh-vs-watami・nosh-coupon の「監修: 宅食びより編集部」は判断待ち・不変／wellness-dining-reviews の「筆者の実食」は第三者メディア（宅食レビュー通信 byわんまいる）の調べ方の説明、「実食評価ではありません」は否定文＝誤検知／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
 - 報告のみ: 同記事の停止のお知らせ枠「11月16日時点で公式のコース詳細ページは表示されません」は 12/14 時点では表示される（受付停止の案内つき）。日付つきの記述のため今回は不変
+
+### 2026-12-15 朝ルーチン: 筋肉食堂DELI 停止枠の「11/16 時点でコース詳細ページは表示されません」を 12/15 の表示状況に（source bb61ad2 / deploy 693c0a7e9・precheck 155頁 全項目OK（[16] 参考2件のみ）・計測リンク html 702→702（12/14 a8 設置後の値）・本番反映約1分）
+- 公式 12/15（curl・UA 指定なし・すべて 200）: /shop/products/low-carb・basic・bulk-up はいずれも表示され、料金（例 ローカーボ 7食 税込7,333円・14食 14,364円・21食 20,866円）は記事の表と一致、各ページに受付停止の案内あり。トップ「現在、ご注文の受付を停止しております…2027年2月頃からの順次再開を目指して」、/shop/information/news1113 の最終更新 2026年12月3日（年内の再開は難しい見込み）＝記事の記述と一致
+- 変更: kinnikushokudo-deli-kuchikomi の停止のお知らせ枠の1文 →「11月16日の確認時点では表示されませんでしたが、12月15日の確認時点では料金とともに表示され、各ページに受付停止の案内が掲載されています（2026年12月15日確認）」。更新表示・dateModified・modifiedTime 12-15
+- sitemap: build が / と /articles/ を 12-15 にしたため 12-14 に戻した。12/14 の a8 リンク設置（47fe6d3）の4本（chef-mutenka・fitfoodhome・kenko-chokkyubin・medimeal）は generate-sitemap が 12-14 にしたのでそのまま（本文の PR 表記が変わった日）
+- 点検 trust-audit 12/15（C3 5件）: reitou-bento-mazui・rizap-supportmeal-reviews・mogumoguimo-kuchikomi・coopdeli-vs-palsystem の「監修: 宅食びより編集部」は判断待ち・不変／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
