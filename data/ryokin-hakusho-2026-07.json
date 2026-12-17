@@ -663,10 +663,10 @@
     "https://efriends.coopdeli.jp/look/shipping/",
     "https://efriends.coopdeli.jp/look/webtrial/"
    ],
-   "verified_at": "2026-10-12",
+   "verified_at": "2026-12-17",
    "verified": true,
    "notes": "手数料は東京都のページを採用。ミールキット価格は要エリア指定で未取得。おためしセットの具体金額は公開ページに記載なし",
-   "reverify_note": "舞菜おかず702円(税込)は変更なし。舞菜弁当680円・舞菜御膳842円。週3日以上から利用 / 2026-10-12: 舞菜6種の税込価格・2食以上24円引は変更なし（daily.coopdeli.jp 生HTML）。cancel_noteは2026-10-09にeフレンズFAQで確認した値に訂正（旧「前週火曜19時30分」は公式に無い値）。FAQ本文はJS描画のため本日は再取得できず / 2026-10-17: 旧おためし導線（efriends look/webtrial）は冷凍食品10品のおためし（docreq/onecoin・1,980円）へ転送。加入後8週間手数料無料は公式トップで確認できず削除。WEB加入クーポン最大3,000円分は www.coopdeli.jp トップのバナーで確認"
+   "reverify_note": "舞菜おかず702円(税込)は変更なし。舞菜弁当680円・舞菜御膳842円。週3日以上から利用 / 2026-10-12: 舞菜6種の税込価格・2食以上24円引は変更なし（daily.coopdeli.jp 生HTML）。cancel_noteは2026-10-09にeフレンズFAQで確認した値に訂正（旧「前週火曜19時30分」は公式に無い値）。FAQ本文はJS描画のため本日は再取得できず / 2026-10-17: 旧おためし導線（efriends look/webtrial）は冷凍食品10品のおためし（docreq/onecoin・1,980円）へ転送。加入後8週間手数料無料は公式トップで確認できず削除。WEB加入クーポン最大3,000円分は www.coopdeli.jp トップのバナーで確認 / 2026-12-17: daily.coopdeli.jp（index2.html へ転送）で舞菜6種の税込価格（702・680・464・756・842・842円）・2食以上24円引・ご飯150g 140円／もち麦 162円は変更なし。お届けまでの流れ（www.coopdeli.jp/contents/daily/flow/）で「配達は無料」・出資金500〜1,000円・登録の翌々週の月曜から配達を確認"
   },
   {
    "slug": "ouchi-coop",

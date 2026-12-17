@@ -7,7 +7,7 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "コープの宅配弁当（コープデリ夕食宅配・舞菜）はまずい？口コミの不満は薄味・量・飽きが中心で、みんなのランキングの口コミ8件に「まずい」とする投稿はありません。1食464〜842円の料金、2食・3食の税込額、kcal・塩分、出資金を2026年11月1日に公式で確認しました。";
 const CHECKED = "2026年11月1日";
-const PRICE_CHECKED = "2026年11月11日"; /* 冒頭の料金早見表は 11/11 に公式で再確認 */
+const PRICE_CHECKED = "2026年12月17日"; /* 冒頭の料金早見表は 12/17 に公式で再確認（11/11 から変更なし） */
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/coopdeli-kuchikomi/";
 
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-11T00:00:00+09:00",
+    modifiedTime: "2026-12-17T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -409,7 +409,7 @@ export default function CoopdeliKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-11T00:00:00+09:00",
+    dateModified: "2026-12-17T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -483,7 +483,7 @@ export default function CoopdeliKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-11-11">更新: 2026年11月11日（料金・利用条件を公式で再確認）</time>
+            <time dateTime="2026-12-17">更新: 2026年12月17日（料金・利用条件を公式で再確認）</time>
             <span>
               監修:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -561,7 +561,7 @@ export default function CoopdeliKuchikomiPage() {
           <ul className="text-xs text-warm-gray mb-3 space-y-1 leading-relaxed">
             <li>※ご飯150g 140円・もち麦入りご飯150g 162円（おかずのコースに追加）。配達手数料は無料。献立は日替わりで、メニューは選べません。</li>
             <li>※利用には生協への加入が必要で、出資金は「各生協により500〜1,000円」（脱退時に返還）。お届けは月〜金のうち週3日以上、代金は登録口座からの引き落とし（毎月5日以降）です。</li>
-            <li>※お試し: 夕食宅配（舞菜）専用のお試しは、2026年11月21日時点のデイリーコープ公式サイトに案内がありません。利用は月〜金のうち週3日から（曜日は選択可）で、登録の翌々週の月曜日から届きます（公式「お届けまでの流れ」・同日確認）。</li>
+            <li>※お試し: 夕食宅配（舞菜）専用のお試しは、2026年12月17日時点のデイリーコープ公式サイトに案内がありません。利用は月〜金のうち週3日から（曜日は選択可）で、登録の翌々週の月曜日から届きます（公式「お届けまでの流れ」・同日確認）。</li>
             <li>※「コープの宅配弁当」は地域の生協ごとに別サービスで、価格・コース・条件が違います（例: ユーコープの夕食宅配Maiciは1食740〜898円・2026年10月16日確認）。<a href="#other-coops" className="underline">他の生協の料金</a>もあわせて確認してください。</li>
           </ul>
           <p className="text-xs text-warm-gray">
