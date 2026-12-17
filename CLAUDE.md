@@ -1078,3 +1078,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 変更: kinnikushokudo-deli-kuchikomi の停止のお知らせ枠の1文 →「11月16日の確認時点では表示されませんでしたが、12月15日の確認時点では料金とともに表示され、各ページに受付停止の案内が掲載されています（2026年12月15日確認）」。更新表示・dateModified・modifiedTime 12-15
 - sitemap: build が / と /articles/ を 12-15 にしたため 12-14 に戻した。12/14 の a8 リンク設置（47fe6d3）の4本（chef-mutenka・fitfoodhome・kenko-chokkyubin・medimeal）は generate-sitemap が 12-14 にしたのでそのまま（本文の PR 表記が変わった日）
 - 点検 trust-audit 12/15（C3 5件）: reitou-bento-mazui・rizap-supportmeal-reviews・mogumoguimo-kuchikomi・coopdeli-vs-palsystem の「監修: 宅食びより編集部」は判断待ち・不変／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
+
+### 2026-12-17 朝ルーチン: felmat コープデリ修正依頼の確認＋コープデリ（白書 verified_at 10/12＝最古群）を公式で再照合（source 743046d・6197dcc / deploy 19fa4cd49・precheck 155頁 全項目OK（[16] 参考2件のみ）・計測リンク html 361→361 md5 作業前 deploy と一致・本番反映約25分・Indexing 1 200）
+- felmat 修正依頼（12/14・期限 1/14）の「修正箇所：aun-mypage.tools/redirect?url=https://aun.app/nwp5n6」は、ソース・deploy・本番 /articles/coopdeli-kuchikomi/ のいずれにも存在しない（aun・nwp5n6 とも 0件）。10/30 nosh と同じく、広告主の指摘（スクショ＋コメント）を見る aun ビジュアルレビューのURLと判断。朝ルーチンでは aun を開かない取り決めのため指摘内容は未確認＝記事の修正はしていない（指摘を読むのは親／MediaXAI）
+- 公式 12/17（curl・UA 指定なし）: daily.coopdeli.jp（index2.html へ転送・200）＝舞菜6種の税込 464/680/702/756/842/842円・1日2食・2食以上24円引・ご飯 140円/もち麦 162円、www.coopdeli.jp/contents/daily/flow/＝「配達は無料」・出資金 500〜1,000円・登録の翌々週の月曜から・引き落とし毎月5日以降＝記事・白書の値はすべて一致
+- 変更: coopdeli-kuchikomi の早見表の確認日 11/11→12/17・お試し注記 11/21→12/17・更新表示/dateModified 12-17。白書 data の coopdeli verified_at 12-17・reverify_note、白書の確認日注記にコープデリ 12/17 の一文・dateModified 12-17。sitemap は / と /articles/ を 12-14 に戻し2本のみ 12-17
+- 本番の felmat（開かずに本数のみ）: mogumogu-oyatsubin-kuchikomi fmcl 3・imp 4、mogumoguimo-kuchikomi fmcl 4・imp 4・バナー 2。点検 12/17 C3: sango-osusume「監修: 宅食びより編集部」判断待ち・不変／/author/「編集部の実食体験ではありません」＝否定文＝誤検知
