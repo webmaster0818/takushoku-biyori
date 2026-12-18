@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-11T00:00:00+09:00",
+    modifiedTime: "2026-12-18T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -248,7 +248,7 @@ export default function MamanoKyushokuReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-11T00:00:00+09:00",
+    dateModified: "2026-12-18T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -289,7 +289,7 @@ export default function MamanoKyushokuReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
-            <time dateTime="2026-12-11" className="font-medium text-foreground/70">最終更新: 2026年12月11日（料金・プラン・栄養価・送料・お届け日数・解約条件・受け取りの注意・お弁当以外の商品は12月11日、置き配の可否は12月1日に公式サイトで確認）</time>
+            <time dateTime="2026-12-18" className="font-medium text-foreground/70">最終更新: 2026年12月18日（料金・プラン・栄養価・送料・お届け日数・解約条件・受け取りの注意・お弁当以外の商品は12月11日、置き配の可否は12月1日に公式サイトで確認。第三者記事3件の内容は12月18日に再確認）</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
@@ -495,14 +495,14 @@ export default function MamanoKyushokuReviewsPage() {
 
         <SubHeading>第三者メディア・利用者ブログの評価</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          みん評とHonNe以外に、実際に注文して書かれた記事を3件確認しました（2026年12月11日確認）。いずれもアフィリエイト広告を含む記事で、評価は各記事の筆者の主観です。当サイトの要約で、本文の転載ではありません。
+          みん評とHonNe以外に、各記事の筆者が実際に注文して書いた記事を3件確認しました（2026年12月11日確認・12月18日に3件とも再確認）。下の表の「利用の内容」はいずれも<strong>各記事の筆者の体験で、当サイト（宅食びより編集部）の実食ではありません</strong>。どれもアフィリエイト広告を含む記事で、評価は各記事の筆者の主観です。当サイトの要約で、本文の転載ではありません。
         </p>
         <ComparisonTable
-          headers={["記事（更新日）", "利用の内容", "評価が高かった点", "注意点として挙げた点"]}
+          headers={["記事（更新日）", "利用の内容（各記事の筆者の体験）", "評価が高かった点", "注意点として挙げた点"]}
           rows={[
-            ["HAPPINESS! magazine（ティップネス・2026年11月11日更新）", "4食セットを注文し、筆者の家族で実食", "幼児も食べられる味付け・夕食の家事が減る・常備用なら費用負担が小さい", "濃い味が好きな人には物足りない・毎日使うと費用がかさむ"],
-            ["きのこもちブログ（個人・2026年12月1日更新）", "2年以上、月2回程度の継続利用", "主菜の味付け（ハンバーグ）・管理栄養士に無料で相談できる・定期便の継続特典（不定期のプレゼント）", "温めムラ・お弁当のメニュー数（筆者の集計で2026年12月時点16種類）・ほうれん草やあさり、豆類が副菜に多い・初回はメニューを選べない"],
-            ["LiPro（ライプロ・2026年11月27日更新）", "プレママ向けを2食実食", "野菜の量・白米と玄米のミックスごはん・塩分が控えめ", "具材が小ぶりなメニューがある・濃い味が好きな人には薄く感じる可能性"],
+            ["HAPPINESS! magazine（ティップネス・2026年11月11日更新）", "同誌の執筆者（1児のママライター）が4食プランを注文し、夫婦と1歳の子どもで全メニューを試食", "幼児も食べられる味付け・夕食の家事が減る・緊急時の利用が中心なら費用負担が小さい", "濃い味が好きな人には物足りない・自炊と比べるとやや高価に感じる可能性"],
+            ["きのこもちブログ（個人・2026年12月1日更新）", "ブログ筆者が2年以上、月2回程度の継続利用", "主菜の味付け（ハンバーグ）・管理栄養士に無料で相談できる・定期便の継続特典（不定期のプレゼント）", "温めムラ・お弁当のメニュー数（筆者の集計で2026年12月時点16種類）・ほうれん草やあさり、豆類が副菜に多い・初回はメニューを選べない"],
+            ["LiPro（ライプロ・2026年11月27日更新）", "同記事の筆者がプレママ向けを2食実食", "野菜の量・白米と玄米のミックスごはん・塩分が控えめ", "具材が小ぶりなメニューがある・濃い味が好きな人には薄く感じる可能性"],
           ]}
         />
         <p className="text-xs text-warm-gray mb-6 leading-relaxed">
