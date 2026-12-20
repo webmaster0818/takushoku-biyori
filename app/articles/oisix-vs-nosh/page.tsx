@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-10-15T00:00:00+09:00",
+    modifiedTime: "2026-12-20T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -30,7 +30,7 @@ const faqData = [
   {
     question: "オイシックスとnoshはどちらが安い？",
     answer:
-      "1食あたりで比較するなら、nosh(ナッシュ)の方が安い傾向です。noshは通常価格で1食612円〜（12食プラン。10食プランは620円）、nosh club最高ランクなら492円〜です（2026年10月10日・公式確認）。一方、オイシックスはミールキット中心で1セット2人分1,500〜2,500円程度（1人前換算で750〜1,250円程度）が一般的です。ただし、オイシックスは生鮮食材・ミールキットの「材料込み」料金で、栄養価や鮮度の質の違いがあるため、単純な価格比較だけで判断することはおすすめしません。お試しセットは初回限定で大幅割引が用意されているので、両方試してみるのも一案です（2026年5月時点の公式情報による）。",
+      "1食あたりで比較するなら、nosh(ナッシュ)の方が安い傾向です。noshは通常価格で1食612円〜（12食プラン。10食プランは620円）、nosh club最高ランクなら492円〜です（2026年12月20日・公式確認）。一方、オイシックスはミールキット中心で1セット2人分1,500〜2,500円程度（1人前換算で750〜1,250円程度）が一般的です。ただし、オイシックスは生鮮食材・ミールキットの「材料込み」料金で、栄養価や鮮度の質の違いがあるため、単純な価格比較だけで判断することはおすすめしません。オイシックスには初めて利用する方限定の「おためしセット」（特別価格・送料無料・お一人様1回限り）があり、noshには初回〜3回目の割引があるので、両方試してみるのも一案です（オイシックス公式FAQ・2026年12月20日確認）。",
   },
   {
     question: "オイシックスとnoshはどう違う？一言で言うと？",
@@ -158,7 +158,7 @@ export default function OisixVsNoshPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-10-15T00:00:00+09:00",
+    dateModified: "2026-12-20T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -210,7 +210,7 @@ export default function OisixVsNoshPage() {
         </div>{/* /subhead */}
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mb-6 text-xs leading-relaxed">
-          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。料金・キャンペーン情報は<strong>2026年5月時点の公式サイト記載情報</strong>に基づきます。最新情報は<a href="https://www.oisix.com/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">Oisix公式</a>・<a href="https://t.felmat.net/fmcl?ak=B6814F.1.5108619M.B1357443" target="_blank" rel="nofollow noopener sponsored" className="text-accent underline">nosh公式</a><img src="https://t.felmat.net/fmimp/B6814F.5108619M.B1357443" width={1} height={1} alt="" style={{ border: "none" }} />でご確認ください。
+          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。noshの料金・送料、オイシックスの送料・配送業者・おためしセットの条件は<strong>2026年12月20日に公式サイトで確認</strong>しています（Kit Oisixの価格は目安です）。最新情報は<a href="https://www.oisix.com/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">Oisix公式</a>・<a href="https://t.felmat.net/fmcl?ak=B6814F.1.5108619M.B1357443" target="_blank" rel="nofollow noopener sponsored" className="text-accent underline">nosh公式</a><img src="https://t.felmat.net/fmimp/B6814F.5108619M.B1357443" width={1} height={1} alt="" style={{ border: "none" }} />でご確認ください。
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -294,7 +294,7 @@ export default function OisixVsNoshPage() {
           headers={["サービス", "1食あたり目安", "備考"]}
           rows={[
             ["オイシックス（Kit Oisix）", "750〜1,250円/人前（2人前1,500〜2,500円ベース）", "ミールキット中心の単価感"],
-            ["nosh(ナッシュ)", "612〜719円（nosh club最高ランクで492円）", "6〜12食プラン・税込（2026年10月10日確認）"],
+            ["nosh(ナッシュ)", "612〜719円（nosh club最高ランクで492円）", "6〜12食プラン・税込（2026年12月20日確認）"],
           ]}
         />
 
@@ -306,7 +306,7 @@ export default function OisixVsNoshPage() {
         <ComparisonTable
           headers={["サービス", "配送方法", "送料の目安"]}
           rows={[
-            ["オイシックス", "主にヤマト運輸。産直おとりよせ市場・おいトクの一部商品は佐川急便の場合あり（公式FAQ・2026年10月15日確認）", "注文金額（税抜）と地域で変動：定期会員以外は本州0〜1,600円（8,000円以上で0円）・沖縄最大2,400円／定期会員は本州0〜1,200円（6,500円以上で0円）。冷凍品は別途冷凍手数料（2026年6月18日改定・公式FAQ）"],
+            ["オイシックス", "主にヤマト運輸。産直おとりよせ市場・おいトクの一部商品は佐川急便の場合あり（公式FAQ・2026年12月20日確認）", "注文金額（税抜）と地域で変動：定期会員以外は本州0〜1,600円（8,000円以上で0円）・沖縄最大2,400円／定期会員は本州0〜1,200円（6,500円以上で0円）。冷凍食品の注文金額が1,600円（税抜）未満の場合は冷凍手数料300円（税込）（2026年6月18日改定・公式FAQ）"],
             ["nosh", "ヤマト運輸のクール宅配便（冷凍）。一部地域は佐川急便（公式FAQ）", "4〜12食で関西1,023円〜北海道1,713円（関東1,166円・2026年7月27日改訂）"],
           ]}
         />
@@ -317,9 +317,9 @@ export default function OisixVsNoshPage() {
 
         <SubHeading>お試し・初回キャンペーン</SubHeading>
         <ComparisonTable
-          headers={["サービス", "初回特典の概要（2026年10月17日確認）"]}
+          headers={["サービス", "初回特典の概要（2026年12月20日確認）"]}
           rows={[
-            ["オイシックス", "「おためしセット」あり（公式FAQに案内あり）。価格・内容は時期により変わるため公式サイトでご確認ください。"],
+            ["オイシックス", "「おためしセット」あり。初めて利用する方限定・特別価格・全国送料無料・お一人様1回限り・ご自宅用限定（公式FAQ）。価格・内容は時期により変わるため公式サイトでご確認ください。"],
             ["nosh", "初回〜3回目で合計3,000円OFFの自動割引。クーポンコード不要。"],
           ]}
         />
