@@ -5,7 +5,7 @@ import ServiceCapture from "@/components/ServiceCapture";
 const ARTICLE_TITLE =
   "マッスルデリの口コミ・評判｜料金・塩分・アレルギー・配送の締切を公式で確認【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "マッスルデリの口コミ・評判を、公式サイト掲載の利用者の声とメディアのSNS調査（出典つき）で整理しました。4プランの料金・送料・1食単価、プラン別の食塩相当量、アレルギー表示、毎週配送の締切の注意を2026年12月13日に公式サイトで確認しています。";
+  "マッスルデリの口コミ・評判を、公式サイト掲載の利用者の声とメディアのSNS調査（出典つき）で整理しました。4プランの料金・送料込みの1食単価、プラン別の食塩相当量、12月のアレルギー表示・ごはんの変更、年末年始の締切を2026年12月23日に公式サイトで確認しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/muscle-deli-reviews/";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-13T00:00:00+09:00",
+    modifiedTime: "2026-12-23T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -30,32 +30,37 @@ const faqData = [
   {
     question: "マッスルデリはアレルギーに対応していますか？",
     answer:
-      "公式FAQでは、特定原材料8品目と準ずる20品目の計28品目について各メニューのアレルギー情報を表示しています。ただし「アレルギーの完全対応はしておりません」とされており、同じ製造ラインでアレルギー品目を含む商品も作っているため、重い症状が出る方は利用を控えるよう案内されています。アレルギー食材の登録はおまかせメニューコースのみが対象です（2026年12月13日確認）。",
+      "公式FAQでは、特定原材料8品目と準ずる20品目の計28品目について各メニューのアレルギー情報を表示しています。ただし「アレルギーの完全対応はしておりません」とされており、同じ製造ラインでアレルギー品目を含む商品も作っているため、重い症状が出る方は利用を控えるよう案内されています。アレルギー食材の登録はおまかせメニューコースのみが対象です。2026年12月16日には22品目の商品情報が更新され、うち6品目のアレルギー表示が変わっているため、届いた商品のパッケージ表示もあわせて確認してください（2026年12月23日確認）。",
   },
   {
     question: "マッスルデリは本当に筋トレやボディメイクに効果ありますか？",
     answer:
-      "マッスルデリは「高タンパク・低脂質・栄養バランス」をコンセプトに設計された宅配食です。各プランの商品ページ（2026年12月3日確認）では、LEANはタンパク質30g以上、MAINTAINは35g以上、GAINは50g以上、LOW CARBは20g以上と表示されており、PFCバランスを管理したいトレーニーやダイエッターに向く構成です。公式サイトの利用者の声にも「※個人の感想であり、効能・効果を保証するものではありません」と記載があるとおり、食べるだけで痩せる・筋肉がつくわけではなく、運動と1日の総摂取カロリーの管理が前提です。",
+      "マッスルデリは「高タンパク・低脂質・栄養バランス」をコンセプトに設計された宅配食です。各プランの商品ページ（2026年12月23日確認）では、LEANはタンパク質30g以上、MAINTAINは35g以上、GAINは50g以上、LOW CARBは20g以上と表示されており、PFCバランスを管理したいトレーニーやダイエッターに向く構成です。公式サイトの利用者の声にも「※個人の感想であり、効能・効果を保証するものではありません」と記載があるとおり、食べるだけで痩せる・筋肉がつくわけではなく、運動と1日の総摂取カロリーの管理が前提です。",
   },
   {
     question: "LEAN/MAINTAIN/GAIN/LOW CARBはどう選べばいい？",
     answer:
-      "公式の商品ページでは、LEANが「女性ダイエット用」（350〜450kcal・タンパク質30g以上・糖質35g以下・脂質15g以下）、MAINTAINが「男性ダイエット用」（450〜550kcal・35g以上・55g以下・20g以下）、GAINが「増量用」（550〜750kcal・50g以上・75g以下・25g以下）、LOW CARBが「低糖質ダイエット用」（350kcal以上・20g以上・糖質15g以下）とされています（2026年12月3日確認）。LEANは「カロリーを大きく抑えたい男性」にもすすめられています。",
+      "公式の商品ページでは、LEANが「女性ダイエット用」（350〜450kcal・タンパク質30g以上・糖質35g以下・脂質15g以下）、MAINTAINが「男性ダイエット用」（450〜550kcal・35g以上・55g以下・20g以下）、GAINが「増量用」（550〜750kcal・50g以上・75g以下・25g以下）、LOW CARBが「低糖質ダイエット用」（350kcal以上・20g以上・糖質15g以下）とされています（2026年12月23日確認）。LEANは「カロリーを大きく抑えたい男性」にもすすめられています。",
   },
   {
     question: "マッスルデリの賞味期限と保存方法は？",
     answer:
-      "公式FAQでは「出荷時点で、賞味期限が30日以上あるものをお届け」とされています。冷凍庫で保存し、フタをはがさず電子レンジで加熱します。600Wの目安はLEAN 4分30秒・MAINTAIN 5分30秒・GAIN 9分です。自然解凍には対応していないため、職場に持っていく場合は冷凍のまま保冷バッグに入れ、食べる直前に加熱するよう案内されています（2026年12月3日確認）。",
+      "公式FAQでは「出荷時点で、賞味期限が30日以上あるものをお届け」とされています。冷凍庫で保存し、フタをはがさず電子レンジで加熱します。600Wの目安はLEAN 4分30秒・MAINTAIN 5分30秒・GAIN 9分です。自然解凍には対応していないため、職場に持っていく場合は冷凍のまま保冷バッグに入れ、食べる直前に加熱するよう案内されています（2026年12月23日確認）。",
   },
   {
     question: "解約は簡単にできますか？縛りはありますか？",
     answer:
-      "通常の定期プランは「縛りなしのため、初回ご利用後の解約も可能」と商品ページに記載されています。解約は公式の定期購入解約申込フォームから、お届け予定日の5日前までに申請します（問い合わせフォームからのメッセージだけでは解約扱いになりません）。一方、定期継続割プラン（6回・12回・24回）は、契約回数に満たずに解約すると直近1回分の費用が違約金としてかかり、回数を終えると自動更新されます（2026年12月3日確認）。詳しくはマッスルデリの解約方法の記事にまとめています。",
+      "通常の定期プランは「縛りなしのため、初回ご利用後の解約も可能」と商品ページに記載されています。解約は公式の定期購入解約申込フォームから、お届け予定日の5日前までに申請します（問い合わせフォームからのメッセージだけでは解約扱いになりません）。一方、定期継続割プラン（6回・12回・24回）は、契約回数に満たずに解約すると、直近でお届けした1回分の商品代金（送料は除く）が違約金としてかかり、回数を終えると自動更新されます（2026年12月23日確認）。詳しくはマッスルデリの解約方法の記事にまとめています。",
   },
   {
     question: "1食あたりの価格はどれくらい？noshより高い？",
     answer:
-      "単品（5食・税込）で見ると、LEAN 5,800円（1食1,160円）・LOW CARB 6,134円（1,227円）・MAINTAIN 6,469円（1,294円）・GAIN 7,787円（1,557円）で、別途送料（5食1,200円・10〜15食1,420円）がかかります。定期の初回は25%OFF、2回目以降は10%OFFです（2026年12月3日 公式確認）。noshの公式プランページでは6〜12食プランが1食719〜612円（送料別・同日確認）と表示されており、1食単価ではマッスルデリが高めです。",
+      "単品（5食・税込）で見ると、LEAN 5,800円（1食1,160円）・LOW CARB 6,134円（1,227円）・MAINTAIN 6,469円（1,294円）・GAIN 7,787円（1,557円）で、別途送料（5食1,200円・10〜15食1,420円）がかかります。定期の初回は25%OFF、2回目以降は10%OFFです（2026年12月23日 公式確認）。noshの公式プランページでは6〜12食プランが1食719〜612円（送料別・同日確認）と表示されており、1食単価ではマッスルデリが高めです。送料まで含めると、定期2回目以降でもLEAN 15食の約1,093円〜GAIN 5食の約1,640円です（2026年12月23日 公式の価格から当サイトが計算）。",
+  },
+  {
+    question: "友達紹介のクーポンやポイントはありますか？",
+    answer:
+      "公式FAQによると、会員が家族や友人に配れる「紹介クーポン」があり、紹介された人がクーポンを使うと、紹介した人に1人につき2,500円分のポイントが付きます（付与ポイントは変更の可能性あり）。ポイントは1ポイント1円で、1回に使えるのは2,000ポイントまで、有効期限は最後に付与された日から60日間です。紹介クーポンはほかのクーポンと併用できず、ほかの割引がすでに適用されているプランでも使えません。紹介された側の割引額はFAQに記載がないため、クーポンに表示される内容を確認してください（2026年12月23日確認）。",
   },
 ];
 
@@ -83,8 +88,8 @@ function Breadcrumbs() {
 
 function TableOfContents() {
   const sections = [
-    { id: "price", label: "料金・送料・1食単価の早見表（2026年12月13日 公式確認）" },
-    { id: "before-order", label: "注文前に確認したいこと（塩分・アレルギー・温め・苦手メニュー・締切）" },
+    { id: "price", label: "料金・送料・1食単価の早見表（2026年12月23日 公式確認）" },
+    { id: "before-order", label: "注文前に確認したいこと（塩分・アレルギー・温め・苦手メニュー・締切・お知らせ）" },
     { id: "about", label: "マッスルデリとは？基本情報まとめ" },
     { id: "plans", label: "4つのプラン(LEAN/MAINTAIN/GAIN/LOW CARB)解説" },
     { id: "good-reviews", label: "マッスルデリの良い口コミ・評判" },
@@ -245,7 +250,7 @@ export default function MuscleDeliReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-13T00:00:00+09:00",
+    dateModified: "2026-12-23T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -306,7 +311,7 @@ export default function MuscleDeliReviewsPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
-            <time dateTime="2026-12-13">更新: 2026年12月13日（料金を公式で再確認・塩分・アレルギー・配送周期と締切の注意を追加）</time>
+            <time dateTime="2026-12-23">更新: 2026年12月23日（料金を公式で再確認・送料込みの1食単価、12月の原材料・アレルギー表示の変更、年末年始の窓口締切、メール配信委託先の件を追加）</time>
             <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
@@ -317,7 +322,7 @@ export default function MuscleDeliReviewsPage() {
 
         {/* 料金・プラン早見表（2026-12-03 公式確認） */}
         <section id="price" className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white scroll-mt-20">
-          <h2 className="font-bold text-lg mb-3">マッスルデリの料金・送料・1食単価の早見表（2026年12月13日 公式確認）</h2>
+          <h2 className="font-bold text-lg mb-3">マッスルデリの料金・送料・1食単価の早見表（2026年12月23日 公式確認）</h2>
           <div className="table-wrapper mb-3">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -373,14 +378,43 @@ export default function MuscleDeliReviewsPage() {
           </div>
           <p className="text-xs text-warm-gray mb-4">※10食・15食は、商品ページのデータに記載された税抜の単品価格（例: LEAN 10食10,510円・15食15,400円）に食品の軽減税率8%をかけて当サイトが換算した目安です。送料は北海道・沖縄県が1,530円〜。</p>
 
+          <p className="text-sm font-bold mb-2">送料まで含めた1食あたり（定期 2回目以降・税込）</p>
+          <div className="table-wrapper mb-3">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-accent/10">
+                  {["定期2回目〜＋送料", "5食", "10食", "15食"].map((h) => (
+                    <th key={h} className="border border-warm-border px-3 py-2 text-left font-bold whitespace-nowrap">{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["LEAN", "約1,283円", "約1,163円", "約1,093円"],
+                  ["MAINTAIN", "約1,404円", "約1,281円", "約1,211円"],
+                  ["GAIN", "約1,640円", "約1,519円", "約1,448円"],
+                  ["LOW CARB", "約1,342円", "約1,222円", "約1,152円"],
+                  ["送料の上乗せ（1食あたり）", "240円", "142円", "約95円"],
+                ].map((row, i) => (
+                  <tr key={row[0]} className={i % 2 === 1 ? "bg-cream/50" : ""}>
+                    {row.map((c, j) => (
+                      <td key={j} className={`border border-warm-border px-3 py-2 ${j === 0 ? "font-medium whitespace-nowrap" : ""}`}>{c}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-warm-gray mb-4">※各プランの商品ページのデータに記載された定期（2回目以降）の税抜価格（例: LEAN 5食4,830円・10食9,450円・15食13,860円）に8%をかけ、送料（5食1,200円・10〜15食1,420円）を足して食数で割った当サイトの計算です（2026年12月23日確認・北海道と沖縄県を除く）。5食で続けると送料だけで1食240円上乗せになるため、続けると決めたら10食・15食のほうが1食あたりは下がります。</p>
+
           <ul className="text-sm leading-relaxed list-disc list-inside space-y-1 mb-3">
             <li><strong>通常の定期プランは縛りなし</strong>: 初回25%OFF、2回目以降も毎回10%OFF。初回のあとに解約できます（お届け周期は1週間・2週間から選択）</li>
-            <li><strong>定期継続割プラン</strong>: 6回（2回目〜13%OFF）・12回（15%OFF）・24回（20%OFF）。回数の途中で解約すると直近1回分の費用が違約金としてかかり、回数を終えると自動更新</li>
+            <li><strong>定期継続割プラン</strong>: 6回（2回目〜13%OFF）・12回（15%OFF）・24回（20%OFF）。回数の途中で解約すると、直近でお届けした1回分の商品代金（送料は除く）が違約金としてかかり、回数を終えると自動更新</li>
             <li><strong>変更・スキップ・解約の期限</strong>: マイページでの変更・スキップはお届け予定日の5日前まで、解約は解約申込フォームから5日前まで</li>
             <li><strong>受け取り</strong>: ヤマト運輸の冷凍便。通常の宅配ボックスでは受け取れず、冷凍対応の宅配ボックスのみ可</li>
             <li><strong>そのほか</strong>: 賞味期限は出荷時点で30日以上、容器は約20×15×4.5cm（GAINは高さ5cm）、支払いはクレジットカード（1回払い）・GMO後払い（手数料370円）、LINEで管理栄養士に食事相談ができます</li>
           </ul>
-          <p className="text-xs text-warm-gray mb-3">※出典: マッスルデリ公式 <a href="https://muscledeli.jp/shop/products/page-md-lean-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">LEAN</a>・<a href="https://muscledeli.jp/shop/products/page-md-maintain-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">MAINTAIN</a>・<a href="https://muscledeli.jp/shop/products/page-md-gain-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">GAIN</a>・<a href="https://muscledeli.jp/shop/products/page-md-low-carb-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">LOW CARB</a>の商品ページ・<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（料金・送料・容器サイズは2026年12月13日に再確認し、12月3日の値から変更なし）、<a href="https://muscledeli.jp/shop/pages/subscription-discount" target="_blank" rel="noopener noreferrer" className="text-accent underline">定期継続割プラン</a>（2026年12月3日確認）。</p>
+          <p className="text-xs text-warm-gray mb-3">※出典: マッスルデリ公式 <a href="https://muscledeli.jp/shop/products/page-md-lean-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">LEAN</a>・<a href="https://muscledeli.jp/shop/products/page-md-maintain-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">MAINTAIN</a>・<a href="https://muscledeli.jp/shop/products/page-md-gain-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">GAIN</a>・<a href="https://muscledeli.jp/shop/products/page-md-low-carb-base" target="_blank" rel="noopener noreferrer" className="text-accent underline">LOW CARB</a>の商品ページ・<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（料金・送料・容器サイズは2026年12月23日に再確認し、12月3日の値から変更なし）、<a href="https://muscledeli.jp/shop/pages/subscription-discount" target="_blank" rel="noopener noreferrer" className="text-accent underline">定期継続割プラン</a>（2026年12月23日確認）。</p>
           <p className="text-sm leading-relaxed">創業10周年の20%OFFクーポン（公式のお知らせでは2026年11月25日〜12月8日23:59の注文が対象）は受付期間が終わっています。ほかの割引の有無は<Link href="/articles/muscle-deli-coupon/" className="text-accent underline">マッスルデリのクーポン・割引</Link>、全メニューの栄養成分は<Link href="/articles/muscle-deli-menu/" className="text-accent underline">マッスルデリのメニュー一覧</Link>にまとめています。</p>
         </section>
 
@@ -409,10 +443,10 @@ export default function MuscleDeliReviewsPage() {
 
         <TableOfContents />
 
-        {/* 注文前の確認事項（2026-12-13 公式確認） */}
+        {/* 注文前の確認事項（2026-12-13 公式確認・12-23 再確認） */}
         <SectionHeading id="before-order">注文前に確認したいこと（塩分・アレルギー・温め・苦手メニュー・締切）</SectionHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          料金以外で、申し込む前に知っておくと失敗しにくい点を公式サイトの記載から整理しました（2026年12月13日確認）。
+          料金以外で、申し込む前に知っておくと失敗しにくい点を公式サイトの記載から整理しました（2026年12月23日確認）。
         </p>
 
         <SubHeading>1食の食塩相当量はプランとメニューで差が大きい</SubHeading>
@@ -422,13 +456,13 @@ export default function MuscleDeliReviewsPage() {
         <ComparisonTable
           headers={["プラン", "対象メニュー数", "食塩相当量（1食）の幅", "中央値", "3gを超えるメニュー"]}
           rows={[
-            ["LEAN", "61品", "1.2〜5.3g", "2.7g", "20品"],
-            ["MAINTAIN", "61品", "1.4〜7.1g", "3.4g", "38品"],
-            ["GAIN", "56品", "2.0〜8.3g", "4.35g", "50品"],
-            ["LOW CARB", "16品", "1.4〜3.6g", "2.75g", "6品"],
+            ["LEAN", "61品", "1.2〜5.3g", "2.7g", "21品"],
+            ["MAINTAIN", "61品", "1.4〜7.1g", "3.3g", "36品"],
+            ["GAIN", "56品", "2.0〜8.3g", "4.25g", "50品"],
+            ["LOW CARB", "16品", "1.5〜3.7g", "2.75g", "6品"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-4">※出典: マッスルデリ公式<a href="https://muscledeli.jp/shop/product_categories/md-lowfat" target="_blank" rel="noopener noreferrer" className="text-accent underline">メニュー一覧（LOW FAT）</a>・<a href="https://muscledeli.jp/shop/product_categories/md-lowcarb" target="_blank" rel="noopener noreferrer" className="text-accent underline">メニュー一覧（LOW CARB）</a>に2026年12月13日時点で掲載されていたプラン別の値を、当サイトが集計しました。LEAN・MAINTAIN・GAINはLOW FATのメニュー（GAINは56品が対象）です。メニューの入れ替えで値は変わります。</p>
+        <p className="text-xs text-warm-gray mb-4">※出典: マッスルデリ公式<a href="https://muscledeli.jp/shop/product_categories/md-lowfat" target="_blank" rel="noopener noreferrer" className="text-accent underline">メニュー一覧（LOW FAT）</a>・<a href="https://muscledeli.jp/shop/product_categories/md-lowcarb" target="_blank" rel="noopener noreferrer" className="text-accent underline">メニュー一覧（LOW CARB）</a>に2026年12月23日時点で掲載されていたプラン別の値を、当サイトが集計しました。LEAN・MAINTAIN・GAINはLOW FATのメニュー（GAINは56品が対象）です。12月16日の商品情報の更新（下記）で一部メニューの栄養成分が変わり、12月13日の集計からMAINTAINの中央値（3.4g→3.3g）やLOW CARBの幅（1.4〜3.6g→1.5〜3.7g）などが動いています。メニューの入れ替えで値は変わります。</p>
         <p className="text-sm mb-6 leading-relaxed">
           「味が濃い」「しょっぱい」と感じるかどうかはメニューによって変わります。塩分を控えたい方は、お好きなメニューコースでメニュー一覧の「食塩相当量（少ない順）」の並び替えを使って選ぶと確実です。メニューごとの値は<Link href="/articles/muscle-deli-menu/" className="text-accent underline">マッスルデリのメニュー一覧（全品の栄養成分）</Link>にもまとめています。
         </p>
@@ -438,8 +472,10 @@ export default function MuscleDeliReviewsPage() {
           <li>表示の対象は特定原材料8品目（えび・かに・くるみ・小麦・そば・卵・乳成分・落花生）と、それに準ずる20品目の計28品目です。各メニューのアレルギー情報はメニュー一覧で確認できます</li>
           <li>公式FAQは「アレルギーの完全対応はしておりません」としています。アレルギー品目を含む商品と同じラインで製造しているためで、重い症状が出る方には利用を控えるよう案内しています</li>
           <li>アレルギー食材の登録が使えるのは<strong>おまかせメニューコースだけ</strong>です（購入時のお客様情報の登録画面で登録し、変更は問い合わせフォームから）。お好きなメニューコースは登録の対象外のため、自分で原材料・アレルギー情報を見て選びます</li>
+          <li><strong>2026年12月16日のお知らせ</strong>: 22品目の商品情報（アレルギー物質・原材料・栄養成分）を、届く商品のラベル表示に合わせて更新。うち6品目はアレルギー表示が変わります（例: さばのみそ煮・さばの蒲焼きに「ゼラチン」追加、サーモンとアスパラのパスタに「乳成分」追加、鶏肉の柔らか塩麹焼きの一部プランに「大豆」追加）。一部の商品は12月15日製造分から切り替わっているため、手元の商品のパッケージ表示も確認するよう案内されています</li>
+          <li>同じお知らせで、ビビンバ・カレー・ハンバーグ・オムライス・焼き魚など多くのメニューのごはんが<strong>麦入り玄米ごはん</strong>に変わったことが示されています（栄養成分は各プランの基準内で変更）</li>
         </ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（2026年12月13日確認）。メニュー一覧の食材フィルターにも「本フィルターはアレルギーに完全対応しておりません」と表示されています。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>・<a href="https://muscledeli.jp/shop/information/MDrevision_20261216_1" target="_blank" rel="noopener noreferrer" className="text-accent underline">一部商品の原材料・アレルギー表示変更のお知らせ</a>（2026年12月16日掲載・12月23日確認）。メニュー一覧の食材フィルターにも「本フィルターはアレルギーに完全対応しておりません」と表示されています。</p>
 
         <SubHeading>温め方・容器の大きさ</SubHeading>
         <ComparisonTable
@@ -454,14 +490,14 @@ export default function MuscleDeliReviewsPage() {
         <p className="text-sm mb-2 leading-relaxed">
           フタをはがさずに電子レンジに入れて加熱します。自然解凍には対応していません。10食・15食で頼むと、この大きさの容器が10〜15個届くため、冷凍庫に入るかを先に確かめておくと安心です。
         </p>
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（2026年12月13日確認）。LOW CARBの温め時間はFAQに載っていないため、届いた商品の表示に従ってください。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（2026年12月23日確認）。LOW CARBの温め時間はFAQに載っていないため、届いた商品の表示に従ってください。</p>
 
         <SubHeading>苦手なメニューを外せる数</SubHeading>
         <ul className="text-sm leading-relaxed list-disc list-inside space-y-1 mb-3">
           <li><strong>おまかせメニューコース</strong>: マイページの「苦手メニュー」で3個まで除外できます。配送日の5日前までに登録すると、次回の配送から反映されます。品切れ時の代わりのメニュー（代替メニュー）は選べません</li>
           <li><strong>お好きなメニューコース</strong>: 届けるメニューを自分で選ぶ方式です。品切れに備えて、代わりに届けてよいメニューを最大5個まで登録できます</li>
         </ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（2026年12月13日確認）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>（2026年12月23日確認）。</p>
 
         <SubHeading>毎週配送にすると、届いてから次回の締切まで2日しかない</SubHeading>
         <p className="text-sm mb-3 leading-relaxed">
@@ -478,14 +514,22 @@ export default function MuscleDeliReviewsPage() {
           7日ごとにすると、1回目の5食を食べきる前に2回目が確定してしまいます。味や量を確かめてから続けるか決めたい場合は、14日ごとで始めるほうが判断する時間を取れます（締切の日数は公式の「5日前まで」から当サイトが計算）。なお、スキップは一度行うと次の配送が終わるまで再度スキップできません。
         </p>
         <p className="text-sm mb-3 leading-relaxed">
-          初回は注文確定後1週間以内に届き、お届け日は最短で注文の4日後から指定できます。
+          初回は注文確定後1週間以内に届き、お届け日は最短で注文の4日後から指定できます。<strong>初回分の住所・お届け日・メニューの変更はマイページではできず</strong>、お届け予定日の8日前までに問い合わせフォームで連絡します。2回目以降も、マイページを使わず問い合わせフォーム・電話で変更を頼む場合は8日前までです。
         </p>
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-3 text-sm leading-relaxed">
           <p className="font-bold mb-1">年末年始（2026〜2027年）の注意</p>
-          <p>2027年1月1日〜1月6日にお届け予定の定期は、マイページでの変更期限が<strong>2026年12月27日まで</strong>です（12月28日以降はお届け日時を変更できません）。年末年始をまたぐ新規注文は、届くまで10日ほどかかる場合があります。電話・問い合わせフォームの対応は12月26日〜27日と12月29日〜1月3日がお休みです。</p>
+          <p>2027年1月1日〜1月6日にお届け予定の定期は、マイページでの変更期限が<strong>2026年12月27日まで</strong>です（12月28日以降はお届け日時を変更できません）。年末年始をまたぐ新規注文は、届くまで10日ほどかかる場合があります。電話・問い合わせフォームの対応は12月26日〜27日と12月29日〜1月3日がお休みで、休業中もフォームは受け付けますが回答は1月4日以降です。休業中は変更の対応もできないため、<strong>窓口での対応が必要な用件は12月25日（金）までに連絡</strong>するよう案内されています。</p>
         </div>
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>・各プランの商品ページ・<a href="https://muscledeli.jp/shop/information/MDnews20261208_info_2" target="_blank" rel="noopener noreferrer" className="text-accent underline">年末年始のお届けについて（マッスルデリ）</a>（2026年12月10日掲載・12月13日確認）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>・各プランの商品ページ・<a href="https://muscledeli.jp/shop/information/MDnews20261208_info_2" target="_blank" rel="noopener noreferrer" className="text-accent underline">年末年始のお届けについて（マッスルデリ）</a>（2026年12月10日掲載・12月23日確認）。</p>
 
+        <SubHeading>12月17日のお知らせ: メール配信の委託先への不正アクセス</SubHeading>
+        <ul className="text-sm leading-relaxed list-disc list-inside space-y-1 mb-3">
+          <li>運営会社は、メールマガジン配信に使っていた外部サービス（NHN テコラス株式会社の「MMDS」）が不正アクセスを受けたと公表しています（同社サーバーへの不正アクセス期間は2026年12月6日22時14分〜12月8日1時11分）</li>
+          <li>漏えいのおそれがあるのは、2026年9月頃以降にメールマガジンを受け取った人のメールアドレス・配信記録などで、マッスルデリのメールが該当するか・対象件数は「確認中」とされています</li>
+          <li>クレジットカード等の決済情報、ログインパスワード、住所・電話番号・注文内容はこのサービスに保存しておらず影響はないとされ、オンラインショップへの不正アクセスや二次被害は確認されていません。注文・定期便はそのまま使えます</li>
+          <li>マッスルデリを装った不審なメールのURL・添付ファイルは開かないよう注意を呼びかけています</li>
+        </ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式<a href="https://muscledeli.jp/shop/information/MDnews20261217_info_2" target="_blank" rel="noopener noreferrer" className="text-accent underline">【お詫びとご報告】メール配信サービスの委託先への不正アクセスによる個人情報漏えいについて</a>（2026年12月17日掲載・12月23日確認）。続報は同ページで案内されます。</p>
 
         <SectionHeading id="about">マッスルデリとは？基本情報まとめ</SectionHeading>
         <ServiceCapture id="muscledeli" />{/* svc-cap-202610 */}
@@ -509,7 +553,7 @@ export default function MuscleDeliReviewsPage() {
             ["公式サイト", "https://muscledeli.jp/"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式の各プラン商品ページ・<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>・<a href="https://muscledeli.jp/shop/information/md10th-anniversary_info" target="_blank" rel="noopener noreferrer" className="text-accent underline">創業10周年のお知らせ</a>（2026年12月3日確認）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式の各プラン商品ページ・<a href="https://muscledeli.jp/shop/pages/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくあるご質問</a>・<a href="https://muscledeli.jp/shop/information/md10th-anniversary_info" target="_blank" rel="noopener noreferrer" className="text-accent underline">創業10周年のお知らせ</a>（2026年12月23日確認）。</p>
 
         <SubHeading>マッスルデリの3つの特徴</SubHeading>
         <div className="space-y-3 mb-6">
@@ -549,7 +593,7 @@ export default function MuscleDeliReviewsPage() {
             ["LOW CARB", "350kcal以上", "20g以上", "—", "15g以下", "厳しい糖質制限をしたい方"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式の各プラン商品ページに掲載された設計値（2026年12月3日確認）。LOW CARBの脂質は公式表記「ANY」（上限の設定なし）。想定ターゲットはLEAN「女性ダイエット用」・MAINTAIN「男性ダイエット用」・GAIN「増量用」・LOW CARB「低糖質ダイエット用」という公式の呼び方にもとづきます。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: マッスルデリ公式の各プラン商品ページに掲載された設計値（2026年12月23日確認）。LOW CARBの脂質は公式表記「ANY」（上限の設定なし）。想定ターゲットはLEAN「女性ダイエット用」・MAINTAIN「男性ダイエット用」・GAIN「増量用」・LOW CARB「低糖質ダイエット用」という公式の呼び方にもとづきます。</p>
 
         <SubHeading>プラン選びの目安</SubHeading>
         <div className="bg-cream rounded-lg p-4 mb-6 text-sm leading-relaxed">
@@ -596,7 +640,7 @@ export default function MuscleDeliReviewsPage() {
         <SubHeading>4. 減量期・増量期でプランを使い分けられる</SubHeading>
         <blockquote className="border-l-4 border-accent/40 bg-white pl-4 py-2 mb-2 text-sm leading-relaxed">「減量期や増量期などタイミングに合わせて、MAINTAINとLEANを使い分けています。」</blockquote>
         <p className="text-xs text-warm-gray mb-4">出典: マッスルデリ公式「お客様のお声」51歳・男性（職場の冷凍庫に届けて利用と掲載）</p>
-        <p className="text-xs text-warm-gray mb-6">※公式「お客様のお声」は <a href="https://muscledeli.jp/shop/pages/voice" target="_blank" rel="noopener noreferrer" className="text-accent underline">muscledeli.jp/shop/pages/voice</a>（2026年12月3日確認）。公式ページにも「※個人の感想であり、効能・効果を保証するものではありません」と記載されています。</p>
+        <p className="text-xs text-warm-gray mb-6">※公式「お客様のお声」は <a href="https://muscledeli.jp/shop/pages/voice" target="_blank" rel="noopener noreferrer" className="text-accent underline">muscledeli.jp/shop/pages/voice</a>（2026年12月23日確認）。公式ページにも「※個人の感想であり、効能・効果を保証するものではありません」と記載されています。</p>
 
         <SectionHeading id="bad-reviews">マッスルデリの悪い口コミ・評判</SectionHeading>
 
@@ -608,7 +652,7 @@ export default function MuscleDeliReviewsPage() {
         <blockquote className="border-l-4 border-warm-border bg-white pl-4 py-2 mb-2 text-sm leading-relaxed">「結構高いのだけが難点…」</blockquote>
         <p className="text-xs text-warm-gray mb-3">出典: X（旧Twitter）の投稿。HonNeの記事に引用</p>
         <p className="text-sm mb-4 leading-relaxed">
-          12月3日に公式で確認した単品価格は1食1,109円（LEAN 15食）〜1,557円（GAIN 5食）で、送料が別にかかります。定期プランなら初回25%OFF・2回目以降10%OFFになり、たとえばMAINTAIN 5食の2回目以降は5,821円（1食1,164円）です（<a href="#price" className="text-accent underline">早見表</a>）。
+          12月23日に公式で確認した単品価格は1食1,109円（LEAN 15食）〜1,557円（GAIN 5食）で、送料が別にかかります。定期プランなら初回25%OFF・2回目以降10%OFFになり、たとえばMAINTAIN 5食の2回目以降は5,821円（1食1,164円）です（<a href="#price" className="text-accent underline">早見表</a>）。
         </p>
 
         <SubHeading>2. 冷凍庫のスペースが必要</SubHeading>
@@ -672,7 +716,7 @@ export default function MuscleDeliReviewsPage() {
           {
             num: 1,
             title: "1食単価が一般的な冷凍宅配弁当より高い",
-            text: "単品の1食単価は1,109円（LEAN 15食）〜1,557円（GAIN 5食）＋送料で、noshの1食719〜612円（6〜12食・送料別）より高めです（いずれも2026年12月3日 公式確認）。続けるなら定期（2回目以降10%OFF）や定期継続割（13〜20%OFF）が安くなりますが、継続割は回数の途中で解約すると違約金がかかります。",
+            text: "単品の1食単価は1,109円（LEAN 15食）〜1,557円（GAIN 5食）＋送料で、noshの1食719〜612円（6〜12食・送料別）より高めです（いずれも2026年12月23日 公式確認）。続けるなら定期（2回目以降10%OFF）や定期継続割（13〜20%OFF）が安くなりますが、継続割は回数の途中で解約すると違約金がかかります。",
           },
           {
             num: 2,
@@ -682,7 +726,7 @@ export default function MuscleDeliReviewsPage() {
           {
             num: 3,
             title: "受取の冷凍便対応が必要",
-            text: "ヤマト運輸のクール宅急便で届き、冷凍対応の宅配ボックス以外では受け取れません。不在時は不在連絡票から再配達の依頼が必要で、クール宅急便の保管は不在票の初日を含め3日間。期間を過ぎると廃棄され、請求は発生します（公式FAQ・2026年12月3日確認）。",
+            text: "ヤマト運輸のクール宅急便で届き、冷凍対応の宅配ボックス以外では受け取れません。不在時は不在連絡票から再配達の依頼が必要で、クール宅急便の保管は不在票の初日を含め3日間。期間を過ぎると廃棄され、請求は発生します（公式FAQ・2026年12月23日確認）。",
           },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
@@ -744,7 +788,7 @@ export default function MuscleDeliReviewsPage() {
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-1">筋肉食堂DELIは現在、注文の受付を停止しています</p>
-          <p>筋肉食堂DELIの公式サイト（2026年12月3日確認）では、商品の供給状況により「すべてのご注文の受付を一時停止」しており、年内の再開は難しく、2027年2月頃からの順次再開を目指していると案内されています。いま高タンパクの冷凍宅配を始めるなら、選択肢はマッスルデリなど受付中のサービスになります。停止前の口コミや料金は<Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="text-accent underline">筋肉食堂DELIの口コミ・評判</Link>にまとめています。</p>
+          <p>筋肉食堂DELIの公式サイト（2026年12月23日確認）では、商品の供給状況により「すべてのご注文の受付を一時停止」しており、年内の再開は難しく、2027年2月頃からの順次再開を目指していると案内されています。いま高タンパクの冷凍宅配を始めるなら、選択肢はマッスルデリなど受付中のサービスになります。停止前の口コミや料金は<Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="text-accent underline">筋肉食堂DELIの口コミ・評判</Link>にまとめています。</p>
           <p className="text-xs text-warm-gray mt-2">※出典: <a href="https://deli.kinnikushokudo.jp/shop/information/news1113" target="_blank" rel="noopener noreferrer" className="text-accent underline">筋肉食堂DELI公式「お届け停止に関する最新のお知らせ」</a>（最終更新 2026年12月3日）</p>
         </div>
 
@@ -758,7 +802,7 @@ export default function MuscleDeliReviewsPage() {
             ["定期の縛り", "通常定期は縛りなし（継続割は回数契約）", "縛り・解約金なし"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※マッスルデリは各プランの商品ページ・公式FAQ、noshは<a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式のプランページ</a>（いずれも2026年12月3日確認・税込・送料別）。2社の詳しい比較は<Link href="/articles/muscle-deli-nosh-hikaku/" className="text-accent underline">マッスルデリとnoshの比較</Link>をご覧ください。</p>
+        <p className="text-xs text-warm-gray mb-6">※マッスルデリは各プランの商品ページ・公式FAQ、noshは<a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式のプランページ</a>（いずれも2026年12月23日確認・税込・送料別）。2社の詳しい比較は<Link href="/articles/muscle-deli-nosh-hikaku/" className="text-accent underline">マッスルデリとnoshの比較</Link>をご覧ください。</p>
 
         <div className="bg-cream rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-2">使い分けの目安</p>
@@ -811,7 +855,7 @@ export default function MuscleDeliReviewsPage() {
             マッスルデリは<strong>「高タンパク×目的別プラン×時短」</strong>を求めるトレーニー・ダイエッターにとって、現状もっともバランスの良い宅配サービスのひとつです。1食単価は高めですが、自炊でPFCを揃える手間とタンパク質コストを考慮すると、十分検討に値します。
           </p>
           <p className="text-sm leading-relaxed">
-            通常の定期プランは縛りがなく、初回25%OFFで始めて初回のあとに解約することもできます（2026年12月3日 公式確認）。まずは5食で味と冷凍庫の収まりを確かめ、続けられそうなら継続割を検討するのがリスクの低い始め方です。料金・プラン詳細は変更される可能性があるため、申込前に<a href="https://muscledeli.jp/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>で最新情報をご確認ください。
+            通常の定期プランは縛りがなく、初回25%OFFで始めて初回のあとに解約することもできます（2026年12月23日 公式確認）。まずは5食で味と冷凍庫の収まりを確かめ、続けられそうなら継続割を検討するのがリスクの低い始め方です。料金・プラン詳細は変更される可能性があるため、申込前に<a href="https://muscledeli.jp/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>で最新情報をご確認ください。
           </p>
         </div>
 
