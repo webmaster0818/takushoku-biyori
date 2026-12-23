@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+TSW8I+3YYE+15ORS2"; // a8 s00000018527007 12/23
+const AFF_IMP = "https://www14.a8.net/0.gif?a8mat=4BIQIA+TSW8I+3YYE+15ORS2";
+
 const ARTICLE_TITLE =
   "ワタミの宅食ダイレクトの口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証";
 const ARTICLE_DESCRIPTION =
@@ -471,14 +474,14 @@ export default function WatamiDirectKuchikomiPage() {
             ※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。
           </p>
           <a
-            href="https://www.watami-takushoku-direct.jp/"
+            href={AFF_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition"
           >
-            ワタミの宅食ダイレクト公式サイトでお試し割を見る →
-          </a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+            ワタミの宅食ダイレクト公式サイトで初回限定の継続割を見る →
+          </a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />

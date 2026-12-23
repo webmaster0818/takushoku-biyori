@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+TSW8I+3YYE+15ORS2"; // a8 s00000018527007 12/23
+const AFF_IMP = "https://www14.a8.net/0.gif?a8mat=4BIQIA+TSW8I+3YYE+15ORS2";
+
 const ARTICLE_TITLE =
   "ワタミの宅食ダイレクト お試しセットガイド【2026年版】内容・送料・申込手順を解説";
 const ARTICLE_DESCRIPTION =
@@ -132,6 +135,15 @@ function FAQ({ question, answer }: { question: string; answer: string }) {
   );
 }
 
+function AffButton({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="my-6 text-center">
+      <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+      <p className="text-xs text-warm-gray mt-2">PR・公式サイトの初回限定「継続割」のページへ移動します</p>
+    </div>
+  );
+}
+
 function SectionHeading({ id, children }: { id: string; children: React.ReactNode }) {
   return (
     <h2 id={id} className="text-xl md:text-2xl font-bold mt-12 mb-6 pb-2 border-b-2 border-accent/30 scroll-mt-20">{children}</h2>
@@ -259,7 +271,7 @@ export default function WatamiDirectOtameshiPage() {
         />
         <p className="text-xs text-warm-gray mb-6">※出典: ワタミの宅食ダイレクト公式サイトの料金一覧（2026年12月19日確認）。通常価格の1食あたりの最安は、いつでも三菜465円・いつでも五菜564円（定期購入「おまかせセット」10食以上）です。最新情報は公式サイトでご確認ください。</p>
 
-        <CTAButton href="https://www.watami-takushoku-direct.jp/">ワタミの宅食ダイレクト 公式サイトを見る</CTAButton>
+        <AffButton>ワタミの宅食ダイレクト 公式サイトを見る</AffButton>
 
         <SectionHeading id="menu">選べる3つのコース(三菜/五菜/二菜)</SectionHeading>
 
@@ -507,7 +519,7 @@ export default function WatamiDirectOtameshiPage() {
           </p>
         </div>
 
-        <CTAButton href="https://www.watami-takushoku-direct.jp/">ワタミの宅食ダイレクト公式サイトをチェック</CTAButton>
+        <AffButton>ワタミの宅食ダイレクト公式サイトをチェック</AffButton>
 
         <div className="bg-accent/10 rounded-xl p-5 mb-8 text-center">
           <p className="font-bold mb-2">関連記事</p>

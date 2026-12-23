@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ServiceCapture from "@/components/ServiceCapture";
 
+const AFF_URL = "https://t.felmat.net/fmcl?ak=W8657U.1.61304253.B1357443"; // felmat 8657 12/23
+const AFF_IMP = "https://t.felmat.net/fmimp/W8657U.61304253.B1357443";
+
 const ARTICLE_TITLE =
   "つくりおき.jp(現ツクリオ)の口コミ・評判は？まずいって本当？良い・悪い評価を出典付きで中立検証【2026年10月最新】";
 const ARTICLE_DESCRIPTION =
@@ -517,14 +520,14 @@ export default function TsukuriokiJpKuchikomiPage() {
             ※料金・キャンペーン・対応エリアは時期により変動します。最新の正確な情報は公式サイトでご確認ください。
           </p>
           <a
-            href="https://www.tsukurioki.jp/"
+            href={AFF_URL}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored nofollow noopener"
             className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition"
           >
             つくりおき.jp（ツクリオ）公式サイトで最新の料金・エリアを見る →
-          </a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          </a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />

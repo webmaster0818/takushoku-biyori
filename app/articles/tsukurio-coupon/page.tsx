@@ -6,7 +6,8 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "ツクリオ（旧つくりおき.jp）のクーポンと割引を、公式トップと公式ヘルプで整理しました。公式トップに初回用のクーポンコードと4人前プランの初回限定価格（4,000円引き）、ヘルプに友人紹介の特典（キャッシュバック4,000円・1,500ポイント）が掲載されています。プラン別の初回の金額を当サイトで計算しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/tsukurio-coupon/";
-const OFFICIAL_URL = "https://www.tsukurioki.jp/";
+const AFF_URL = "https://t.felmat.net/fmcl?ak=W8657U.1.61304253.B1357443"; // felmat 8657 12/23
+const AFF_IMP = "https://t.felmat.net/fmimp/W8657U.61304253.B1357443";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -133,8 +134,8 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 function OfficialButton({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
-      <p className="text-[10px] text-gray-400 mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+      <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+      <p className="text-[10px] text-gray-400 mt-2">PR・本記事はアフィリエイト広告を含みます</p>
     </div>
   );
 }
@@ -194,7 +195,7 @@ export default function TsukurioCouponPage() {
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
-          <p className="mt-3 text-xs text-warm-gray">※本記事で紹介するサービスとは提携しておらず、記事内のリンクは広告ではありません。</p>
+          <p className="mt-3 text-xs text-warm-gray">※PR・本記事はアフィリエイト広告を含みます。</p>
         </header>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -221,8 +222,8 @@ export default function TsukurioCouponPage() {
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
-          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ツクリオ 公式サイトを見る →</a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ツクリオ 公式サイトを見る →</a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />

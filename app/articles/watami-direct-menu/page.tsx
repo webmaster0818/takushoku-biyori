@@ -6,7 +6,8 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "ワタミの宅食ダイレクトの定期「選べるセット」で選べるメニューを、公式のメニュー画面から一覧にしました（2026年11月18日時点・いつでも三菜95品・いつでも五菜91品・満足ディッシュ18品）。シリーズ別のカロリー・塩分、同じ主菜の三菜と五菜の違い、公式の10月ランキング上位5品を集計しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/watami-direct-menu/";
-const OFFICIAL_URL = "https://www.watami-takushoku-direct.jp/";
+const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+TSW8I+3YYE+15ORS2"; // a8 s00000018527007 12/23
+const AFF_IMP = "https://www14.a8.net/0.gif?a8mat=4BIQIA+TSW8I+3YYE+15ORS2";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -133,8 +134,8 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 function OfficialButton({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
-      <p className="text-[10px] text-gray-400 mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+      <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+      <p className="text-[10px] text-gray-400 mt-2">PR・本記事はアフィリエイト広告を含みます</p>
     </div>
   );
 }
@@ -194,7 +195,7 @@ export default function WatamiDirectMenuPage() {
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
-          <p className="mt-3 text-xs text-warm-gray">※本記事で紹介するサービスとは提携しておらず、記事内のリンクは広告ではありません。</p>
+          <p className="mt-3 text-xs text-warm-gray">※PR・本記事はアフィリエイト広告を含みます。</p>
         </header>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -221,8 +222,8 @@ export default function WatamiDirectMenuPage() {
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
-          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ワタミの宅食ダイレクト 公式サイトを見る →</a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">※リンク先は公式サイトです（本リンクはアフィリエイト広告ではありません）</p>
+          <a href={AFF_URL} target="_blank" rel="sponsored nofollow noopener" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ワタミの宅食ダイレクト 公式サイトを見る →</a><img src={AFF_IMP} width={1} height={1} alt="" style={{ border: "none" }} />
+          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
         </div>
 
         <TableOfContents />
