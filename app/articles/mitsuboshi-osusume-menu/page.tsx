@@ -6,7 +6,7 @@ const ARTICLE_TITLE =
 const ARTICLE_DESCRIPTION =
   "三ツ星ファームのメニュー一覧（2026年11月17日時点で注文できるおかず129品）を、公式の並べ替え「人気順」と栄養成分の掲載値で整理しました。人気順の上位15品、たんぱく質の多いメニュー、糖質・塩分の少ないメニュー、三ツ星基準を満たすメニューの数を当サイトで集計しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mitsuboshi-osusume-menu/";
-const OFFICIAL_URL = "https://t.felmat.net/fmcl?ak=M5863L.1.M98647P.B1357443";
+const OFFICIAL_URL = "https://mitsuboshifarm.jp/";
 
 export const metadata: Metadata = {
   title: ARTICLE_TITLE,
@@ -133,8 +133,8 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 function OfficialButton({ children }: { children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer sponsored" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
-      <p className="text-[10px] text-gray-400 mt-2">PR・本記事はアフィリエイト広告を含みます</p>
+      <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
+      <p className="text-[10px] text-gray-400 mt-2">公式サイトへのリンクです</p>
     </div>
   );
 }
@@ -194,7 +194,7 @@ export default function MitsuboshiOsusumeMenuPage() {
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
-          <p className="mt-3 text-xs text-warm-gray">※PR・本記事はアフィリエイト広告を含みます。メニュー・栄養成分・人気順は公式サイトの掲載にもとづいています。</p>
+          <p className="mt-3 text-xs text-warm-gray">※本記事のリンクは公式サイトへのもので、アフィリエイト広告ではありません。メニュー・栄養成分・人気順は公式サイトの掲載にもとづいています。</p>
         </header>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -221,8 +221,8 @@ export default function MitsuboshiOsusumeMenuPage() {
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
-          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">三ツ星ファーム 公式サイトを見る →</a>
-          <p className="text-[10px] text-gray-400 text-center mt-2">PR・本記事はアフィリエイト広告を含みます</p>
+          <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">三ツ星ファーム 公式サイトを見る →</a>
+          <p className="text-[10px] text-gray-400 text-center mt-2">公式サイトへのリンクです</p>
         </div>
 
         <TableOfContents />

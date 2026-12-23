@@ -196,7 +196,7 @@ function CTAButton({ href, label, imp }: { href: string; label: string; imp?: st
       <a
         href={href}
         target="_blank"
-        rel={imp ? "nofollow noopener sponsored" : "noopener noreferrer nofollow sponsored"}
+        rel={imp ? "nofollow noopener sponsored" : href === "https://mitsuboshifarm.jp/" ? "noopener noreferrer" : "noopener noreferrer nofollow sponsored"}
         className="inline-block bg-accent text-white font-bold text-sm px-5 py-3 rounded-lg hover:bg-accent-dark transition-colors"
       >
         {label} &rarr;
@@ -375,7 +375,7 @@ export default function OtameshiSetOsusumePage() {
           <strong>こんな人におすすめ:</strong> 味のクオリティを最優先したい人、グルメ志向の人、外食が多くて自宅でもレストラン品質を求める人です。
         </p>
         <div className="mb-6">
-          <CTAButton href="https://t.felmat.net/fmcl?ak=M5863L.1.M98647P.B1357443" label="三ツ星ファームの公式サイトで詳細を見る" />
+          <CTAButton href="https://mitsuboshifarm.jp/" label="三ツ星ファームの公式サイトで詳細を見る" />
         </div>
         <p className="text-sm mb-6 leading-relaxed">
           詳しいレビューは <Link href="/articles/mitsuboshi-farm-reviews/" className="text-accent hover:text-accent-dark underline">三ツ星ファームの口コミ・評判記事</Link> をご覧ください。
