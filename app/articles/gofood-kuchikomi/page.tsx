@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-09T00:00:00+09:00",
+    modifiedTime: "2026-12-24T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -341,7 +341,7 @@ export default function GofoodKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-09T00:00:00+09:00",
+    dateModified: "2026-12-24T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -462,7 +462,7 @@ export default function GofoodKuchikomiPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray">出典: gofood.jp（お知らせ info40・商品一覧・特定商取引法に基づく表記）、goodeli.jp（トップ・セット選択ページ・特定商取引法に基づく表示）。いずれも2026年11月9日確認。低糖質×高たんぱくの宅配食を今から始めるなら、<Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="underline">筋肉食堂DELI</Link>など販売中のサービスと比べてください。</p>
+          <p className="text-xs text-warm-gray">出典: gofood.jp（お知らせ info40・商品一覧・特定商取引法に基づく表記）、goodeli.jp（トップ・セット選択ページ・特定商取引法に基づく表示）。いずれも2026年11月9日確認。低糖質×高たんぱくの宅配食を今から始めるなら、<Link href="/articles/muscle-deli-reviews/" className="underline">マッスルデリ</Link>のLOW CARB（糖質15g以下・たんぱく質20g以上）など販売中のサービスと比べてください（以前ここで挙げていた筋肉食堂DELIは全注文の受付を停止中・いずれも2026年12月24日に公式で確認）。</p>
         </div>
 
         {/* Lead */}
@@ -929,7 +929,7 @@ export default function GofoodKuchikomiPage() {
             「まずい」という検索の実態は、減塩・低糖質設計による薄味と、魚系・副菜の相対的な弱さへの評価が中心で、「まずい」が多数派という根拠は確認できませんでした。一方、<strong>メニュー数の少なさと販売状況・ラインナップの変動</strong>は事実なので、注文前に公式サイトで最新状況を確認するのが安全です。
           </p>
           <p className="text-sm leading-relaxed">
-            ただし公式お知らせ（2025年5月30日付）で2025年6月30日のサービス終了が告知されているため、これから低糖質×高たんぱくの宅配食を始めるなら、筋肉食堂DELIのローカーボコース（1食平均 糖質12.2g・たんぱく質31.8g・定期21食で1食税込994円＋送料、2026年10月10日公式確認）など現在販売中のサービスを検討してください（<Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="text-accent underline">筋肉食堂DELIの口コミ・評判</Link>）。
+            ただし公式お知らせ（2025年5月30日付）で2025年6月30日のサービス終了が告知されているため、これから低糖質×高たんぱくの宅配食を始めるなら、マッスルデリのLOW CARB（糖質15g以下・たんぱく質20g以上、2026年12月24日公式確認）など現在販売中のサービスを検討してください（<Link href="/articles/muscle-deli-reviews/" className="text-accent underline">マッスルデリの口コミ・評判</Link>）。以前ここで挙げていた<Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="text-accent underline">筋肉食堂DELI</Link>は全注文の受付を停止しており、公式は2027年2月頃からの順次再開を目指すと案内しています。
           </p>
         </div>
 

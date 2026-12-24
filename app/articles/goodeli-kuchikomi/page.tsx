@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-09-06T00:00:00+09:00",
-    modifiedTime: "2026-11-09T00:00:00+09:00",
+    modifiedTime: "2026-12-24T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -80,7 +80,7 @@ const jsonLd = {
       description: ARTICLE_DESCRIPTION,
       url: ARTICLE_URL,
       datePublished: "2026-09-06T00:00:00+09:00",
-      dateModified: "2026-11-19T00:00:00+09:00",
+      dateModified: "2026-12-24T00:00:00+09:00",
       author: { "@type": "Organization", name: "宅食びより編集部" },
       publisher: { "@type": "Organization", name: "宅食びより" },
     },
@@ -240,7 +240,7 @@ export default function Page() {
         <p className="mt-4 text-sm leading-relaxed">
           公式サイトによると、弁当シリーズは1食あたり<strong>たんぱく質14g以上・糖質30g以下・350kcal以下</strong>を基準としています。
           冷凍にはCAS凍結を採用していると記載があります。糖質を厳しく抑えたい場合は、
-          1食平均の糖質を12.2gに抑えた筋肉食堂DELIのローカーボコース（2026年10月10日公式確認）など、基準そのものが異なるサービスと比較すると違いを把握しやすくなります（以前ここで挙げていたGOFOODは2025年6月30日にサービス終了）。
+          1食の糖質を10g以下に抑えた食宅便の低糖質セレクト（2026年12月24日公式確認）など、基準そのものが異なるサービスと比較すると違いを把握しやすくなります（以前ここで挙げていたGOFOODは2025年6月30日にサービス終了、筋肉食堂DELIは2026年11月13日からお届け停止中）。
         </p>
 
         <h2 className="mt-10 text-xl font-bold border-b pb-2">口コミ・評判の掲載状況</h2>

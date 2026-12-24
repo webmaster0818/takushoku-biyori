@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-19T00:00:00+09:00",
+    modifiedTime: "2026-12-24T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -181,7 +181,7 @@ export default function WatamiDirectOtameshiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-19T00:00:00+09:00",
+    dateModified: "2026-12-24T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -469,7 +469,7 @@ export default function WatamiDirectOtameshiPage() {
               "ガッツリ食べたい男性(→マッスルデリ, nosh)",
               "メニューを毎回自由に選びたい人(→nosh, 三ツ星ファーム)",
               "高タンパク質を最重視する人(→マッスルデリ)",
-              "厳しい糖質制限を実践している人(→サポートミール, 筋肉食堂DELIローカーボ)",
+              "厳しい糖質制限を実践している人(→糖質10g以下の食宅便 低糖質セレクト, 糖質15g以下のマッスルデリ LOW CARB)",
               "味のグルメ志向を最優先する人(→三ツ星ファーム)",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2">
