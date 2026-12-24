@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-11-19T00:00:00+09:00",
-    modifiedTime: "2026-11-19T00:00:00+09:00",
+    modifiedTime: "2026-12-24T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -148,7 +148,7 @@ export default function WatamiDirectKaiyakuPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-11-19T00:00:00+09:00",
-    dateModified: "2026-11-19T00:00:00+09:00",
+    dateModified: "2026-12-24T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -260,7 +260,7 @@ export default function WatamiDirectKaiyakuPage() {
             ["いつでも五菜 20食", "10,466円", "34,368円", "11,266円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.watami-takushoku-direct.jp/shop/pages/prices" target="_blank" rel="noopener noreferrer" className="text-accent underline">ワタミの宅食ダイレクト 料金一覧</a>の継続割（初回〜3回）と定期・おまかせの価格、<a href="https://www.watami-takushoku-direct.jp/shop/guide" target="_blank" rel="noopener noreferrer" className="text-accent underline">ご利用ガイド</a>の送料（1回のご注文につき本州・四国・九州990円、北海道1,320円、沖縄2,420円）（2026年11月19日確認）。合計は本州・四国・九州の送料で当サイトが計算しています。後払い（手数料220円）・代金引換では継続割を利用できません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.watami-takushoku-direct.jp/shop/pages/prices" target="_blank" rel="noopener noreferrer" className="text-accent underline">ワタミの宅食ダイレクト 料金一覧</a>の継続割（初回〜3回）と定期・おまかせの価格、<a href="https://www.watami-takushoku-direct.jp/shop/guide" target="_blank" rel="noopener noreferrer" className="text-accent underline">ご利用ガイド</a>の送料（1回のご注文につき本州・四国・九州990円、北海道1,320円、沖縄2,420円）（2026年11月19日確認）。合計は本州・四国・九州の送料で当サイトが計算しています。継続割は代金引換では利用できません（後払いの手数料は1回220円・2026年12月24日に公式で再確認）。</p>
         <p className="text-sm mb-6 leading-relaxed">たとえば三菜10食なら、3回分で14,505円です。3回受け取ったあとに停止しない場合、4回目からは通常の定期料金（三菜10食4,645円）に切り替わります。3回目で止めるつもりなら、3回目のお届けが済んだあと、4回目のお届け予定日の4〜6日前までに停止の手続きをします。</p>
         <p className="text-sm mb-6 leading-relaxed">料金・メニューの詳細は<Link href="/articles/watami-direct-menu/" className="text-accent underline">ワタミの宅食ダイレクトのメニュー</Link>、初回の割引は<Link href="/articles/watami-direct-otameshi/" className="text-accent underline">ワタミの宅食ダイレクトのお試しセット</Link>で整理しています。</p>
         <SectionHeading id="deadline">お届け曜日別の手続きの目安（当サイト計算）</SectionHeading>
