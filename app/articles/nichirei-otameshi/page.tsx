@@ -273,7 +273,7 @@ export default function NichireiOtameshiPage() {
             <time dateTime="2026-06-04">公開: 2026年6月4日</time>
             <time dateTime="2026-11-01">更新: 2026年11月1日（お試しセットの種類・価格・送料・配送を公式で確認。10月31日確認分に11月1日の再確認を反映）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

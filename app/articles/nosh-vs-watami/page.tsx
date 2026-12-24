@@ -273,7 +273,7 @@ export default function NoshVsWatamiPage() {
             <time dateTime="2026-06-14">公開: 2026年6月14日</time>
             <time dateTime="2026-12-01">更新: 2026年12月1日（公式で再確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

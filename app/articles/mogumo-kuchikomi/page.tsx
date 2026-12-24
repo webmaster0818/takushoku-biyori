@@ -267,7 +267,7 @@ export default function MogumoKuchikomiPage() {
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-10-23">公開: 2026年10月23日（公式サイトで確認）</time>・<time dateTime="2026-12-18">更新: 2026年12月18日（料金・送料・解約手続き・年末年始の締切・公式「お客様の声」を公式で再確認）</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
             </span>
           </div>

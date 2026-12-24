@@ -273,7 +273,7 @@ export default function ReitouBentoEiyouBaransuPage() {
             <time dateTime="2026-06-14">公開: 2026年6月14日</time>
             <time dateTime="2026-11-13">更新: 2026年11月13日（食塩の目標量を食事摂取基準2025年版で確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

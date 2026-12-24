@@ -290,7 +290,7 @@ export default function MamanoKyushokuReviewsPage() {
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
             <time dateTime="2026-12-21" className="font-medium text-foreground/70">最終更新: 2026年12月21日（料金・定期便の割引・送料・解約条件・お弁当以外の商品の価格・メニューは12月21日、プラン・栄養価・お届け日数・受け取りの注意は12月11日、置き配の可否は12月1日に公式サイトで確認。第三者記事は12月18日に3件を再確認し、12月21日に1件追加）</time>
-            <span>監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
+            <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
             PR: 本記事には広告(アフィリエイトリンク)が含まれます。価格・プラン内容は変更される場合があるため、最新情報は必ず<a href="https://t.felmat.net/fmcl?ak=R4568K.1.O82687A.B1357443" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>でご確認ください。

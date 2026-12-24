@@ -240,7 +240,7 @@ export default function ReitoukoChiisaiTakuhaiBentoPage() {
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
             <time dateTime="2026-10-28">更新: 2026年10月28日（公式で再確認）</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
         </header>

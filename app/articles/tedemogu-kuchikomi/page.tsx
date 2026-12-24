@@ -267,7 +267,7 @@ export default function TedemoguKuchikomiPage() {
             <span>公開: <time dateTime="2026-10-23">2026年10月23日</time></span>
             <span>最終更新: <time dateTime="2026-12-17">2026年12月17日</time>（全商品の通常・定期価格、おやきのアレルゲン、商品ページのレビュー件数、送料を公式サイトで再確認）</span>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
             </span>
           </div>

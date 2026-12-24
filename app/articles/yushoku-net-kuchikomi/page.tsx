@@ -411,7 +411,7 @@ export default function YushokuNetKuchikomiPage() {
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
             <time dateTime="2026-12-06">更新: 2026年12月6日（公式で再確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}

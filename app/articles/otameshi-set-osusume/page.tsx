@@ -264,7 +264,7 @@ export default function OtameshiSetOsusumePage() {
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
         </header>
@@ -416,7 +416,7 @@ export default function OtameshiSetOsusumePage() {
 
         <SubHeading>6位: ウェルネスダイニング — 制限食特化のお試し</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          管理栄養士監修の制限食特化サービス。「糖質＆カロリー制限」「塩分制限」「たんぱく＆塩分調整」「脂質制限」など、医師から食事制限を指示されている方や高齢の家族に頼みたい方向けです。お試し的に1セットだけ単発で頼める「お試し注文」（初回送料無料）や、毎週×8回すべて送料無料の「お試し定期注文」があるのも特徴です（2026年10月10日・公式確認）。
+          管理栄養士監修の制限食特化サービス。「糖質＆カロリー制限」「塩分制限」「たんぱく＆塩分調整」「脂質制限」など、医師から食事制限を指示されている方や高齢の家族に頼みたい方向けです。お試し的に1セットだけ単発で頼める「お試し注文」（初回送料無料）があるのも特徴です（2026年12月24日・公式確認）。
         </p>
         <p className="text-sm mb-4 leading-relaxed">
           <strong>こんな人におすすめ:</strong> 糖尿病・腎臓病・高血圧などで医師から食事制限を指示されている人、栄養管理の専門性を最優先したい人。

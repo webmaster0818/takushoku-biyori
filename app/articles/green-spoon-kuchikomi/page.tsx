@@ -450,7 +450,7 @@ export default function GreenSpoonKuchikomiPage() {
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
             <time dateTime="2026-12-18">更新: 2026年12月18日（料金・デリ弁当・届け方・返品と解約のルールを公式で確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}

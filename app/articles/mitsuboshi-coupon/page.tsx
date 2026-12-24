@@ -274,7 +274,7 @@ export default function MitsuboshiCouponPage() {
             <time dateTime="2026-06-04">公開: 2026年6月4日</time>
             <time dateTime="2026-10-31">更新: 2026年10月31日（料金・送料・クーポンの使い方・紹介特典を公式サイト・公式FAQで確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

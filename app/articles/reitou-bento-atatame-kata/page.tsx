@@ -242,7 +242,7 @@ export default function ReitouBentoAtatameKataPage() {
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
             <time dateTime="2026-11-02">更新: 2026年11月2日（ワット数別の早見表を各社公式の記載に差し替え・出典を追加）</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
           </div>
         </header>

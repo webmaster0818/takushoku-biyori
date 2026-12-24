@@ -273,7 +273,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-06-14">公開: 2026年6月14日</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

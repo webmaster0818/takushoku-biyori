@@ -273,7 +273,7 @@ export default function MogumoguimoKuchikomiPage() {
             <time dateTime="2026-10-23">公開: 2026年10月23日</time>
             <time dateTime="2026-12-21">更新: 2026年12月21日（公式・楽天・Amazonで再確認）</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
             </span>
           </div>

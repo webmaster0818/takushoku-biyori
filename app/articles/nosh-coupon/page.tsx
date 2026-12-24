@@ -288,7 +288,7 @@ export default function NoshCouponPage() {
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
             <time dateTime="2026-11-27">更新: 2026年11月27日（新規割引の額を公式の現行表示「1回目1,500円・2回目1,000円・3回目500円OFF」に更新）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}

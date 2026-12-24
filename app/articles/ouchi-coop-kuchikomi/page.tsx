@@ -410,7 +410,7 @@ export default function OuchiCoopKuchikomiPage() {
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
             <time dateTime="2026-11-14">更新: {PRICE_RECHECKED}（料金・配達料・支払いを公式で再確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}

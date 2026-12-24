@@ -257,7 +257,7 @@ export default function {comp}() {{
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="{published}">公開: {pub_ja}（公式サイトで確認）</time>
             <span>
-              監修: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> /{" "}
+              編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> /{" "}
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
             </span>
           </div>

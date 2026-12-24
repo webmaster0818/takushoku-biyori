@@ -432,7 +432,7 @@ export default function KinnikushokudoDeliKuchikomiPage() {
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
             <time dateTime="2026-12-15">更新: 2026年12月15日（公式のコース詳細ページの表示と受付停止の案内を確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}

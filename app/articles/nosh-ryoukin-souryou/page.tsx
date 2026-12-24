@@ -275,7 +275,7 @@ export default function NoshRyoukinSouryouPage() {
             <time dateTime="2026-06-14">公開: 2026年6月14日</time>
             <time dateTime="2026-11-21">更新: 2026年11月21日（料金・送料を公式で確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>

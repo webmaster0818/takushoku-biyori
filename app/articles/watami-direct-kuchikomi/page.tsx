@@ -408,7 +408,7 @@ export default function WatamiDirectKuchikomiPage() {
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
             <time dateTime="2026-11-18">更新: 2026年11月18日（料金・送料は11月18日に公式で確認）</time>
             <span>
-              監修:{" "}
+              編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
                 宅食びより編集部
               </Link>{" "}
