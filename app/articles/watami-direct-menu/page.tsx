@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const ARTICLE_TITLE =
-  "ワタミの宅食ダイレクトのメニュー一覧｜いつでも三菜95品・五菜95品・満足ディッシュ16品の栄養成分と人気ランキング【2026年11月】";
+  "ワタミの宅食ダイレクトのメニュー一覧｜いつでも三菜95品・五菜95品・満足ディッシュ16品の栄養成分と人気ランキング【2026年12月】";
 const ARTICLE_DESCRIPTION =
   "ワタミの宅食ダイレクトの定期「選べるセット」で選べるメニューを、公式のメニュー画面から一覧にしました（2026年12月24日時点・いつでも三菜95品・いつでも五菜95品・満足ディッシュ16品）。シリーズ別のカロリー・塩分、同じ主菜の三菜と五菜の違い、公式の11月ランキング上位5品を集計しています。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/watami-direct-menu/";
