@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-15T00:00:00+09:00",
+    modifiedTime: "2026-12-25T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -92,6 +92,16 @@ const faqData = [
     answer:
       "できます。次回発送予定日の7日前までに連絡すれば一時休止（スキップ）でき、食数やコースの変更も可能です。配送間隔は「2週間ごと」「1か月ごと」など複数のパターンから選べます。解約金などの費用はかかりません（2026年12月15日の公式「会員特典・定期特典」ページ確認時点）。",
   },
+  {
+    question: "メディミールはYahoo!ショッピングでも買える？",
+    answer:
+      "買えます。ベストリハ株式会社が運営する「メディミール」店があり、初回は送料無料、2回目以降は880円（沖縄・離島は1,100円）、税込10,800円以上の購入で送料無料です。PayPay残高等やコンビニ払いも使えます。定期便は店内ではなく外部サイトでの申し込みになります（2026年12月25日確認）。",
+  },
+  {
+    question: "商品に不備があったときの返品条件は？",
+    answer:
+      "Yahoo!ショッピング店の案内では、注文と異なる商品が届いた場合や破損などの不良品の場合に限り、到着後5日以内の返品・交換を受け付けています。返送前に電話（03-3893-5211・平日10:00〜17:00）での連絡が必要で、返品送料は会社負担です（2026年12月25日確認）。公式サイトで買った場合は、公式サイトの特定商取引法に基づく表記をご確認ください。",
+  },
 ];
 
 /* ---------- Helper Components ---------- */
@@ -127,6 +137,7 @@ function TableOfContents() {
     { id: "merits", label: "口コミから分かるメリット4つ" },
     { id: "demerits", label: "注意すべきデメリット3つ" },
     { id: "price", label: "メディミールの料金・送料を解説" },
+    { id: "where", label: "どこで買える？公式サイトとYahoo!ショッピング店の違い" },
     { id: "recommend", label: "おすすめな人・おすすめしない人" },
     { id: "comparison", label: "Dr.つるかめキッチン・ウェルネスダイニングとの簡易比較" },
     { id: "faq", label: "よくある質問（FAQ）" },
@@ -389,7 +400,7 @@ export default function MedimealKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-15T00:00:00+09:00",
+    dateModified: "2026-12-25T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -463,7 +474,7 @@ export default function MedimealKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-15">更新: 2026年12月15日（公式で再確認）</time>
+            <time dateTime="2026-12-25">更新: 2026年12月25日（Yahoo!ショッピング店の情報を追加）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -521,12 +532,12 @@ export default function MedimealKuchikomiPage() {
           <ComparisonTable
             headers={["コース", "7食", "14食", "21食", "定期便の1食あたり"]}
             rows={[
-              ["カロリー制限食／たんぱく質＆塩分制限食／糖質制限食／塩分制限食", "5,270円", "9,698円", "14,018円", "約668〜753円"],
-              ["バランス健康食／ムースやわらか食", "4,622円", "9,158円", "13,478円", "約642〜660円"],
+              ["制限食4コース", "5,270円", "9,698円", "14,018円", "約668〜753円"],
+              ["バランス・ムース", "4,622円", "9,158円", "13,478円", "約642〜660円"],
             ]}
           />
           <p className="text-sm leading-relaxed mb-3">
-            <strong>送料：</strong>初回と定期便は無料。2回目以降の都度注文は7食・14食が880円（沖縄・離島は1,100円）、21食は無料です。定期便に最低利用回数の縛りはなく、お届けの7日前までの連絡で解約・一時休止ができます。
+            <strong>コース：</strong>制限食4コースはカロリー制限食・たんぱく質＆塩分制限食・糖質制限食・塩分制限食、「バランス・ムース」はバランス健康食とムースやわらか食です。<strong>送料：</strong>初回と定期便は無料。2回目以降の都度注文は7食・14食が880円（沖縄・離島は1,100円）、21食は無料です。定期便に最低利用回数の縛りはなく、お届けの7日前までの連絡で解約・一時休止ができます。
           </p>
           <p className="text-sm leading-relaxed mb-3">
             <strong>「まずい」の答え：</strong>「まずい」と明言した口コミは、編集部の確認範囲では見つかりませんでした。スマートフードナビの記事筆者はカロリー制限食の実食で「制限食というのを忘れるくらい味付けがしっかりしている」、HAPPINESS! magazineは糖質制限食7食の実食で「糖質制限食とは思えないほどの美味しさでした」と評価しています。不満が出ているのは味より量で、スマートフードナビ掲載の利用者の声に「量が少な過ぎてうーんって感じでした」とあります。
@@ -870,6 +881,34 @@ export default function MedimealKuchikomiPage() {
         </p>
         <p className="text-sm mb-6 leading-relaxed">
           編集部が18社の料金・送料を公式サイトで直接確認し、送料込みの1食実質単価に正規化して比較した<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline">宅食料金白書2026</Link>（2026年7月4日調査）では、メディミールの他社との横並び比較ができます。
+        </p>
+
+        {/* ===== どこで買える ===== */}
+        <SectionHeading id="where">どこで買える？公式サイトとYahoo!ショッピング店の違い</SectionHeading>
+        <p className="text-sm mb-4 leading-relaxed">
+          メディミールは公式サイト（medimeal.net）のほか、同じベストリハ株式会社が運営する<strong>Yahoo!ショッピングの「メディミール」店</strong>でも買えます。6コースのうち、Yahoo!店トップに価格が載っているカロリー制限食・たんぱく質＆塩分制限食・塩分制限食・バランス健康食は、税込に直すと公式サイトと同じ金額です。
+        </p>
+        <ComparisonTable
+          headers={["項目", "公式サイト（12月15日確認）", "Yahoo!ショッピング店（12月25日確認）"]}
+          rows={[
+            ["カロリー制限食", "7食5,270円・14食9,698円・21食14,018円", "税別で7食4,880円・14食8,980円・21食12,980円（税込に直すと同額）"],
+            ["送料", "初回・定期便は無料、2回目以降の都度は880円（沖縄・離島1,100円）", "初回は無料、2回目以降は880円（沖縄・離島1,100円）。税込10,800円以上は無料"],
+            ["定期便", "あり（送料無料）", "店内では受け付けず、外部サイトへ移動して申し込む"],
+            ["支払い", "クレジットカード・代金引換・後払い", "左の3つに加え、PayPay残高等・コンビニ払いなど"],
+            ["届くまで", "最短2〜5日前後", "指定がなければ注文から1週間ほど"],
+          ]}
+        />
+        <p className="text-sm mb-4 leading-relaxed">
+          <strong>選び方：</strong>続けて使うなら、送料が毎回無料になる公式の定期便が向いています。PayPay残高やコンビニ払いを使いたい場合は、Yahoo!店が選択肢になります。冷凍弁当と常温商品は発送元が違うため、Yahoo!店では別々に注文するよう案内されています。キャンセルはお届け予定日の1週間前までで、発送後はできません。
+        </p>
+        <p className="text-sm mb-4 leading-relaxed">
+          <strong>年末年始の注文：</strong>Yahoo!店には、12月25日時点で年末年始の休業や発送のお知らせは見当たりませんでした。通常は土・日・祝日が定休で、注文が集中する時期は遅れる場合があると案内されています。年内に必要な場合は、注文前に電話（03-3893-5211・平日10:00〜17:00）で確認すると確実です。
+        </p>
+        <p className="text-sm mb-4 leading-relaxed">
+          <strong>「メディミールPRO」との違い：</strong>名前の似た「メディミールPRO」は、介護施設・障害者施設向けの食事サービスです。1人分・3人分・5人分・10人分などのパックで届く施設用の商品で、個人が自宅用に買う場合は、この記事で紹介しているメディミールを選びます。
+        </p>
+        <p className="text-xs text-warm-gray mb-6">
+          ※出典: <a href="https://store.shopping.yahoo.co.jp/medimeal/guide.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">Yahoo!ショッピング メディミール店 お買い物ガイド</a>・<a href="https://store.shopping.yahoo.co.jp/medimeal/info.html" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">会社概要</a>・<a href="https://lp.medimeal.net/pro/" target="_blank" rel="noopener noreferrer" className="underline hover:text-accent">メディミールPRO</a>（2026年12月25日確認）。公式サイトは12月25日の確認時に接続できなかったため、公式サイトの列は12月15日に確認した内容です。
         </p>
 
         {/* ===== おすすめな人・おすすめしない人 ===== */}
