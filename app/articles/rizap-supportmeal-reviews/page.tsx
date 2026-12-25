@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-23T00:00:00+09:00",
+    modifiedTime: "2026-12-25T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -30,7 +30,7 @@ const faqData = [
   {
     question: "ライザップ サポートミールは本当にダイエットに効果がありますか？",
     answer:
-      "サポートミールは1食あたり糖質9.5〜12gという、市販冷凍弁当の中でもトップクラスに低い糖質設計です。RIZAPメソッドのノウハウを反映しており、糖質制限ダイエットを実践したい方には食事管理を一気に楽にしてくれる選択肢です。ただし「食べるだけで痩せる」サービスではなく、総摂取カロリーと運動を含めたライフスタイル全体の管理が前提です。",
+      "サポートミールは1食あたり糖質9.5〜12gに抑えた冷凍弁当です。RIZAPメソッドのノウハウを反映しており、糖質制限ダイエットを実践したい方には食事管理を一気に楽にしてくれる選択肢です。ただし「食べるだけで痩せる」サービスではなく、総摂取カロリーと運動を含めたライフスタイル全体の管理が前提です。",
   },
   {
     question: "1週間セットと2週間セットはどちらを選ぶべき？",
@@ -169,7 +169,7 @@ export default function RizapSupportMealReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-23T00:00:00+09:00",
+    dateModified: "2026-12-25T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -234,7 +234,7 @@ export default function RizapSupportMealReviewsPage() {
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">RIZAPサポートミールが向いている方</p>
           <div className="grid sm:grid-cols-2 gap-3 text-sm leading-relaxed mb-4">
-            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p><ul className="space-y-1 list-disc list-inside"><li>1食糖質9.5〜12gの厳格な低糖質設計（他社で再現しにくい）</li><li>RIZAPメソッド準拠の栄養設計でタンパク質を意識した構成</li><li>洋食系メニューの味のクオリティが高く満足感がある</li></ul></div>
+            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p><ul className="space-y-1 list-disc list-inside"><li>1食糖質9.5〜12gの厳格な低糖質設計（販売中の全セットで12g以下）</li><li>RIZAPメソッド準拠の栄養設計でタンパク質を意識した構成</li><li>洋食系メニューの味のクオリティが高く満足感がある</li></ul></div>
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>1食800円台と宅配弁当としては価格が高め</li><li>糖質制限が不要な人やコスパ重視の人には割高</li><li>主食を抑えた設計のためボリュームに物足りなさを感じる場合がある</li></ul></div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。</p>
@@ -272,7 +272,7 @@ export default function RizapSupportMealReviewsPage() {
         <SubHeading>サポートミールの3つの特徴</SubHeading>
         <div className="space-y-3 mb-6">
           {[
-            { title: "1食糖質9.5〜12gの厳格な低糖質設計", text: "市販冷凍弁当の中でもトップクラスに低い糖質量です。一般的な低糖質宅配弁当は糖質20〜30g程度なので、サポートミールはその約半分以下です。ケトジェニックや厳しい糖質制限を実践したい方に適しています。" },
+            { title: "1食糖質9.5〜12gの厳格な低糖質設計", text: "販売中の7セットすべてで、1食あたりの糖質が12g以下です（公式の推定値）。nosh（30g以下）や三ツ星ファーム（25g以下・一部除く）の基準より低く、ウェルネスダイニングの糖質＆カロリー制限（15g以下）や食宅便の低糖質セレクト（10g以下）に近い水準です。厳しめに糖質を抑えたい方に適しています。" },
             { title: "RIZAPメソッド準拠の栄養設計", text: "結果にコミット®のRIZAPが培ったボディメイク食のノウハウが反映されています。タンパク質を意識した構成で、ダイエットだけでなくボディメイクにも活用しやすい設計です。" },
             { title: "オンラインで誰でも購入可能", text: "RIZAPジム会員でなくても、公式ショップから注文できます。パーソナルトレーニングと組み合わせなくても、食事メソッドだけ取り入れたい方に最適です。" },
           ].map((item) => (
@@ -296,7 +296,7 @@ export default function RizapSupportMealReviewsPage() {
         <p className="text-xs text-warm-gray mb-6">※出典: RIZAP公式オンラインショップ(商品ページ・ご利用ガイド「送料について」)。1食あたりは(価格＋送料)÷食数の当サイト計算。最新の価格・送料は公式サイトでご確認ください。</p>
 
         <p className="text-sm mb-6 leading-relaxed">
-          サポートミールは、宅配弁当としては<strong>1食あたり800円台の中〜高価格帯</strong>に位置します。noshの612円〜（2026年12月23日・公式確認）と比べると割高ですが、糖質9.5〜12gという低糖質設計は他社には真似できない強みです。「糖質を確実に絞りたい」目的なら価格に見合う価値があります。
+          サポートミールは、宅配弁当としては<strong>1食あたり800円台の中〜高価格帯</strong>に位置します。noshの612円〜（2026年12月23日・公式確認）と比べると割高ですが、どのセットを選んでも糖質が12g以下に収まる点が強みです。同じ水準の低糖質コースには食宅便の低糖質セレクト（10g以下）やウェルネスダイニングの糖質＆カロリー制限（15g以下）もあるため、価格と味の好みで比べて選んでください。
         </p>
 
         <SubHeading>定期購入のポイント</SubHeading>
@@ -318,9 +318,9 @@ export default function RizapSupportMealReviewsPage() {
           SNS・口コミサイト・ECサイトのレビューで多く見られるポジティブな声を、4テーマに整理しました。本記事では架空のユーザー名・架空レビューは掲載せず、評判の傾向のみを要約しています。
         </p>
 
-        <SubHeading>1. 糖質量が圧倒的に低い</SubHeading>
+        <SubHeading>1. 糖質量が低い</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          全メニュー糖質9.5〜12gという数値は、他社の低糖質宅配と比べて頭ひとつ抜けています。<strong>「ケトジェニック中でも安心して食べられる」「糖質計算が一気に楽になった」</strong>という評価が目立ちます。糖質制限ダイエッターからの信頼が厚いサービスです。
+          全メニュー糖質9.5〜12gという数値は、糖質30g以下・25g以下を基準とする宅配弁当より低い水準です。<strong>「ケトジェニック中でも安心して食べられる」「糖質計算が一気に楽になった」</strong>という評価が目立ちます。糖質制限ダイエッターからの信頼が厚いサービスです。
         </p>
 
         <SubHeading>2. 味のクオリティが高い(洋食メニュー強い)</SubHeading>
@@ -342,7 +342,7 @@ export default function RizapSupportMealReviewsPage() {
 
         <SubHeading>1. 1食あたり800円超で高い</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          通常価格で1食871〜883円。定期購入でも828〜839円と、宅配弁当としては高めです。「<strong>毎日使うには財布に厳しい</strong>」「ご褒美ランチくらいの感覚」という声が目立ちます。ただし糖質9.5〜12g設計は他社で代替が難しく、コストの正当性はあります。
+          通常価格で1食871〜883円。定期購入でも828〜839円と、宅配弁当としては高めです。「<strong>毎日使うには財布に厳しい</strong>」「ご褒美ランチくらいの感覚」という声が目立ちます。糖質を抑えた分の価格と考えるか、ほかの低糖質コースと比べるかで評価が分かれます。
         </p>
 
         <SubHeading>2. 定期購入の3回継続条件がハードル</SubHeading>
@@ -358,7 +358,7 @@ export default function RizapSupportMealReviewsPage() {
         <SectionHeading id="merits">口コミから分かるメリット5つ</SectionHeading>
 
         {[
-          { num: 1, title: "糖質9.5〜12gは他社で再現困難", text: "他社の低糖質宅配は糖質20〜30g程度が中心です。サポートミールの9.5〜12gは群を抜いています。ケトジェニックや糖質制限を本気でやる方には、この一点だけで選ぶ価値があります。" },
+          { num: 1, title: "どのセットでも糖質が12g以下", text: "1食あたりの糖質は9.5〜12gで、nosh（30g以下）や三ツ星ファーム（25g以下・一部除く）の基準を下回ります。食宅便の低糖質セレクト（10g以下）、ウェルネスダイニングの糖質＆カロリー制限（15g以下）、ライフミールの糖質15g基準（掲載38品で6.6〜14.7g）と並ぶ、糖質を厳しめに抑えた選択肢です（食宅便・ウェルネスダイニング・ライフミールは2026年12月25日に公式サイトで確認）。" },
           { num: 2, title: "メイン料理の味付けが本格的", text: "洋食系メニューの完成度が高く、「健康食=味気ない」のイメージを覆します。デミグラス・トマトソース・チーズなど、糖質制限中に食べづらいメニューも糖質を抑えながら再現されている点が秀逸です。" },
           { num: 3, title: "セットの組み合わせを選べる", text: "セットA/B/AB/AD/BDなど複数のラインナップから自分の好みに合うメニューを選択可能。「全部和食」「全部洋食」と偏らず、バリエーション豊富に楽しめます。" },
           { num: 4, title: "RIZAPメソッドへの信頼感", text: "ダイエット業界における実績ある企業のメソッドが反映されているため、食事管理に迷いがあった方ほど安心して利用できる点が強みです。「指示通りに食べていれば結果が出る」という心理的支柱になります。" },
@@ -488,7 +488,7 @@ export default function RizapSupportMealReviewsPage() {
           </div>
 
           <p className="text-sm leading-relaxed mb-4">
-            サポートミールは<strong>「糖質量を最優先で絞りたい人」</strong>にとって、現在もっとも有力な選択肢のひとつです。1食糖質9.5〜12gという数値は他社で代替しにくく、ケトジェニック・厳しい糖質制限の実践者には特に推奨できます。
+            サポートミールは<strong>「糖質量を優先して絞りたい人」</strong>に向いた選択肢のひとつです。1食の糖質は9.5〜12gで、食宅便の低糖質セレクト（10g以下）やウェルネスダイニングの糖質＆カロリー制限（15g以下）と同じく、糖質を厳しめに抑えたい方の候補になります。
           </p>
           <p className="text-sm leading-relaxed">
             一方、価格重視・縛りなしを求めるならnoshの方が現実的です。自分の目的とライフスタイルに合うかを見極めて選びましょう。料金・プラン詳細は変更される可能性があるため、申込前に必ず<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>で最新情報をご確認ください。

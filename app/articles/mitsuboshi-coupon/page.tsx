@@ -284,7 +284,7 @@ export default function MitsuboshiCouponPage() {
         </div>{/* /subhead */}
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mb-6 text-xs leading-relaxed">
-          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。<strong>2026年10月31日時点の公式情報に基づき記述</strong>しています。料金・キャンペーンは変動するため、最新は<a href="https://mitsuboshifarm.jp/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">三ツ星ファーム公式サイト</a>でご確認ください。
+          <strong>リンクについて：</strong>当ページの三ツ星ファームへのリンクは公式サイトへの通常のリンクで、アフィリエイト広告ではありません。<strong>2026年10月31日時点の公式情報に基づき記述</strong>しています。料金・キャンペーンは変動するため、最新は<a href="https://mitsuboshifarm.jp/" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">三ツ星ファーム公式サイト</a>でご確認ください。
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
