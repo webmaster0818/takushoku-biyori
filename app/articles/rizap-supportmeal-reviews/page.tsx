@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-25T00:00:00+09:00",
+    modifiedTime: "2026-12-26T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -155,7 +155,7 @@ function StarRating({ count }: { count: number }) {
 function CTAButton({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <div className="my-6 text-center">
-      <a href={href} target="_blank" rel="noopener noreferrer sponsored" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
+      <a href={href} target="_blank" rel="noopener noreferrer" className="inline-block bg-accent hover:bg-accent-dark text-white font-bold py-3 px-8 rounded-full text-sm md:text-base transition-colors shadow-md">{children}</a>
       <p className="text-xs text-warm-gray mt-2">※公式サイトへ移動します</p>
     </div>
   );
@@ -169,7 +169,7 @@ export default function RizapSupportMealReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-25T00:00:00+09:00",
+    dateModified: "2026-12-26T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -213,7 +213,7 @@ export default function RizapSupportMealReviewsPage() {
             <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
-            PR: 本記事には広告(アフィリエイトリンク)が含まれます。価格・プラン内容は変更される場合があるため、最新情報は必ず<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>でご確認ください。
+            <strong>リンクについて：</strong>当ページのRIZAPサポートミールへのリンクは公式サイトへの通常のリンクで、アフィリエイト広告ではありません。価格・プラン内容は変更される場合があるため、最新情報は必ず<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式サイト</a>でご確認ください。
           </div>
         </header>
         </div>{/* /subhead */}
@@ -238,7 +238,7 @@ export default function RizapSupportMealReviewsPage() {
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>1食800円台と宅配弁当としては価格が高め</li><li>糖質制限が不要な人やコスパ重視の人には割高</li><li>主食を抑えた設計のためボリュームに物足りなさを感じる場合がある</li></ul></div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。</p>
-          <a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">RIZAPサポートミール 公式サイトで最新の料金・お試しを見る →</a>
+          <a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">RIZAPサポートミール 公式サイトで最新の料金・お試しを見る →</a>
         </div>
 
         <TableOfContents />
@@ -491,7 +491,7 @@ export default function RizapSupportMealReviewsPage() {
             サポートミールは<strong>「糖質量を優先して絞りたい人」</strong>に向いた選択肢のひとつです。1食の糖質は9.5〜12gで、食宅便の低糖質セレクト（10g以下）やウェルネスダイニングの糖質＆カロリー制限（15g以下）と同じく、糖質を厳しめに抑えたい方の候補になります。
           </p>
           <p className="text-sm leading-relaxed">
-            一方、価格重視・縛りなしを求めるならnoshの方が現実的です。自分の目的とライフスタイルに合うかを見極めて選びましょう。料金・プラン詳細は変更される可能性があるため、申込前に必ず<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer sponsored" className="text-accent underline">公式サイト</a>で最新情報をご確認ください。
+            一方、価格重視・縛りなしを求めるならnoshの方が現実的です。自分の目的とライフスタイルに合うかを見極めて選びましょう。料金・プラン詳細は変更される可能性があるため、申込前に必ず<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式サイト</a>で最新情報をご確認ください。
           </p>
         </div>
 
