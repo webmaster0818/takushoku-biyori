@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-10-13T00:00:00+09:00",
+    modifiedTime: "2026-12-28T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -31,27 +31,27 @@ const faqData = [
   {
     question: "冷凍宅配弁当は置き配できる？",
     answer:
-      "冷凍便（クール宅急便など）は、原則として置き配の対象外となるのが一般的です。これは温度管理（冷凍状態の維持）が必要なため、対面または宅配ボックス受け取りが基本ルールとなっているからです。一部のサービスでは「対面受取必須」と明記しており、不在時は再配達となります。最新の対応状況は各サービスの公式サイト・配送業者（ヤマト運輸など）の公式ページで必ず確認してください。",
+      "原則としてできません。ヤマト運輸は、クール宅急便では置き配サービスを利用できないと案内しています。佐川急便も、飛脚クール便（冷蔵・冷凍）を置き配サービスの対象外としています。例外として、まごころケア食のお得便7食セットは、対象エリアに限り注文時に置き配を選べます（いずれも2026年12月28日に公式サイトで確認）。",
   },
   {
     question: "不在時はどう受け取ればいい？",
     answer:
-      "(1)配送日時を指定して在宅日に届けてもらう、(2)ヤマト運輸の場合は不在票が入るので24時間以内に再配達を依頼する、(3)サービスによっては時間帯指定が細かくできる（朝・午前・午後・夕方・夜など）、(4)ヤマトの「宅急便受取場所変更サービス」を活用してコンビニや営業所留めにする、などの方法があります。冷凍便は温度管理が必要なため、できるだけ初回配達で受け取るのが安全です。",
+      "不在連絡票の案内にしたがって再配達を依頼します。ヤマト運輸のクール宅急便は、不在日を含め最大3日間、営業所の冷蔵冷凍庫で保管されます（一部の品物は3日より短い場合があります）。常温の荷物より短いため、早めの依頼が必要です。届く前であれば、受け取り日時の変更や、ヤマト運輸営業所での受け取りへの変更ができます。コンビニと宅配便ロッカー（PUDOステーション）は、クール宅急便では利用できません。",
   },
   {
     question: "宅配ボックスに冷凍便は入れてもらえる？",
     answer:
-      "原則として冷凍便は宅配ボックスへの投函対象外です。これは温度管理ができないため、品質保持の観点から配送業者が対応していないケースが多いためです。一部、冷凍対応の宅配ボックス（保冷機能付き）を備えたマンションでは対応可能な場合もありますが、配送業者・サービスごとに方針が異なります。お住まいの環境で対応可能か事前に確認することをおすすめします。",
+      "通常の宅配ボックスには入れてもらえません。noshは宅配ボックスへの配送に対応せず、対面での受け取りを求めています。ウェルネスダイニング、DELIPICKS、まごころケア食（宅配便で届く場合）も、宅配ボックスへの配達はできないと案内しています。三ツ星ファームは、不在時は冷凍対応の宅配ボックス以外では受け取れないとしています。",
   },
   {
     question: "配送日時の変更はできる？",
     answer:
-      "多くのサービスでマイページから「次回配送日時の変更」「配送スキップ」「お届け曜日・時間帯の変更」が可能です。たとえばnoshはマイページから配送日と時間帯を指定でき、ヤマト運輸の場合は時間帯を細かく選べます（午前中、14-16時、16-18時、18-20時、19-21時など)。具体的な時間帯指定の選択肢は各サービス・配送業者により異なるため、申し込み時に確認してください。",
+      "できます。発送前の変更は各サービスのマイページで行います。締切はサービスごとに異なり、DELIPICKSはお届け予定週の前週月曜日0時より前までです。発送後は配送業者に依頼します。ヤマト運輸で指定できる時間帯は、午前中（8〜12時）、14〜16時、16〜18時、18〜20時、19〜21時です。",
   },
   {
     question: "再配達の依頼方法は？",
     answer:
-      "ヤマト運輸を利用するサービスの場合、不在票に記載されたQRコードまたはURL、もしくはクロネコメンバーズのアプリ・サイトから再配達を依頼できます。電話での再配達依頼も可能です。再配達の指定は当日中の早めの時間帯が望ましいですが、最長で再配達期限（通常7日間）まで対応しています。期限を過ぎると差出人に返送されてしまうためご注意ください。",
+      "ヤマト運輸の場合、インターネット、24時間受付の自動受付電話、担当ドライバーまたはサービスセンターへの電話で依頼できます。自動受付電話で当日中の再配達を依頼できるのは、17時40分までに受付が完了した荷物です。クール便は保管期間が短く、期間を過ぎると発送元に返送されます。noshとDELIPICKSは、返送された商品を廃棄し、返金は行わないと案内しています。三ツ星ファームも、返送された商品は廃棄となり、商品代金と送料がかかるとしています。",
   },
 ];
 
@@ -192,7 +192,7 @@ export default function OkihaiTaiouTakuhaiBentoPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-10-13T00:00:00+09:00",
+    dateModified: "2026-12-28T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -239,6 +239,7 @@ export default function OkihaiTaiouTakuhaiBentoPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
+            <time dateTime="2026-12-28">更新: 2026年12月28日（ヤマト運輸・佐川急便と7社の公式サイトで確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -249,19 +250,19 @@ export default function OkihaiTaiouTakuhaiBentoPage() {
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-xs leading-relaxed">
           <p className="font-bold mb-1">本記事の注意点</p>
           <p>
-            置き配対応・配送方針は各社・各配送業者により異なります。本記事は2026年5月時点で公式情報を整理したものですが、最新の方針は<strong>必ず各サービス公式サイトおよびヤマト運輸など配送業者の公式ページで確認</strong>してください。
+            置き配対応・配送方針は各社・各配送業者により異なります。本記事は2026年12月28日に各社と配送業者の公式サイトで確認した内容です。最新の方針は<strong>必ず各サービス公式サイトおよびヤマト運輸など配送業者の公式ページで確認</strong>してください。
           </p>
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="mb-3">
-            「日中は仕事で家にいないので置き配したい」「冷凍便って置き配できるの？」——共働き・一人暮らしユーザーから多く寄せられる質問です。
+            冷凍の宅配弁当は、ヤマト運輸のクール宅急便や佐川急便の飛脚クール便などで届きます。<strong>両社とも、クール便を置き配の対象外</strong>としています。
           </p>
           <p className="mb-3">
-            <strong>冷凍宅配弁当は温度管理が必要なため、置き配対応は基本的に対象外となるケースが多い</strong>のが現状です。一方で、配送時間帯の細かい指定や、ヤマト運輸の各種サービス（営業所留め・コンビニ受け取り・宅急便受取場所変更）を活用すれば、不在時でも確実に受け取る方法はあります。
+            当サイトが確認した7社のうち、置き配を選べるのは<strong>まごころケア食のお得便7食セット（対象エリアのみ）</strong>です。ほかのサービスでは、受け取り日時の指定・変更や、ヤマト運輸営業所での受け取りを利用します。コンビニ受け取りは、クール宅急便では利用できません。
           </p>
           <p>
-            この記事では、各社の公式情報をもとに置き配対応の現状をまとめ、不在時に確実に受け取るための実践テクニックを解説します。
+            この記事では、各社と配送業者の公式情報（2026年12月28日確認）をもとに、置き配への対応、不在時の保管期間、再配達の依頼方法をご説明します。
           </p>
         </div>
 
@@ -270,124 +271,149 @@ export default function OkihaiTaiouTakuhaiBentoPage() {
         <SectionHeading id="intro">冷凍宅配弁当と置き配の関係</SectionHeading>
 
         <p className="text-sm mb-6 leading-relaxed">
-          近年、Amazon・楽天など通販の置き配が一般化したことで、「冷凍宅配弁当も置き配で受け取りたい」というニーズが高まっています。しかし、冷凍便には独自のルールがあります。
+          常温の荷物は置き配を選べる場合がありますが、冷凍便には別の決まりがあります。
         </p>
 
         <SubHeading>そもそも置き配とは？</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          置き配とは「指定の場所（玄関・宅配ボックス・物置など）に商品を置いて配達を完了する」配送方法です。常温・冷蔵・冷凍便で扱いが異なり、特に温度管理が必要な冷凍便は厳しいルールがあります。
+          置き配とは「指定の場所（玄関・宅配ボックス・物置など）に商品を置いて配達を完了する」配送方法です。常温の荷物と、冷蔵・冷凍のクール便では扱いが異なります。
         </p>
 
         <SubHeading>なぜ冷凍便は置き配が難しいのか</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          冷凍食品は<strong>−15℃以下の温度を維持する必要があり</strong>、玄関先に置くと夏場は数時間で品質が劣化します。そのため配送業者は、品質保持と食品衛生の観点から、冷凍便を「対面または宅配ボックスでの受け取り」に限定しているケースが大半を占めます。
+          冷凍便は、<strong>ヤマト運輸が−15℃以下、佐川急便が−18℃以下</strong>の温度帯で輸送しています。玄関先や通常の宅配ボックスでは、この温度を保てません。佐川急便は、品質を損なう懸念があるため、飛脚クール便を置き配サービスの対象外としています。
         </p>
 
         <SectionHeading id="rule">冷凍便（クール宅急便）の基本ルール</SectionHeading>
 
         <SubHeading>ヤマト運輸のクール宅急便</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          多くの冷凍宅配弁当サービスが利用しているヤマト運輸のクール宅急便は、<strong>原則として置き配の対象外</strong>です。これは温度管理上の理由によるもので、対面受取・宅配ボックス（保冷対応の場合のみ）・営業所留めなどでの受け取りが基本となります。最新の方針はヤマト運輸公式サイトでご確認ください。
+          ヤマト運輸は、<strong>クール宅急便では置き配サービスを利用できない</strong>と案内しています。受け取り方法ごとの可否は以下のとおりです。
         </p>
+
+        <ComparisonTable
+          headers={["受け取り方法", "クール宅急便", "補足"]}
+          rows={[
+            ["置き配", "利用不可", "玄関前・宅配ボックス・物置などへの置き配は対象外"],
+            ["ヤマト運輸営業所", "利用可", "本人確認証・印鑑・送り状番号がわかるものを持参"],
+            ["コンビニ・取扱店", "利用不可", "受け取り場所の変更先として選べない"],
+            ["宅配便ロッカー（PUDOステーション）", "利用不可", "受け取り場所の変更先として選べない"],
+            ["受け取り日時の変更", "利用可", "変更は3回まで"],
+            ["不在時の保管", "不在日を含め最大3日間", "営業所の冷蔵冷凍庫で保管（一部の品物は3日より短い場合あり）"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">※出典: ヤマト運輸公式サイト「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/send/services/cool/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">クール宅急便</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/drop-off/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">置き配サービス</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/change/place/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">受け取り場所を変更する</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/change/date/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">受け取り日時を変更する</a>」（2026年12月28日確認）</p>
 
         <SubHeading>佐川急便の飛脚クール便</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          佐川急便のクール便も同様の方針で、置き配の対象外とされることが多くなっています。各配送業者の最新の対応方針は公式サイトでご確認ください。
+          佐川急便も、<strong>飛脚クール便（冷蔵・冷凍）を置き配サービスの対象外</strong>としています（公式サイト「<a href="https://www.sagawa-exp.co.jp/okihai/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">置き配</a>」・2026年12月28日確認）。飛脚クール便には営業所受取サービスがありますが、利用できるかどうかは宅食サービスによって異なります。ワタミの宅食ダイレクトは、コンビニや営業所などの店舗での受け取りを行っていません。
         </p>
 
-        <SubHeading>例外:冷凍対応宅配ボックス</SubHeading>
+        <SubHeading>例外：冷凍対応の宅配ボックス</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          一部のマンションや戸建てに設置されている「保冷機能付き宅配ボックス」を利用する場合は、配送業者と事前合意があれば冷凍便を投函してもらえることもあります。お住まいの設備で対応可能か、配送業者と事前に確認するのがおすすめです。
+          三ツ星ファームは、不在時は「冷凍対応宅配ボックス以外でのお受け取りはできません」と案内しています。冷凍に対応していない宅配ボックスは利用できません。冷凍対応の設備がある場合も、利用できるかどうかを配送業者にご確認ください。
         </p>
 
         <SectionHeading id="services">主要サービスの置き配・不在時対応一覧</SectionHeading>
 
         <p className="text-sm mb-6 leading-relaxed">
-          以下は編集部が2026年5月時点で各社公式サイトを調査した内容です。<strong>最新の対応状況は必ず各社公式サイト・FAQで確認してください</strong>。
+          以下は、2026年12月28日に各社の公式サイトで確認した内容です。7社のうち、置き配を選べるのはまごころケア食（お得便7食セット・対象エリアのみ）です。
         </p>
 
         <ComparisonTable
-          headers={["サービス", "配送業者", "置き配対応（公式案内）"]}
+          headers={["サービス", "配送業者", "置き配・宅配ボックス", "不在時の扱い"]}
           rows={[
-            ["nosh", "ヤマト運輸のクール宅配便（一部地域は佐川急便・業者は選べない／公式FAQ・2026年10月13日確認）", "対面受取が基本（公式FAQ参照）"],
-            ["三ツ星ファーム", "ヤマト運輸クール宅急便", "対面受取が基本（公式FAQ参照）"],
-            ["食宅便", "ヤマト運輸のクール宅急便（常温商品の一部のみ佐川急便・日本郵便／公式ご利用ガイド・2026年10月13日確認）", "対面受取が基本（公式FAQ参照）"],
-            ["ワタミの宅食ダイレクト", "冷凍宅配便（佐川急便）", "対面受取が基本・不在時は不在伝票（公式FAQ・2026年10月12日確認）"],
-            ["DELIPICKS", "ヤマト運輸クール宅急便", "対面受取が基本（公式FAQ参照）"],
-            ["ウェルネスダイニング", "ヤマト運輸クール宅急便", "対面受取が基本（公式FAQ参照）"],
-            ["まごころケア食", "佐川急便またはヤマト運輸のクール冷凍便（公式FAQ・2026年10月13日確認）", "通常は対面受取（宅配BOX不可）。お得便7食セットのみ、対象エリアでは注文時に「置き配」を選べる（土曜20時〜日曜8時のお届け・公式ご利用ガイド）"],
+            ["nosh", "ヤマト運輸のクール宅配便（一部地域は佐川急便）", "不可。置き配・宅配ボックスとも対応せず、対面で受け取る", "保管期限を過ぎて返送された商品は廃棄。返金・再送は不可。ヤマト運輸の営業所止めは、支払い方法がクレジットカードかd払いの場合に利用可"],
+            ["三ツ星ファーム", "ヤマト運輸のクール宅急便", "不可。不在時は冷凍対応の宅配ボックス以外では受け取れない", "クール便の預かり期限は3日間。返送された商品は廃棄となり、商品代金と送料がかかる"],
+            ["食宅便", "ヤマト運輸のクール宅急便（常温商品の一部は佐川急便・日本郵便）", "よくある質問・ご利用ガイドに置き配の記載なし", "不在連絡票から再配達を依頼。保管期間は「商品出荷後、約1週間」と案内（ヤマト運輸の案内は不在日を含め最大3日間）"],
+            ["ワタミの宅食ダイレクト", "佐川急便の冷凍宅配便", "よくある質問に置き配の記載なし。コンビニ・営業所での受け取りは不可", "不在日を含め最大3日間保管。再配達の依頼は3回まで。返品されても商品代金がかかる"],
+            ["DELIPICKS", "ヤマト運輸のクール便", "不可。宅配ボックスには届けられず、対面で受け取る", "初回配達日を含む3日間保管。返送された商品は廃棄となり、返金は不可"],
+            ["ウェルネスダイニング", "ヤマト運輸", "宅配ボックスへの配達は不可。置き配の記載なし", "不在票から再配達を依頼"],
+            ["まごころケア食", "佐川急便またはヤマト運輸のクール冷凍便", "お得便7食セットのみ、対象エリアで置き配を選べる。宅配便で届く場合は宅配ボックス不可", "宅配便は不在票から再配達を依頼。置き配は配達完了を写真付きのメールで通知"],
           ]}
         />
 
-        <p className="text-sm mb-6 leading-relaxed">
-          上記は一般的な傾向であり、サービスごとの細かい運用方針や、自治体・住居形態（マンション・戸建て）による違い、配送業者の運用変更により対応が異なる場合があります。各社の最新情報をご確認ください。
-        </p>
+        <p className="text-xs text-warm-gray mb-6">※出典（2026年12月28日確認）: <a href="https://nosh.jp/faq/answer/37" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">nosh よくあるご質問</a>／<a href="https://faq.mitsuboshifarm.jp/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">三ツ星ファーム よくある質問</a>（「宅配ボックスでの受け取りはできますか？」「配送業者について」「商品が返送されてしまった」）／<a href="https://shokutakubin.com/shop/pages/faq.aspx" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">食宅便 よくある質問</a>／<a href="https://www.watami-takushoku-direct.jp/shop/faq" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ワタミの宅食ダイレクト よくある質問</a>／<a href="https://delipicks.zendesk.com/hc/ja/articles/16364536029081" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">DELIPICKS 配送について</a>／<a href="https://www.wellness-dining.com/faq/kikubari/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ウェルネスダイニング よくある質問</a>／まごころケア食 <a href="https://magokoro-care-shoku.com/faq.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">よくある質問</a>・<a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ご利用ガイド</a></p>
+
+        <SubHeading>まごころケア食の置き配の条件</SubHeading>
+        <ul className="list-disc list-inside space-y-1 text-sm mb-6">
+          <li>対象は「お得便7食セット」のみで、配達可能エリアの郵便番号の地域に限られます</li>
+          <li>火曜日までの注文分が、土曜日20時から日曜日8時までに届きます</li>
+          <li>置き場所は、玄関ドア前・宅配BOX・車庫・物置・建物内受付／管理人・その他から選べます</li>
+          <li>保冷剤を入れたクーラーボックスで届きます。配達日の午前10時までに冷凍庫へ移すよう案内されています</li>
+          <li>支払い方法はクレジットカードで、代金引換は利用できません</li>
+          <li>健康バランス食・糖質制限食・カロリー調整食・塩分制限食の置き配価格は税込2,482円です</li>
+        </ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">まごころケア食 ご利用ガイド</a>「置き配について」（2026年12月28日確認）。サービスの詳細は<Link href="/articles/magokoro-care-reviews/" className="text-accent hover:underline">まごころケア食の口コミ記事</Link>をご覧ください。</p>
 
         <SectionHeading id="receive-tips">不在時でも確実に受け取る5つの方法</SectionHeading>
 
         <SubHeading>方法1: 配送時間帯を細かく指定する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ヤマト運輸では時間帯指定が細かく選べます（午前中、14-16時、16-18時、18-20時、19-21時など)。在宅時間に合わせて時間帯を指定すれば、不在問題は大幅に軽減されます。マイページから配送時間帯を変更可能なサービスがほとんどです。
+          ヤマト運輸で指定できる時間帯は、午前中（8〜12時）、14〜16時、16〜18時、18〜20時、19〜21時です。在宅している時間に合わせて指定します。一部の地域では時間帯を指定できません。
         </p>
 
         <SubHeading>方法2: クロネコメンバーズの「お届け予定通知」を活用</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ヤマト運輸の<strong>クロネコメンバーズ</strong>に登録すると、配達予定日・時間帯がLINEまたはメールで事前通知されます。届く前に再配達依頼や受取場所変更が可能で、「気づいたら不在票が入っていた」というトラブルを防げます。
+          ヤマト運輸の<strong>クロネコメンバーズ</strong>に登録すると、お届け予定日時の通知をメール、公式アプリ、LINE、Yahoo! JAPANサービスで受け取れます。都合が悪い場合は、通知から受け取り日や時間帯を変更できます。利用には本人認証が必要です。
         </p>
 
-        <SubHeading>方法3: 宅急便受取場所変更サービスを利用</SubHeading>
+        <SubHeading>方法3: ヤマト運輸営業所での受け取りに変更する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ヤマト運輸では、発送後でも「営業所留め」「コンビニ受け取り」などに受取場所を変更できる<strong>「宅急便受取場所変更サービス」</strong>があります（一部条件あり）。仕事帰りに最寄り営業所で受け取るなど、柔軟な対応が可能です。
+          ヤマト運輸の荷物は、受け取り場所を変更できます。ただし、<strong>クール宅急便で選べるのは営業所のみ</strong>で、コンビニと宅配便ロッカー（PUDOステーション）は対象外です。営業所では、本人確認証、印鑑、送り状番号がわかるものを提示して受け取ります。
         </p>
 
         <SubHeading>方法4: 配送日を在宅日に指定する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          多くのサービスでは、マイページから次回配送日を変更できます。在宅が確実な日（土日、休日、リモートワーク日など）を指定すれば、不在問題そのものを回避できます。
+          次回の配送日は、各サービスのマイページで変更できます。DELIPICKSの変更期限は、お届け予定週の前週月曜日0時より前です。それ以降は、発送後に送り状番号を確認し、配送業者へ依頼します。
         </p>
 
         <SubHeading>方法5: 配送スキップを活用する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          長期不在（出張・旅行など）の場合は、次回配送のスキップ機能をご活用ください。多くのサービスでは「次回配送○日前まで」がスキップの締切となっています。詳しくは<Link href="/articles/hitorigurashi-osusume/" className="text-accent hover:text-accent-dark underline">一人暮らしにおすすめの宅食ランキング</Link>でも解説しています。
+          出張や旅行で長く不在にする場合は、次回配送のスキップ機能をご利用ください。食宅便の定期便は、次回お届け予定日の5日前までに手続きが必要です。詳しくは<Link href="/articles/hitorigurashi-osusume/" className="text-accent hover:text-accent-dark underline">一人暮らしにおすすめの宅食ランキング</Link>でも解説しています。
         </p>
 
         <SectionHeading id="delivery-box">宅配ボックス・指定場所配達の活用</SectionHeading>
 
-        <SubHeading>常温品の場合は宅配ボックス利用可</SubHeading>
+        <SubHeading>常温の荷物の場合</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          冷凍宅配弁当本体は対面受取が基本ですが、<strong>同梱されるパンフレット類などの常温品</strong>であれば宅配ボックス対応の場合があります。本体（冷凍便）は通常、別途の受け取りとなります。
+          ヤマト運輸と佐川急便の置き配では、玄関前や宅配ボックスなどを受け取り場所に指定できます。対象は常温の荷物で、<strong>冷凍の宅配弁当は指定できません</strong>。荷送人の意向により、常温の荷物でも置き配を選べない場合があります。
         </p>
 
         <SubHeading>冷凍対応宅配ボックス（保冷タイプ）</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          一部の新築マンションや、戸建て向けに販売されている<strong>保冷機能付き宅配ボックス</strong>を導入すれば、冷凍便も置き配できる可能性が広がります。ただし、配送業者・サービスとの事前合意が必要なため、お住まいの設備や条件で対応可能かを事前に確認してください。
+          確認した公式ページのうち、冷凍対応の宅配ボックスに触れているのは三ツ星ファームのみです。noshは、置き配と宅配ボックスのどちらにも対応せず、必ず対面で受け取るよう求めています。設備の有無だけで判断せず、申し込み前に各サービスの案内をご確認ください。
         </p>
 
-        <SubHeading>指定場所配達（メーターボックス・玄関先など）</SubHeading>
+        <SubHeading>置き配を利用したい場合の選択肢</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ヤマト運輸では一部の通常便で「指定場所配達」（玄関前・メーターボックス内など）に対応していますが、<strong>クール便は原則として対象外</strong>です。冷凍宅配弁当ではこのサービスを利用できないと考えるのが安全です。
+          冷凍便ではなく、自社のスタッフが届けるサービスでは、不在時の受け取りに対応している場合があります。ヨシケイは、クールBOXでの置き配に対応しています。詳細は<Link href="/articles/yoshikei-reviews/" className="text-accent hover:underline">ヨシケイの口コミ記事</Link>をご覧ください。
         </p>
 
         <SectionHeading id="redelivery">再配達の依頼手順と期限</SectionHeading>
 
         <SubHeading>不在票が入っていた場合の対応</SubHeading>
         <ol className="list-decimal list-inside space-y-1 text-sm mb-6">
-          <li>不在票のQRコードまたはURLにアクセス</li>
-          <li>再配達希望日・時間帯を選択</li>
-          <li>または配送業者のコールセンターに電話</li>
-          <li>クロネコメンバーズアプリからも依頼可能</li>
+          <li>不在連絡票で、配送業者と送り状番号を確認する</li>
+          <li>インターネット、自動受付電話（24時間受付）、担当ドライバーまたはサービスセンターへの電話のいずれかで依頼する（ヤマト運輸の場合）</li>
+          <li>希望する日と時間帯を指定する</li>
         </ol>
+        <p className="text-sm mb-6 leading-relaxed">
+          ヤマト運輸の自動受付電話では、当日の再配達を依頼できるのは17時40分までです。希望する時間帯によって、受付の締切は早くなります（午前中は当日7時、14〜18時は12時40分まで）。
+        </p>
+        <p className="text-xs text-warm-gray mb-6">※出典: ヤマト運輸公式サイト「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">受け取る</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/redelivery/auto.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">自動受付で再配達依頼</a>」（2026年12月28日確認）</p>
 
         <SubHeading>再配達依頼の期限</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ヤマト運輸の場合、再配達依頼の期限は<strong>初回配達日から原則7日間</strong>です（最新の規定は公式サイトで確認）。期限を過ぎると差出人（宅配弁当サービス側）に返送され、再配送には別途料金が発生することもあります。
+          クール便の保管期間は、常温の荷物より短く設定されています。ヤマト運輸のクール宅急便は、<strong>不在日を含め最大3日間</strong>です。ワタミの宅食ダイレクトが利用する佐川急便の冷凍宅配便も、不在日を含め最大3日間です。期間を過ぎると、商品は発送元に返送されます。noshとDELIPICKSは、返送された商品を廃棄し、返金は行わないと案内しています。三ツ星ファームも、返送された商品は廃棄となり、商品代金と送料がかかるとしています。
         </p>
 
         <SubHeading>確実に受け取るための事前対策</SubHeading>
         <ul className="list-disc list-inside space-y-1 text-sm mb-6">
-          <li>クロネコメンバーズに事前登録しておく</li>
+          <li>クロネコメンバーズに登録し、お届け予定通知を設定する</li>
           <li>マイページから配送日時を在宅日に変更する</li>
           <li>長期不在時はスキップ機能を使う</li>
-          <li>同居家族や友人に代理受取を依頼する</li>
+          <li>不在連絡票が入った場合は、当日中に再配達を依頼する</li>
         </ul>
 
         <SectionHeading id="faq">よくある質問（FAQ）</SectionHeading>
@@ -401,13 +427,13 @@ export default function OkihaiTaiouTakuhaiBentoPage() {
 
         <div className="bg-cream rounded-xl p-6 mb-8">
           <p className="text-sm leading-relaxed mb-4">
-            冷凍宅配弁当の置き配対応は、品質保持の観点から<strong>基本的に対象外</strong>と考えるのが現状です。各サービス・配送業者ともに、対面受取または宅配ボックス（保冷対応の場合のみ）での受け取りを推奨しています。
+            ヤマト運輸のクール宅急便と佐川急便の飛脚クール便は、いずれも<strong>置き配の対象外</strong>です。確認した7社のうち、置き配を選べるのは、まごころケア食のお得便7食セット（対象エリアのみ）です。
           </p>
           <p className="text-sm leading-relaxed mb-4">
-            ただし、不在時の対応として<strong>(1)時間帯指定の細分化、(2)クロネコメンバーズの活用、(3)受取場所変更サービス、(4)配送日の在宅日指定、(5)スキップ機能</strong>の5つを組み合わせれば、共働き家庭でも一人暮らしでも問題なく受け取れます。
+            不在が多い場合は、<strong>(1)時間帯の指定、(2)お届け予定通知の設定、(3)ヤマト運輸営業所での受け取り、(4)在宅日への配送日の変更、(5)スキップ機能</strong>の5つをご利用ください。コンビニ受け取りは、クール宅急便では利用できません。
           </p>
           <p className="text-sm leading-relaxed">
-            申し込み前に必ず<strong>各サービスの配送FAQ・ヤマト運輸公式サイト</strong>で最新の方針を確認してください。万が一受け取れない場合の対応もあらかじめ理解しておくと、安心して長期利用できます。
+            クール便の保管期間は、不在日を含めて最大3日間です。申し込み前に、<strong>各サービスの配送に関するよくある質問</strong>で、受け取れなかった場合の扱いをご確認ください。
           </p>
         </div>
 
