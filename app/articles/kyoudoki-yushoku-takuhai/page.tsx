@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "共働き世帯の平日夕食に宅配弁当を使う：選び方とラクになる運用術【2026年版】";
 const ARTICLE_DESCRIPTION =
-  "共働きで平日の夕食づくりがしんどい——そんな世帯に宅配弁当を取り入れるコツを解説します。時短・作り置き不要・冷凍ストック・置き配・子どもと食べる場合の注意まで、実用視点で選び方と運用方法を整理します。料金・キャンペーンは変動するため、最新は各公式サイトでご確認ください。";
+  "共働きで平日の夕食づくりがしんどい——そんな世帯に宅配弁当を取り入れるコツを解説します。時短・作り置き不要・冷凍ストック・不在時の受け取り・子どもと食べる場合の注意まで、実用視点で選び方と運用方法を整理します。料金・キャンペーンは変動するため、最新は各公式サイトでご確認ください。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/kyoudoki-yushoku-takuhai/";
 
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-06-14T00:00:00+09:00",
-    modifiedTime: "2026-06-14T00:00:00+09:00",
+    modifiedTime: "2026-12-29T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -42,7 +42,7 @@ const faqData = [
   {
     question: "受け取れない時間に届く場合はどうすればいい？",
     answer:
-      "サービスによっては、宅配ボックスや玄関前への置き配に対応している場合があります。冷凍タイプは宅配便で届くものが多く、再配達や日時指定を活用できることもあります。冷蔵・常温タイプは食品の性質上、受け取り方法に制約があることもあるため、置き配や留め置きの可否は事前に確認が必要です。受け取り方法の詳細は時期・地域・サービスで異なるため、最新は各公式サイトでご確認ください。",
+      "冷凍タイプの多くはクール便で届き、クール便は原則として置き配を利用できません（ヤマト運輸・佐川急便とも対象外。2026年12月29日に公式サイトで確認）。在宅できる日時を指定し、不在だった場合は再配達を依頼します。ヤマト運輸のクール宅急便の保管期間は、不在日を含め最大3日間です。まごころケア食のお得便7食セットのように、対象エリアに限り置き配を選べる商品もあります。",
   },
   {
     question: "子どもと一緒に食べても大丈夫？",
@@ -211,7 +211,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-06-14T00:00:00+09:00",
-    dateModified: "2026-06-14T00:00:00+09:00",
+    dateModified: "2026-12-29T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -283,7 +283,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
         </div>{/* /subhead */}
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mb-6 text-xs leading-relaxed">
-          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。本記事は宅配弁当の一般的な選び方・運用方法を解説するものです。<strong>料金・キャンペーン・配送方法・対応エリアは時期や地域で変動</strong>するため、具体的な内容は断定せず、最新・正確な情報は各サービスの公式サイトでご確認ください。
+          <strong>この記事について：</strong>当ページから各社公式サイトへのリンクは通常のリンクで、アフィリエイト広告ではありません。本記事は宅配弁当の一般的な選び方・運用方法を解説するものです。<strong>料金・キャンペーン・配送方法・対応エリアは時期や地域で変動</strong>するため、具体的な内容は断定せず、最新・正確な情報は各サービスの公式サイトでご確認ください。
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -322,7 +322,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
           <ul className="list-disc list-inside space-y-1">
             <li><strong>平日すべてではなく「しんどい曜日」から</strong>始めると続けやすい</li>
             <li>受け取り時間が読めないなら<strong>冷凍ストック型</strong>が扱いやすい</li>
-            <li><strong>置き配・宅配ボックス</strong>の活用で受け取りストレスを減らす</li>
+            <li>冷凍便は原則<strong>置き配の対象外</strong>。在宅できる日時の指定が基本</li>
             <li>子どもと食べるなら<strong>味付け・量・アレルギー表示</strong>を要確認</li>
             <li>料金・配送・エリアは<strong>時期で変動</strong>するため公式で要確認</li>
           </ul>
@@ -377,7 +377,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
           headers={["観点", "冷凍タイプ", "冷蔵・常温タイプ"]}
           rows={[
             ["届き方", "まとめて宅配便で届くことが多い", "日替わりで届くことが多い"],
-            ["受け取り", "日時指定・置き配を使いやすい", "受け取りに制約があることも"],
+            ["受け取り", "日時指定が基本（クール便は原則置き配不可）", "自社配達では専用ボックスで届くサービスもある"],
             ["ストック性", "高い(好きな日に温める)", "低い(基本はその日に消費)"],
             ["向く共働き世帯", "帰宅時間が不規則・読めない", "受け取り時間が安定している"],
           ]}
@@ -389,7 +389,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
         </div>
 
         <p className="text-sm mb-6 leading-relaxed">
-          送料も判断材料になります。冷凍宅配は送料がかかるサービスもあれば、条件付きで送料がかからないサービスもあります。送料無料の選択肢を知りたい方は<Link href="/articles/souryou-yasui-ranking/" className="text-accent underline">送料無料の冷凍宅配弁当のまとめ</Link>もあわせてご覧ください(条件は時期で変わるため最新は公式で確認)。
+          送料も判断材料になります。冷凍宅配は送料がかかるサービスもあれば、条件付きで送料がかからないサービスもあります。各社の送料を比べたい方は<Link href="/articles/souryou-yasui-ranking/" className="text-accent underline">宅配弁当の送料が安いランキング</Link>もあわせてご覧ください(条件は時期で変わるため最新は公式で確認)。
         </p>
 
         {/* ===== 受け取り ===== */}
@@ -399,10 +399,18 @@ export default function KyoudokiYushokuTakuhaiPage() {
           共働き世帯にとって、配送物の受け取りは意外と大きなハードルです。日中は家にいないことが多く、再配達のやり取りが負担になりがちです。
         </p>
 
-        <SubHeading>置き配・宅配ボックスを活用する</SubHeading>
-        <p className="text-sm mb-6 leading-relaxed">
-          サービスによっては、宅配ボックスや玄関前への<strong>置き配に対応</strong>している場合があります。冷凍タイプは宅配便で届くことが多く、日時指定や置き配指定を組み合わせると受け取りのストレスを減らせます。ただし、食品の性質上、置き配の可否や条件はサービス・地域によって異なります。詳しくは<Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent underline">置き配対応の宅配弁当の解説</Link>も参考にしてください。
+        <SubHeading>冷凍便は原則として置き配を利用できない</SubHeading>
+        <p className="text-sm mb-4 leading-relaxed">
+          冷凍の宅配弁当の多くは、クール便で届きます。<strong>ヤマト運輸のクール宅急便と佐川急便の飛脚クール便は、いずれも置き配サービスの対象外</strong>です。noshも、置き配や宅配ボックスへの配送には対応せず、対面での受け取りを求めています。不在だった場合は、不在連絡票から再配達を依頼します。ヤマト運輸のクール宅急便の保管期間は、不在日を含め最大3日間です。受け取り場所の変更先としてヤマト運輸の営業所は選べますが、コンビニと宅配便ロッカー（PUDOステーション）は選べません。
         </p>
+        <p className="text-xs text-warm-gray mb-6">※出典（2026年12月29日確認）: ヤマト運輸「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/send/services/cool/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">クール宅急便</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/drop-off/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">置き配サービス</a>」「<a href="https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/change/place/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">受け取り場所を変更する</a>」／佐川急便「<a href="https://www.sagawa-exp.co.jp/okihai/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">置き配</a>」／<a href="https://nosh.jp/faq/answer/37" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">nosh よくあるご質問</a></p>
+
+        <SubHeading>不在でも受け取れるサービス</SubHeading>
+        <ul className="text-sm space-y-2 mb-4 list-disc list-inside leading-relaxed">
+          <li><strong>まごころケア食（お得便7食セット）</strong>：対象エリアに限り、注文時に置き配を選べます。火曜日までの注文分が、土曜日20時から日曜日8時までに届きます。配達日の午前10時までに冷凍庫へ移すよう案内されています</li>
+          <li><strong>ヨシケイ</strong>：不在の家庭に鍵付きの「あんしんBOX」を貸し出し、その中に食材を届けます。設置場所は利用開始時に担当者と相談します</li>
+        </ul>
+        <p className="text-xs text-warm-gray mb-6">※出典（2026年12月29日確認）: <a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">まごころケア食 ご利用ガイド</a>／<a href="https://yoshikei-dvlp.co.jp/faq/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ヨシケイ よくあるご質問</a>。各社の対応は<Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent underline">置き配対応の宅配弁当の解説</Link>にまとめています。</p>
 
         <SubHeading>受け取り日時をコントロールする</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
@@ -448,8 +456,19 @@ export default function KyoudokiYushokuTakuhaiPage() {
 
         <SubHeading>頼まない週はスキップする</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          余裕のある週は自炊に戻し、忙しい週だけ利用する——そんな柔軟な使い方も可能です。サービスによっては配送のスキップや停止ができます。スキップの手順や締め日はサービスごとに異なるため、<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅配弁当のスキップ方法の解説</Link>も参考に、申し込み前に条件を確認しておきましょう。
+          余裕のある週は自炊に戻し、忙しい週だけ利用する——そんな柔軟な使い方も可能です。サービスによっては配送のスキップや停止ができます。手続きの締切は、次のとおりサービスごとに異なります。
         </p>
+        <ComparisonTable
+          headers={["サービス（定期便）", "変更・お休みの締切（公式の案内）"]}
+          rows={[
+            ["nosh", "お届け日の4〜5日前（地域により異なる）"],
+            ["食宅便", "次回お届け予定日の5日前まで"],
+            ["まごころケア食", "次回お届け日の6日前16時まで"],
+            ["ワタミの宅食ダイレクト", "お届け予定日の4〜6日前まで（地域により異なる）。定期購入は3回以上のお届けが条件"],
+            ["ウェルネスダイニング", "次回お届け予定日の1週間前まで"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">※出典（2026年12月29日確認）: <a href="https://nosh.jp/faq/answer/13" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">nosh</a>／<a href="https://shokutakubin.com/shop/pages/faq.aspx" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">食宅便</a>／<a href="https://magokoro-care-shoku.com/faq.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">まごころケア食</a>／<a href="https://www.watami-takushoku-direct.jp/shop/faq" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ワタミの宅食ダイレクト</a>／<a href="https://www.wellness-dining.com/faq/kikubari/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ウェルネスダイニング</a>の各公式サイト。ほかのサービスの期限は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅配弁当の料金白書</Link>に掲載しています。</p>
 
         {/* ===== 料金 ===== */}
         <SectionHeading id="ryoukin">料金の考え方（具体額は公式で確認）</SectionHeading>
@@ -490,7 +509,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
             共働き世帯が宅配弁当を平日夕食に取り入れるコツは、<strong>すべてを置き換えようとせず、しんどい曜日から仕組みでラクにする</strong>ことです。献立・買い物・調理・片付けという複数の手間を一度に削れるのが、宅配弁当の大きな価値です。
           </p>
           <p className="mb-3">
-            帰宅時間が読めないなら<strong>冷凍ストック型＋置き配</strong>が扱いやすく、子どもと食べるなら<strong>味付け・量・アレルギー表示</strong>にご配慮ください。頼まない週はスキップするなど、無理なく続けられる形を探すことをおすすめします。
+            帰宅時間が読めないなら、在宅できる日にまとめて受け取る<strong>冷凍ストック型</strong>が扱いやすく、子どもと食べるなら<strong>味付け・量・アレルギー表示</strong>にご配慮ください。頼まない週はスキップするなど、無理なく続けられる形を探すことをおすすめします。
           </p>
           <p>
             料金・配送・対応エリアは<strong>時期や地域で変動</strong>します。当サイトでは正確性を優先し、価格は断定しません。最新・正確な情報は、必ず各サービスの公式サイトでご確認ください。
@@ -504,7 +523,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
           </Link>
           <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/souryou-yasui-ranking/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
-            送料無料の冷凍宅配弁当
+            宅配弁当の送料が安いランキング
           </Link>
           <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
@@ -512,7 +531,7 @@ export default function KyoudokiYushokuTakuhaiPage() {
           </Link>
           <span className="text-warm-gray text-sm mx-2">|</span>
           <Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent hover:text-accent-dark underline font-medium text-sm">
-            宅配弁当のスキップ方法
+            宅配弁当の料金白書（解約・変更の期限）
           </Link>
         </div>
 

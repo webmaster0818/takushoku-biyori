@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-26T00:00:00+09:00",
+    modifiedTime: "2026-12-29T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -35,12 +35,12 @@ const faqData = [
   {
     question: "1週間セットと2週間セットはどちらを選ぶべき？",
     answer:
-      "1週間セット(7食)は通常価格6,180円、2週間セット(14食)は通常価格12,200円です(いずれも税込・2026年12月23日に公式サイトで確認)。商品代だけなら1食あたり単価はほぼ同等ですが、単品購入の送料(クール便800円)は1回1万円(税込)以上で無料になるため、単品購入では2週間セットは送料無料・1週間セットは送料800円がかかります(送料込みで1食約871円と約997円)。定期購入のクール便送料は600円で、同じく1回1万円(税込)以上は無料のため、送料込みの1食は1週間セットが約924円、2週間セットが約828円です。冷凍庫スペースに余裕があり継続前提なら2週間セットの方が受取回数が減って楽です。試したい方は1週間セットから始めるのが無難です。",
+      "1週間セット(7食)は通常価格6,180円、2週間セット(14食)は通常価格12,200円です(いずれも税込・2026年12月29日に公式サイトで確認)。商品代だけなら1食あたり単価はほぼ同等ですが、単品購入の送料(クール便800円)は1回1万円(税込)以上で無料になるため、単品購入では2週間セットは送料無料・1週間セットは送料800円がかかります(送料込みで1食約871円と約997円)。定期購入のクール便送料は600円で、同じく1回1万円(税込)以上は無料のため、送料込みの1食は1週間セットが約924円、2週間セットが約828円です。冷凍庫スペースに余裕があり継続前提なら2週間セットの方が受取回数が減って楽です。試したい方は1週間セットから始めるのが無難です。",
   },
   {
     question: "定期購入の縛りはありますか？解約はできますか？",
     answer:
-      "公式サイトによると、定期購入は通常価格から5%OFFで、3回以上続けて利用することが前提です。お届け日の変更やお休み(スキップ)は次回お届け予定日の10日前までにマイページから、解約は10日前までにマイページ内のお問い合わせフォームまたは電話で連絡します。3回未満の解約について、商品ページと定期購入制度のご案内は「既購入分は通常購入価格との差額を支払う」としていますが、同じご案内の解約手続きの欄には「ご利用3回以内は受け付けない」とあり、表現が異なります(2026年12月23日確認)。申込前に公式サイトの「定期購入制度のご案内」を確認してください。",
+      "公式サイトによると、定期購入は通常価格から5%OFFで、3回以上続けて利用することが前提です。お届け日の変更やお休み(スキップ)は次回お届け予定日の10日前までにマイページから、解約は10日前までにマイページ内のお問い合わせフォームまたは電話で連絡します。3回未満の解約について、商品ページと定期購入制度のご案内は「既購入分は通常購入価格との差額を支払う」としていますが、同じご案内の解約手続きの欄には「ご利用3回以内は受け付けない」とあり、表現が異なります(2026年12月29日確認)。申込前に公式サイトの「定期購入制度のご案内」を確認してください。",
   },
   {
     question: "サポートミールはRIZAPに通っていなくても買えますか？",
@@ -50,7 +50,7 @@ const faqData = [
   {
     question: "メニューはどんな種類がありますか？飽きませんか？",
     answer:
-      "1週間セットはA・B・お肉・お魚、2週間セットはAB・AD・BDの組み合わせが用意されています(2026年12月23日・公式)。チーズハンバーグ、デミグラスソース、焼き魚、トマトソース、鶏肉料理など多彩なメニューがあり、洋食寄りの構成が中心です。最新のラインナップは公式サイトで確認してください。",
+      "1週間セットはA・B・お肉・お魚、2週間セットはAB・AD・BDの組み合わせが用意されています(2026年12月29日・公式)。チーズハンバーグ、デミグラスソース、焼き魚、トマトソース、鶏肉料理など多彩なメニューがあり、洋食寄りの構成が中心です。最新のラインナップは公式サイトで確認してください。",
   },
 ];
 
@@ -74,7 +74,7 @@ function TableOfContents() {
     { id: "price", label: "料金プランと定期購入の仕組み" },
     { id: "good-reviews", label: "サポートミールの良い口コミ・評判" },
     { id: "bad-reviews", label: "サポートミールの悪い口コミ・評判" },
-    { id: "merits", label: "口コミから分かるメリット5つ" },
+    { id: "merits", label: "口コミと公式情報から分かるメリット5つ" },
     { id: "demerits", label: "注意すべきデメリット3つ" },
     { id: "recommend", label: "サポートミールがおすすめな人・おすすめしない人" },
     { id: "comparison", label: "nosh・三ツ星ファームとの比較" },
@@ -169,7 +169,7 @@ export default function RizapSupportMealReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-26T00:00:00+09:00",
+    dateModified: "2026-12-29T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -234,8 +234,8 @@ export default function RizapSupportMealReviewsPage() {
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">RIZAPサポートミールが向いている方</p>
           <div className="grid sm:grid-cols-2 gap-3 text-sm leading-relaxed mb-4">
-            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p><ul className="space-y-1 list-disc list-inside"><li>1食糖質9.5〜12gの厳格な低糖質設計（販売中の全セットで12g以下）</li><li>RIZAPメソッド準拠の栄養設計でタンパク質を意識した構成</li><li>洋食系メニューの味のクオリティが高く満足感がある</li></ul></div>
-            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>1食800円台と宅配弁当としては価格が高め</li><li>糖質制限が不要な人やコスパ重視の人には割高</li><li>主食を抑えた設計のためボリュームに物足りなさを感じる場合がある</li></ul></div>
+            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p><ul className="space-y-1 list-disc list-inside"><li>1食糖質9.5〜12gの厳格な低糖質設計（販売中の全セットで12g以下）</li><li>RIZAPメソッド準拠の栄養設計でタンパク質を意識した構成</li><li>主菜や副菜の味を評価する実食レビューがある</li></ul></div>
+            <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 注意したい点</p><ul className="space-y-1 list-disc list-inside"><li>1食800円台と宅配弁当としては価格が高め</li><li>糖質制限が不要な人やコスパ重視の人には割高</li><li>ごはんを減らす場合は、量が物足りない可能性がある</li></ul></div>
           </div>
           <p className="text-xs text-warm-gray mb-4">※料金・送料・キャンペーンは時期により変動します。最新の正確な金額は公式サイトでご確認ください。</p>
           <a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">RIZAPサポートミール 公式サイトで最新の料金・お試しを見る →</a>
@@ -285,7 +285,7 @@ export default function RizapSupportMealReviewsPage() {
 
         <SectionHeading id="price">料金プランと定期購入の仕組み</SectionHeading>
 
-        <SubHeading>料金体系(2026年12月23日・公式確認)</SubHeading>
+        <SubHeading>料金体系(2026年12月29日・公式確認)</SubHeading>
         <ComparisonTable
           headers={["セット", "通常価格(税込)", "定期価格(税込)", "1食あたり目安(送料込み)"]}
           rows={[
@@ -315,53 +315,53 @@ export default function RizapSupportMealReviewsPage() {
         <SectionHeading id="good-reviews">サポートミールの良い口コミ・評判</SectionHeading>
 
         <p className="text-sm mb-6 leading-relaxed">
-          SNS・口コミサイト・ECサイトのレビューで多く見られるポジティブな声を、4テーマに整理しました。本記事では架空のユーザー名・架空レビューは掲載せず、評判の傾向のみを要約しています。
+          出典を確認できる公式のモニターアンケートと、第三者メディアの実食レビューをもとに整理しました。いずれも2026年12月29日に出典ページを確認しています。当サイトでは実食を行っていません。実食レビューには数年前のものやリニューアル前のセットのものが含まれ、現在のメニューと異なる場合があります。
         </p>
 
-        <SubHeading>1. 糖質量が低い</SubHeading>
+        <SubHeading>1. 継続意向と栄養バランスの満足度が高い</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          全メニュー糖質9.5〜12gという数値は、糖質30g以下・25g以下を基準とする宅配弁当より低い水準です。<strong>「ケトジェニック中でも安心して食べられる」「糖質計算が一気に楽になった」</strong>という評価が目立ちます。糖質制限ダイエッターからの信頼が厚いサービスです。
+          公式のモニターアンケート（2021年1〜2月・72名）では、「続けたい」と回答した人が96%、栄養バランスを「とてもバランスが良かった」「バランスが良かった」と回答した人が100%でした（<a href="https://shop.rizap.jp/shop/pages/supportmeal_c.aspx" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">RIZAP公式の商品ページ</a>）。販売元による調査で、実施から時間が経過している点にはご留意ください。
         </p>
 
-        <SubHeading>2. 味のクオリティが高い(洋食メニュー強い)</SubHeading>
+        <SubHeading>2. 主菜や副菜の味を評価する実食レビューがある</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          チーズハンバーグ・デミグラスソース・トマトソースなど洋食系メニューが充実しており、<strong>「低糖質とは思えない味」「冷凍弁当とは思えない満足感」</strong>といった評価が散見されます。糖質制限中の食事が「我慢」にならない点で支持を集めています。
+          <a href="https://exidea.co.jp/blog/meal/home-meal/rizap/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">HonNeの実食レビュー</a>（リニューアル前の1週間セットA）は、チーズ入りハンバーグのやわらかさや、副菜の味とボリュームを評価しています。<a href="https://inaka-kurashi.co.jp/takushoku/rizapsupportmeal/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">おいしい宅食の1週間セットBの実食レビュー</a>も、味を良い点に挙げています。
         </p>
 
-        <SubHeading>3. RIZAPブランドの安心感</SubHeading>
+        <SubHeading>3. 量に満足した人が多い</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          「結果にコミットする®」で培われた食事管理ノウハウが反映されているという信頼感から、「<strong>RIZAPが作っているなら間違いない</strong>」という心理的安心感も大きな要素です。ダイエットを真剣に行いたい層から選ばれる理由になっています。
+          同じ公式アンケートでは、ボリュームに「とても満足」「満足」と回答した人が89%でした。<a href="https://deliciousplus.jp/rizap-supportmeal-review/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">deliciousplusの実食レビュー</a>は、茶碗7分目のごはんと合わせて、レビュー担当者にはちょうどよい量だったと記しています。
         </p>
 
-        <SubHeading>4. 主菜+副菜のバランスが良い</SubHeading>
+        <SubHeading>4. 冷凍庫に収納しやすい</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          1食の中に主菜とサイドが組み合わされており、「<strong>1食で必要な栄養が完結する</strong>」感覚があるという声があります。糖質を抑えながらタンパク質と野菜をバランスよく取れる設計です。
+          <a href="https://deliciousplus.jp/rizap-supportmeal-review/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">deliciousplusの実食レビュー</a>は、容器が正方形で縦にも収納しやすく、14食を注文しても冷凍庫の半分ほどに収まりそうだと記しています。
         </p>
 
         <SectionHeading id="bad-reviews">サポートミールの悪い口コミ・評判</SectionHeading>
 
-        <SubHeading>1. 1食あたり800円超で高い</SubHeading>
+        <SubHeading>1. 価格が高い</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          通常価格で1食871〜883円。定期購入でも828〜839円と、宅配弁当としては高めです。「<strong>毎日使うには財布に厳しい</strong>」「ご褒美ランチくらいの感覚」という声が目立ちます。糖質を抑えた分の価格と考えるか、ほかの低糖質コースと比べるかで評価が分かれます。
+          <a href="https://exidea.co.jp/blog/meal/home-meal/rizap/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">HonNeの実食レビュー</a>と<a href="https://inaka-kurashi.co.jp/takushoku/rizapsupportmeal/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">おいしい宅食の1週間セットBの実食レビュー</a>は、いずれも価格の高さを指摘する口コミを紹介しています。2026年12月29日時点の公式価格では、商品代のみで1食871〜883円、定期購入で828〜839円です。
         </p>
 
-        <SubHeading>2. 定期購入の3回継続条件がハードル</SubHeading>
+        <SubHeading>2. 解凍にムラが出ることがある</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          定期5%OFFは魅力ですが「<strong>3回継続が条件なのが気軽に始めにくい</strong>」という声があります。試したい場合は1週間セットを都度購入で1回試してから定期に切り替えるのが安全です。
+          <a href="https://inaka-kurashi.co.jp/takushoku/rizapsupportmeal/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">おいしい宅食の1週間セットBの実食レビュー</a>は、解凍に差があり、加熱の加減が難しいという口コミを紹介しています。<a href="https://oishi-takushoku.com/raizap-yaseta/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">おいしい宅食の1週間分の実食レビュー</a>も、卵や豆などの副菜が硬くなりやすかったと記しています。
         </p>
 
-        <SubHeading>3. 量が少なく感じる場合がある</SubHeading>
+        <SubHeading>3. 食べ方によっては物足りない</SubHeading>
         <p className="text-sm mb-4 leading-relaxed">
-          糖質制限の設計上、糖質源となる主食(ご飯・パン)を抑えているため、<strong>「ボリュームに物足りなさを感じることがある」</strong>という声もあります。サラダや汁物を追加するか、おかずをご飯とセットで食べるのではなく単体で食べる前提で運用するのがおすすめです。
+          <a href="https://oishi-takushoku.com/raizap-yaseta/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">おいしい宅食の1週間分の実食レビュー</a>は、ごはんや味噌汁があれば十分な量とする一方、ごはんを減らす場合は人によって物足りない可能性があるとしています。味付けについては、全体的に薄めと記しています。
         </p>
 
-        <SectionHeading id="merits">口コミから分かるメリット5つ</SectionHeading>
+        <SectionHeading id="merits">口コミと公式情報から分かるメリット5つ</SectionHeading>
 
         {[
           { num: 1, title: "どのセットでも糖質が12g以下", text: "1食あたりの糖質は9.5〜12gで、nosh（30g以下）や三ツ星ファーム（25g以下・一部除く）の基準を下回ります。食宅便の低糖質セレクト（10g以下）、ウェルネスダイニングの糖質＆カロリー制限（15g以下）、ライフミールの糖質15g基準（掲載38品で6.6〜14.7g）と並ぶ、糖質を厳しめに抑えた選択肢です（食宅便・ウェルネスダイニング・ライフミールは2026年12月25日に公式サイトで確認）。" },
-          { num: 2, title: "メイン料理の味付けが本格的", text: "洋食系メニューの完成度が高く、「健康食=味気ない」のイメージを覆します。デミグラス・トマトソース・チーズなど、糖質制限中に食べづらいメニューも糖質を抑えながら再現されている点が秀逸です。" },
+          { num: 2, title: "メイン料理の味付けが本格的", text: "チーズ入りハンバーグ、デミグラスソースハンバーグ、チキンのトマトソースがけなど、糖質制限中に選びにくいメニューも、糖質を抑えて用意されています。" },
           { num: 3, title: "セットの組み合わせを選べる", text: "セットA/B/AB/AD/BDなど複数のラインナップから自分の好みに合うメニューを選択可能。「全部和食」「全部洋食」と偏らず、バリエーション豊富に楽しめます。" },
-          { num: 4, title: "RIZAPメソッドへの信頼感", text: "ダイエット業界における実績ある企業のメソッドが反映されているため、食事管理に迷いがあった方ほど安心して利用できる点が強みです。「指示通りに食べていれば結果が出る」という心理的支柱になります。" },
+          { num: 4, title: "RIZAPメソッドへの信頼感", text: "RIZAPの食事管理の考え方をもとに作られているため、食事の内容を自分で組み立てるのが難しい方の選択肢になります。" },
           { num: 5, title: "パッケージが小さめで冷凍庫を圧迫しにくい", text: "1週間セット210×180mm、2週間セット210×360mmと比較的コンパクト。家庭用冷凍庫でも複数週分をストックしやすいサイズ感です。" },
         ].map((merit) => (
           <div key={merit.num} className="flex gap-4 mb-5">
@@ -378,7 +378,7 @@ export default function RizapSupportMealReviewsPage() {
         {[
           { num: 1, title: "1食単価が高め(800円台)", text: "コスパを重視する方にとっては負担が大きくなります。「全食置き換え」よりも「夕食だけ」「平日5日だけ」など部分置き換えで運用すると財布へのダメージを抑えられます。" },
           { num: 2, title: "定期購入は3回継続条件", text: "定期割引を受けるには3回継続が原則です。試したい場合は都度購入で1セット試してから定期に移行するのが安全です。短期で離脱したい人は注意が必要です。" },
-          { num: 3, title: "送料・配送条件は公式確認必須", text: "送料は全国一律で、クール便は単品購入800円・定期購入600円、いずれも1回1万円(税込)以上は無料です(2026年12月23日・公式)。1週間セットは1万円に届かないため送料がかかり、送料込みの1食は単品で約997円、定期で約924円になります。冷凍商品は代金引換を利用できません。" },
+          { num: 3, title: "送料・配送条件は公式確認必須", text: "送料は全国一律で、クール便は単品購入800円・定期購入600円、いずれも1回1万円(税込)以上は無料です(2026年12月29日・公式)。1週間セットは1万円に届かないため送料がかかり、送料込みの1食は単品で約997円、定期で約924円になります。冷凍商品は代金引換を利用できません。" },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
             <span className="flex-shrink-0 w-8 h-8 bg-red-500 text-white rounded-full flex items-center justify-center text-sm font-bold">{demerit.num}</span>
