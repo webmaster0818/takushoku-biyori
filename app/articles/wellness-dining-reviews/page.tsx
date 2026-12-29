@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-16T00:00:00+09:00",
-    modifiedTime: "2026-12-27T00:00:00+09:00",
+    modifiedTime: "2026-12-29T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -108,7 +108,7 @@ const faqData = [
   {
     question: "ウェルネスダイニングにおせちはある？",
     answer:
-      "あります。「制限食おせち2027」として、たんぱく＆塩分調整・糖質＆カロリー制限・塩分制限・栄養バランスの4種類（冷凍・1人前）が販売されています。価格は税込12,938円（栄養バランスおせちは14,018円）です。このうち糖質＆カロリー制限と栄養バランスの2種類は、2026年12月25日の時点で完売しています。残るたんぱく＆塩分調整と塩分制限は、12月28日（月）10:00まで受付が延長されています。塩分制限は「残りわずか」で、注文は電話で受け付けると表示されています。ただし12月16日（水）10:00以降の注文は12月25日（金）以降の最短のお届けとなり、注文後の変更・キャンセルはできません。食べる48時間前に冷蔵庫へ移して解凍します（公式の特設ページと各商品ページ・2026年12月25日確認）。",
+      "2027年分は完売しています。「制限食おせち2027」のたんぱく＆塩分調整・糖質＆カロリー制限・塩分制限・栄養バランスの4種類（冷凍・1人前）は、公式の特設ページですべて「完売御礼」と表示されています。やわらかいおせちの2種類も同じ表示です（2026年12月29日確認）。販売時の価格は税込12,938円（栄養バランスおせちは14,018円）でした。",
   },
   {
     question: "電話で注文・相談できる時間は？",
@@ -247,7 +247,7 @@ export default function WellnessDiningReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-04-16T00:00:00+09:00",
-    dateModified: "2026-12-27T00:00:00+09:00",
+    dateModified: "2026-12-29T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -282,7 +282,7 @@ export default function WellnessDiningReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-16">公開: 2026年4月16日</time>
-            <time dateTime="2026-12-27">更新: 2026年12月27日（商品一覧と6コースの料金・基準・平均栄養価・送料は12月27日、年末年始の営業・おせちの販売状況は12月25日、期間限定メニュー、休止（解約）の手順、電話の受付時間は12月24日、アプリは10月14日に公式で確認）</time>
+            <time dateTime="2026-12-29">更新: 2026年12月29日（おせちの販売状況は12月29日、商品一覧と6コースの料金・基準・平均栄養価・送料は12月27日、年末年始の営業は12月25日、期間限定メニュー、休止（解約）の手順、電話の受付時間は12月24日、アプリは10月14日に公式で確認）</time>
             <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
@@ -294,7 +294,7 @@ export default function WellnessDiningReviewsPage() {
             <li><strong>味</strong>：実食した第三者メディア3媒体は、いずれも「制限食としては薄すぎない」と評価しています。15名で7種類を食べた HonNe（2026年10月2日更新）は、SNS調査で「まずい」という投稿は見られなかったとしています。</li>
             <li><strong>不満の中心は量・価格・メニューを選べないこと</strong>：わんまいる運営メディアの利用者321人アンケート、みんなのランキング（6件・57.9点）とも、低評価の理由は主にこの3点でした。みん評には腎臓病食が期待外れだったという低評価の投稿もあります。</li>
             <li><strong>料金</strong>：7食セットは税込5,529円（栄養バランス）〜8,154円（厳選栄養バランス）です。最も安いのは栄養バランスの21食セット15,800円で、1食あたり約752円（当サイト算出）です。送料は初回のお試し注文と定期注文の14食・21食が無料、都度注文は880円です（公式・2026年12月27日に再確認）。</li>
-            <li><strong>12月の注文</strong>：制限食おせち2027（1人前）は4種類のうち糖質＆カロリー制限と栄養バランスが完売し、たんぱく＆塩分調整・塩分制限（各税込12,938円）は12月28日（月）10:00まで受け付けています（12月25日以降の最短のお届け・変更とキャンセル不可）。冬メニューだけの注文は2月3日（水）締切です。年末年始の休業は12月29日（火）12:30〜1月3日（日）で、事前に注文した商品は休業中も予定どおり配送されます（公式・12月25日確認。<a href="#year-end" className="underline">年末年始・12月の注文</a>）。</li>
+            <li><strong>12月の注文</strong>：制限食おせち2027（1人前）は4種類とも完売しました（公式・12月29日確認）。冬メニューだけの注文は2月3日（水）締切です。年末年始の休業は12月29日（火）12:30〜1月3日（日）で、事前に注文した商品は休業中も予定どおり配送されます（公式・12月25日確認。<a href="#year-end" className="underline">年末年始・12月の注文</a>）。</li>
             <li><strong>解約</strong>：契約期間の縛りはありません。お届け予定日の7日前までに、マイページ（1回休止）・Webフォーム（複数回休止・解約）・電話で手続きします（公式・2026年12月24日確認）。</li>
           </ul>
           <p>
@@ -704,7 +704,7 @@ export default function WellnessDiningReviewsPage() {
         <ComparisonTable
           headers={["項目", "公式の案内（2026年12月25日確認。冬メニュー・ギフトは12月24日確認）"]}
           rows={[
-            ["制限食おせち2027", "たんぱく＆塩分調整・糖質＆カロリー制限・塩分制限・栄養バランスの4種類（冷凍・1人前）。税込12,938円（栄養バランスおせちは14,018円）。糖質＆カロリー制限と栄養バランスは「ご好評につき完売」。たんぱく＆塩分調整と塩分制限は12月28日（月）10:00まで受付延長（塩分制限は「残りわずか」で、注文は電話で受付と表示）。12月16日（水）10:00以降の注文は12月25日（金）以降の最短のお届けで、注文後の変更・キャンセルは不可（キャンセルの連絡期限は12月16日（水）10:00）。12月16日にはフジテレビ「ノンストップ！」で紹介されたと公式がお知らせ。届いたら冷凍庫で保管し、食べる48時間前に冷蔵庫で解凍"],
+            ["制限食おせち2027", "4種類（たんぱく＆塩分調整・糖質＆カロリー制限・塩分制限・栄養バランス）とも「完売御礼」（12月29日確認）。販売時は税込12,938円（栄養バランスおせちは14,018円）・冷凍・1人前。届いた商品は冷凍庫で保管し、食べる48時間前に冷蔵庫で解凍"],
             ["冬メニュー（期間限定）", "冬メニューだけの注文は2月3日（水）締切・お届けは1月13日〜2月8日・通常価格。秋冬の同時注文割引は11月25日で受付終了"],
             ["お歳暮・お年賀ギフト", "期間限定のメッセージカード（お歳暮用・お年賀用）あり。熨斗・ラッピングはなし、金額の入ったパンフレットや請求書を同梱しない発送は可能（公式FAQ）"],
             ["注文の受付", "Web・電話（自動音声）とも年中無休・24時間。年末年始の休業中も受け付け、Web注文はお届け日時の指定も可能"],
@@ -714,7 +714,7 @@ export default function WellnessDiningReviewsPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-8 leading-relaxed">
-          出典: <a href="https://www.wellness-dining.com/info/sonota-261224/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ「年末年始の営業について」（2026年12月24日）</a>／<a href="https://www.wellness-dining.com/osechi2027/seigen/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式「制限食おせち2027」</a>／<a href="https://www.wellness-dining.com/event/autumn-winter-menu/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式「気配り宅配食 秋冬メニュー」</a>／<a href="https://www.wellness-dining.com/info/sonota-20261116/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ「お歳暮・お年賀ギフト」（2026年11月16日）</a>／<a href="https://www.wellness-dining.com/info/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ一覧</a>（年末年始の営業・おせち・お知らせ一覧は2026年12月25日、ほかは12月24日確認）。おせちのお届け日は、12月16日10:00以降の注文が「12月25日（金）以降、最短でのお届け」とある以外は、特設ページの本文から確認できませんでした。送料も同様です。注文前に公式サイトでご確認ください。
+          出典: <a href="https://www.wellness-dining.com/info/sonota-261224/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ「年末年始の営業について」（2026年12月24日）</a>／<a href="https://www.wellness-dining.com/osechi2027/seigen/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式「制限食おせち2027」</a>／<a href="https://www.wellness-dining.com/event/autumn-winter-menu/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式「気配り宅配食 秋冬メニュー」</a>／<a href="https://www.wellness-dining.com/info/sonota-20261116/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ「お歳暮・お年賀ギフト」（2026年11月16日）</a>／<a href="https://www.wellness-dining.com/info/" target="_blank" rel="noopener noreferrer nofollow" className="underline">公式お知らせ一覧</a>（おせちは2026年12月29日、年末年始の営業・お知らせ一覧は12月25日、ほかは12月24日確認）。注文前に公式サイトでご確認ください。
         </p>
 
         {/* ===== 休止（解約）の手順 ===== */}
