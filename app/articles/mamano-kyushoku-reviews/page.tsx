@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-12-21T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -248,7 +248,7 @@ export default function MamanoKyushokuReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-12-21T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -289,7 +289,7 @@ export default function MamanoKyushokuReviewsPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
-            <time dateTime="2026-12-21" className="font-medium text-foreground/70">最終更新: 2026年12月21日（料金・定期便の割引・送料・解約条件・お弁当以外の商品の価格・メニューは12月21日、プラン・栄養価・お届け日数・受け取りの注意は12月11日、置き配の可否は12月1日に公式サイトで確認。第三者記事は12月18日に3件を再確認し、12月21日に1件追加）</time>
+            <time dateTime="2026-12-31" className="font-medium text-foreground/70">最終更新: 2026年12月31日（冒頭に料金・送料・解約の早見表を追加。料金・定期便の割引・送料・解約条件・プランの平均栄養価は12月30日、お弁当以外の商品の価格・メニューは12月21日、お届け日数・受け取りの注意は12月11日、置き配の可否は12月1日に公式サイトで確認。第三者記事は12月18日に3件を再確認し、12月21日に1件追加）</time>
             <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link></span>
           </div>
           <div className="mt-3 text-xs text-warm-gray bg-yellow-50 border border-yellow-200 rounded p-2">
@@ -303,7 +303,7 @@ export default function MamanoKyushokuReviewsPage() {
             <strong>ママの休食</strong>は、株式会社MYPLATEが運営する、妊娠中・育児中のママ向けの冷凍宅配弁当です。管理栄養士と産婦人科医がメニューを監修し、ごはんとおかずのワンプレートを容器ごと電子レンジで約5分温めて食べます。
           </p>
           <p className="mb-3">
-            この記事では、<strong>ママの休食の口コミ・評判</strong>を、口コミサイト「みん評」の投稿（全4件）と、第三者メディアの実食レビューから<strong>出典付きで</strong>紹介します。あわせて、<strong>2026年10月1日の価格改定後の料金・送料</strong>、4つのプランの平均栄養価、申し込みの流れ、解約の条件を公式サイトで確認しました（最新の確認は2026年12月21日）。
+            この記事では、<strong>ママの休食の口コミ・評判</strong>を、口コミサイト「みん評」の投稿（全4件）と、第三者メディアの実食レビューから<strong>出典付きで</strong>紹介します。あわせて、<strong>2026年10月1日の価格改定後の料金・送料</strong>、4つのプランの平均栄養価、申し込みの流れ、解約の条件を公式サイトで確認しました（最新の確認は2026年12月30日）。
           </p>
           <p className="text-xs text-warm-gray">
             ※当サイトの編集部は実食していません。味の評価は出典元の記載です。
@@ -313,11 +313,22 @@ export default function MamanoKyushokuReviewsPage() {
         {/* 結論ボックス（ファーストビュー） */}
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">ママの休食の口コミ・評判の要点</p>
+          <ComparisonTable
+            headers={["知りたいこと", "答え"]}
+            rows={[
+              ["料金（通常購入）", "4食5,480円・8食10,720円・12食15,720円（1食1,310〜1,370円・送料別）"],
+              ["定期便の割引", "初回25%OFF（4食4,110円・12食11,790円）、2回目以降10%OFF"],
+              ["送料", "関東・中部は858円（4食）〜1,144円（12食）。北海道は1,430円〜、沖縄は1,650円〜"],
+              ["いちばん安く始めるなら", "4食の定期便。初回は関東・中部で送料込み4,968円（1食約1,242円）"],
+              ["「まずい」の評判", "みん評の4件と実食レビュー（HonNe）には見当たらない。否定的な声は副菜の食感・見た目、量、価格"],
+              ["解約", "回数の縛りなし。次回配送日の6営業日前までにマイページか公式LINEで手続き。初回の注文はキャンセルできない"],
+            ]}
+          />
           <div className="grid sm:grid-cols-2 gap-3 text-sm leading-relaxed mb-4">
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-accent mb-2">◎ 良い評判と公式の特長</p><ul className="space-y-1 list-disc list-inside"><li>「冷凍食品のイメージと違う」と味を評価する口コミが多い</li><li>1食で1日分の約1/3の葉酸と鉄がとれる設計（公式）</li><li>管理栄養士・産婦人科医の監修、着色料・香料・保存料・人工甘味料・化学調味料不使用</li><li>定期便の回数縛りなし・管理栄養士へのLINE栄養相談が無料</li></ul></div>
             <div className="bg-cream rounded-lg p-3"><p className="font-bold text-warm-gray mb-2">△ 悪い評判と注意点</p><ul className="space-y-1 list-disc list-inside"><li>通常購入で1食1,310〜1,370円＋送料858円〜（2026年10月改定後）</li><li>初回はメニューを選べない（ランダム）</li><li>食物アレルギーには非対応</li></ul></div>
           </div>
-          <p className="text-xs text-warm-gray mb-4">※料金・送料は2026年12月21日に公式サイトで確認した税込価格です（10月24日の確認時と同じ金額）。最新の金額は公式サイトでご確認ください。</p>
+          <p className="text-xs text-warm-gray mb-4">※料金・送料は2026年12月30日に公式サイトで確認した税込価格です（10月24日の確認時と同じ金額）。最新の金額は公式サイトでご確認ください。</p>
           <a href="https://t.felmat.net/fmcl?ak=R4568K.1.O82687A.B1357443" target="_blank" rel="noopener noreferrer sponsored" className="block w-full text-center bg-accent text-white font-bold py-3 px-4 rounded-lg hover:opacity-90 transition">ママの休食 公式サイトで最新の料金・お試しを見る →</a>
         </div>
 

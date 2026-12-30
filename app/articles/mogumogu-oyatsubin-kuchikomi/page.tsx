@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "MOGUMOGUおやつ便の口コミ・評判は？中身・料金・解約・いつ届くかを公式で確認【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "子ども向け無添加おやつ定期便「MOGUMOGUおやつ便（もぐもぐおやつ便）」の料金・中身・締切・解約を2026年12月30日に公式で再確認。月2,980円（税込・送料込み）でMOGUMOGUいも3つと国産おやつ3つ。単品購入との差額、今申し込むといつ届くか、口コミも出典付きで解説します。";
+  "子ども向け無添加おやつ定期便「MOGUMOGUおやつ便（もぐもぐおやつ便）」の料金・中身・締切・解約を2026年12月31日に公式で再確認。月2,980円（税込・送料込み）でMOGUMOGUいも3つと国産おやつ3つ。単品購入との差額、今申し込むといつ届くか、口コミも出典付きで解説します。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mogumogu-oyatsubin-kuchikomi/";
 const AFF_URL = "https://t.felmat.net/fmcl?ak=O10310C.1.5146549A.B1357443"; // felmat 12/10
 const AFF_IMP = "https://t.felmat.net/fmimp/O10310C.5146549A.B1357443";
@@ -22,18 +22,19 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-10-23T00:00:00+09:00",
-    modifiedTime: "2026-12-30T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "MOGUMOGUおやつ便の料金はいくらですか？", answer: "毎月2,980円（税込）で、送料は全国どこでも込みです。2回目以降も同じ金額です（2026年12月30日の公式商品ページ）。公式の購入ページにあるMOGUMOGUいもの「お試し3袋セット」（1,470円・送料無料）と比べると、定期便は1,510円の上乗せで国産おやつ3つと紹介ブックが付く計算です。公式の1袋単品（799円）を3袋買うと送料330円込みで2,727円になり、定期便との差は253円です。" },
-  { question: "今申し込むと、いつ届きますか？", answer: "公式Q&Aは「原則として毎月25日前後に翌月のご注文を締め切らせていただき、翌月頭に発送予定」（例：4月10日の注文→5月初旬）としています。2026年12月30日の商品ページは「2月お届け分申し込み受付中」で、今注文すると1回目のお届けは2027年2月初旬ごろの予定と案内しています。急ぐ場合は注文前に販売元へ確認してください。" },
+  { question: "MOGUMOGUおやつ便の料金はいくらですか？", answer: "毎月2,980円（税込）で、送料は全国どこでも込みです。2回目以降も同じ金額です（2026年12月31日の公式商品ページ）。公式の購入ページにあるMOGUMOGUいもの「お試し3袋セット」（1,470円・送料無料）と比べると、定期便は1,510円の上乗せで国産おやつ3つと紹介ブックが付く計算です。公式の1袋単品（799円）を3袋買うと送料330円込みで2,727円になり、定期便との差は253円です。" },
+  { question: "今申し込むと、いつ届きますか？", answer: "公式Q&Aは「原則として毎月25日前後に翌月のご注文を締め切らせていただき、翌月頭に発送予定」（例：4月10日の注文→5月初旬）としています。2026年12月31日の商品ページは「2月お届け分申し込み受付中」で、今注文すると1回目のお届けは2027年2月初旬ごろの予定と案内しています。販売元の株式会社花菜は2026年12月29日〜2027年1月4日が冬季休業で、問い合わせへの対応は1月5日から順次です。" },
   { question: "毎月何が届きますか？", answer: "MOGUMOGUいも（30g）3つと、毎月変わる国産のおやつ3つ、「今月の無添加おやつ紹介ブック」が届きます。過去には「ふっくりんこJAPON プレーン」（北海道）、「おこめボーノ ほうれん草」（香川県）、「玄米ぽん きなこ」（栃木県）が届いています。2回目からは、毎月25日までの連絡でMOGUMOGUいもをスティック（100g×1袋）に変更することもできます。" },
   { question: "届くおやつを選べますか？", answer: "選べません。公式は「お届け商品のご指定は致しかねます」とし、「一度届いた商品が、数ヶ月後再度届く場合がございます」としています。「このような商品が欲しい」という要望は問い合わせフォームで受け付けています。" },
   { question: "届いたおやつが気に入ったら、単品で買えますか？", answer: "公式Q&Aは、同梱の「今月の無添加おやつ紹介BOOK」に購入方法を載せているとし、手元にない場合は花菜のホームページの商品ラインナップ内「九州マルシェ」を見るよう案内しています。紹介ブックは、生産者の思い・原材料・作り方などを紹介する冊子で、気に入ったおやつはこのブックから購入できると商品説明にあります（2026年12月21日確認）。" },
-  { question: "スキップや解約はいつまでにできますか？", answer: "公式商品ページは「1回目お届け以降、次回お届け分のキャンセルやスキップなどの変更は毎月25日まで可能」（25日が土日祝の場合は前営業日）としています。株式会社花菜の共通FAQは定期コースの解約を「次回お届け予定日の10日前まで」とし、手続きは「マイページから」または電話としています（2026年12月21日確認）。表記が分かれているため、25日より前・お届け予定日の10日以上前に手続きしておくと確実です。" },
+  { question: "スキップや解約はいつまでにできますか？", answer: "公式商品ページは「1回目お届け以降、次回お届け分のキャンセルやスキップなどの変更は毎月25日まで可能」（25日が土日祝の場合は前営業日）としています。株式会社花菜の共通FAQは定期コースの解約を「次回お届け予定日の10日前まで」とし、手続きは「マイページから」または電話としています（共通FAQは2026年12月31日、商品ページの締切は12月21日確認）。表記が分かれているため、25日より前・お届け予定日の10日以上前に手続きしておくと確実です。" },
+  { question: "クーポンやポイントはありますか？", answer: "公式の商品ページと購入ガイドに、クーポンの記載は見当たりません。使えるのは花菜の「はんなりポイント」で、購入金額100円につき1ポイントがたまり、1ポイント＝1円の割引になります。定期便に使うときは、マイページの「定期便情報」から「ポイント利用予約」を入力します。有効期限は最終購入日から1年間です（2026年12月31日・公式の購入ガイドで確認）。" },
   { question: "何歳から使えますか？", answer: "定期便ページに対象年齢の記載はありません。毎月入るMOGUMOGUいもは、公式Q&Aで歯固めとして6ヵ月頃、おやつとして1歳前後からが目安とされています。ほかの3品は商品ごとに表示を確認してください。" },
   { question: "アレルギーがあっても大丈夫ですか？", answer: "定期便ページには、毎月のおやつのアレルゲンを事前に案内するかの記載がありません。届いた商品の原材料表示を確認してから与え、心配な場合は購入前に販売元（株式会社花菜）へ問い合わせてください。" },
 ];
@@ -197,7 +198,7 @@ const badReviewCategories: { title: string; reviews: SourcedReviewItem[]; commen
       { text: "市販のお菓子より高く感じることもある", meta: "解説記事の注意点（利用体験ではありません）", sourceName: "たのたのごはん", sourceUrl: "https://tanotanogohan.com/mogumoguoyatsubin/" },
       { text: "おいしい！子どももパクパク食べました！ただ少しお高いです、、、", meta: "MOGUMOGUいもの楽天レビュー・★3・2026年11月", sourceName: "楽天市場 九州マルシェ", sourceUrl: "https://item.rakuten.co.jp/kyushu-marche/mogumoguimo-03/" },
     ],
-    comment: "1回2,980円で6点（＋紹介ブック）、送料込みです。公式の購入ページの「お試し3袋セット」（MOGUMOGUいも3袋・1,470円・送料無料）と比べると、定期便は1,510円の上乗せで国産おやつ3つと紹介ブックが付く計算です（2026年12月30日の公式表示）。いもだけで足りる家庭は、楽天の15袋セット（1袋あたり450円・送料込み）など単品のまとめ買いのほうが安く済みます。",
+    comment: "1回2,980円で6点（＋紹介ブック）、送料込みです。公式の購入ページの「お試し3袋セット」（MOGUMOGUいも3袋・1,470円・送料無料）と比べると、定期便は1,510円の上乗せで国産おやつ3つと紹介ブックが付く計算です（2026年12月31日の公式表示）。いもだけで足りる家庭は、楽天の15袋セット（1袋あたり450円・送料込み）など単品のまとめ買いのほうが安く済みます。",
   },
 ];
 
@@ -209,7 +210,7 @@ export default function MogumoguOyatsubinKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-10-23T00:00:00+09:00",
-    dateModified: "2026-12-30T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -252,7 +253,7 @@ export default function MogumoguOyatsubinKuchikomiPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-10-23">公開: 2026年10月23日</time>
-            <time dateTime="2026-12-30">更新: 2026年12月30日（料金・お届け時期・単品の販売状況を公式サイトで再確認。ほかは12月21日）</time>
+            <time dateTime="2026-12-31">更新: 2026年12月31日（料金・お届け時期・解約・送料・ポイント・冬季休業を公式サイトで再確認。商品ページの画像にある中身・締切の説明は12月21日）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / 
               <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link>
@@ -263,7 +264,7 @@ export default function MogumoguOyatsubinKuchikomiPage() {
         </div>{/* /subhead */}
 
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
-          <p className="font-bold text-base mb-3">MOGUMOGUおやつ便の料金・中身・締切（2026年12月30日 公式で確認）</p>
+          <p className="font-bold text-base mb-3">MOGUMOGUおやつ便の料金・中身・締切・解約（2026年12月31日 公式で確認）</p>
           <ComparisonTable
             headers={["項目", "公式の内容"]}
             rows={[
@@ -271,13 +272,15 @@ export default function MogumoguOyatsubinKuchikomiPage() {
               ["1回の中身", "MOGUMOGUいも（30g）3袋＋毎月変わる国産おやつ3つ（合計6点）＋「今月の無添加おやつ紹介ブック」"],
               ["いもだけ買う場合との差", "公式の購入ページの「お試し3袋セット」はMOGUMOGUいも3袋で1,470円・送料無料。定期便はその1,510円上乗せで国産おやつ3つと紹介ブックが付く計算（おやつ3品の単品価格は公式に記載なし）。公式の1袋単品（799円）を3袋買うと送料330円込みで2,727円"],
               ["締切とお届け", "毎月25日前後に翌月分を締め切り、翌月初旬に発送（例：4月10日の注文→5月初旬）"],
-              ["今申し込むと", "1回目のお届けは2027年2月初旬ごろの予定（商品ページ「2月お届け分申し込み受付中」・12月30日確認）"],
+              ["今申し込むと", "1回目のお届けは2027年2月初旬ごろの予定（商品ページ「2月お届け分申し込み受付中」・12月31日確認）"],
+              ["冬季休業", "2026年12月29日〜2027年1月4日。休業中の問い合わせへの対応は1月5日から順次"],
               ["スキップ・キャンセル", "1回目お届け以降、毎月25日まで（25日が土日祝なら前営業日）"],
-              ["縛り・解約金", "最低継続回数・解約金の記載なし"],
+              ["解約", "次回お届け予定日の10日前までに、マイページか電話で手続き（花菜の定期コース共通）。最低継続回数・解約金の記載なし"],
+              ["ポイント", "100円につき1ポイント・1ポイント＝1円（花菜の「はんなりポイント」）。クーポンの記載は見当たらない"],
               ["届くおやつの指定", "不可（「このような商品が欲しい」という要望は問い合わせフォームで受付）"],
             ]}
           />
-          <p className="text-xs text-warm-gray">※出典: <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUおやつ便 公式商品ページ</a>（本文・商品説明画像・Q&amp;A）、<a href="https://cart.hanna-saku.jp/shop/products/mogumoguimo-01" target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUいも 公式商品ページ</a>（1袋799円）、<a href="https://cart.hanna-saku.jp/lp?u=hsmo100001" target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUいも 公式購入ページ</a>（お試し3袋セット1,470円・全国送料無料）、<a href="https://www.hanna-saku.jp/guide/" target="_blank" rel="noopener noreferrer" className="underline">株式会社花菜 ご購入ガイド</a>（送料330円・8,000円以上無料）。いずれも2026年12月30日確認。</p>
+          <p className="text-xs text-warm-gray">※出典: <a href={OFFICIAL_URL} target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUおやつ便 公式商品ページ</a>（本文・商品説明画像・Q&amp;A）、<a href="https://cart.hanna-saku.jp/shop/products/mogumoguimo-01" target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUいも 公式商品ページ</a>（1袋799円）、<a href="https://cart.hanna-saku.jp/lp?u=hsmo100001" target="_blank" rel="noopener noreferrer" className="underline">MOGUMOGUいも 公式購入ページ</a>（お試し3袋セット1,470円・全国送料無料）、<a href="https://www.hanna-saku.jp/guide/" target="_blank" rel="noopener noreferrer" className="underline">株式会社花菜 ご購入ガイド</a>（単品の送料330円・8,000円以上無料・ポイント）、<a href="https://www.hanna-saku.jp/question/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>（解約）、<a href="https://www.hanna-saku.jp/news/holiday-winter/" target="_blank" rel="noopener noreferrer" className="underline">冬季休業のお知らせ</a>。いずれも2026年12月31日確認。中身・締切・スキップの説明のうち商品ページの画像に書かれている部分は12月21日の確認です。</p>
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -285,7 +288,7 @@ export default function MogumoguOyatsubinKuchikomiPage() {
             MOGUMOGUおやつ便は、歯固め干し芋「MOGUMOGUいも」を販売する株式会社花菜（福岡市）の<strong>子ども向けおやつの定期便</strong>です。毎月、MOGUMOGUいも3つと、全国から選んだ国産の無添加おやつ3つが届きます。
           </p>
           <p className="mb-3">
-            この記事では、料金・中身・締切・解約の方法を<strong>公式サイトで確認した内容（2026年10月23日、12月11日・12月21日・12月30日に再確認）</strong>で整理し、口コミと注意点を出典付きで紹介します。
+            この記事では、料金・中身・締切・解約の方法を<strong>公式サイトで確認した内容（2026年10月23日、12月11日・12月21日・12月30日・12月31日に再確認）</strong>で整理し、口コミと注意点を出典付きで紹介します。
           </p>
           <p>当サイトでは実食・試用はしていません。</p>
         </div>
@@ -360,11 +363,13 @@ export default function MogumoguOyatsubinKuchikomiPage() {
             ["変更・スキップ・キャンセル", "「1回目お届け以降、次回お届け分のキャンセルやスキップなどの変更は毎月25日まで可能」（25日が土日祝の場合は前営業日）"],
             ["定期コース共通のルール", "解約は次回お届け予定日の10日前まで（マイページまたは電話）、お休みは最大で半年間（公式FAQ）。ご購入ガイドは、お届けを早める・延ばす・1回休むは10日前までに電話・メール・LINEで、定期コースの停止は電話で受付"],
             ["2セット購入", "可能（公式Q&A）"],
+            ["届くまでの日数・受け取り", "北海道・沖縄・離島は到着まで約1週間。長期不在や宛先の不備で返送されると、往復の運賃と代金がかかる（ご購入ガイド）"],
+            ["ポイント", "100円につき1ポイント、1ポイント＝1円。商品発送の15日後に使えるようになり、有効期限は最終購入日から1年間（ご購入ガイド）"],
             ["支払い", "クレジットカード（手数料無料）・GMO後払い（手数料275円・新規8,000円以上は利用不可）・Amazon Pay・代金引換（手数料290円）（全商品共通）"],
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">
-          ※出典: 公式商品ページ、株式会社花菜「<a href="https://www.hanna-saku.jp/question/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>」「<a href="https://www.hanna-saku.jp/guide/" target="_blank" rel="noopener noreferrer" className="underline">ご購入ガイド</a>」（2026年10月23日確認・12月11日・12月21日再確認）。締切は商品ページ（毎月25日）と共通FAQ（10日前）で表記が分かれているため、変更・解約は余裕をもって電話で確認するのが確実です。最低継続回数・解約金の記載は公式に見当たりませんでした。
+          ※出典: 公式商品ページ、株式会社花菜「<a href="https://www.hanna-saku.jp/question/" target="_blank" rel="noopener noreferrer" className="underline">よくある質問</a>」「<a href="https://www.hanna-saku.jp/guide/" target="_blank" rel="noopener noreferrer" className="underline">ご購入ガイド</a>」（FAQ・ガイドは2026年12月31日、商品ページの締切・2セット購入は12月21日に再確認）。締切は商品ページ（毎月25日）と共通FAQ（10日前）で表記が分かれているため、変更・解約は余裕をもって電話で確認するのが確実です。最低継続回数・解約金の記載は公式に見当たりませんでした。
         </p>
 
 
