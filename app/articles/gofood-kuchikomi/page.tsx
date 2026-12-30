@@ -255,7 +255,7 @@ const goodReviewCategories: {
       },
       {
         text: "塩だれチキンハンバーグ（略）ゴーフードのメニュー中で一番おいしかった",
-        meta: "ひとり暮らしの宅配食生活の筆者が35食を実食したレビュー",
+        meta: "外部ブログ「ひとり暮らしの宅配食生活」の筆者が35食を食べたレビュー",
         sourceName: "ひとり暮らしの宅配食生活",
         sourceUrl: "https://www.single-meallife.com/gofood-delivery/",
       },
@@ -308,14 +308,14 @@ const badReviewCategories: {
     title: "メニューによる当たり外れ・飽き",
     reviews: [
       {
-        text: "魚系メニューはイマイチ",
-        meta: "ひとり暮らしの宅配食生活の筆者が35食を実食したレビュー",
+        text: "魚系メニューがイマイチ",
+        meta: "外部ブログ「ひとり暮らしの宅配食生活」の筆者が35食を食べたレビュー",
         sourceName: "ひとり暮らしの宅配食生活",
         sourceUrl: "https://www.single-meallife.com/gofood-delivery/",
       },
       {
         text: "副菜の種類が少ないので飽きる",
-        meta: "ひとり暮らしの宅配食生活の筆者が35食を実食したレビュー",
+        meta: "外部ブログ「ひとり暮らしの宅配食生活」の筆者が35食を食べたレビュー",
         sourceName: "ひとり暮らしの宅配食生活",
         sourceUrl: "https://www.single-meallife.com/gofood-delivery/",
       },
@@ -635,7 +635,7 @@ export default function GofoodKuchikomiPage() {
           <div className="bg-red-50 rounded-lg p-4 text-sm leading-relaxed">
             <p className="font-bold mb-1">1. SNSで最も多い声は「味がうすい」</p>
             <p className="mb-1.5">
-              食品開発経験10年の筆者による実食記事（大豆ミートラボ）は、SNS口コミで「最も多いのが、『味がうすい』との声」と分析しています。筆者自身も「味はうすめです」としつつ、<strong>「味は薄めベースだけど、バランスよくおいしい」</strong>と、糖質20g以下・減塩設計とのトレードオフとして妥当と結論づけています。
+              外部サイト「大豆ミートラボ」の実食記事（筆者は食品開発経験10年）は、SNS口コミで「最も多いのが、『味がうすい』との声」と分析しています。同記事の筆者も「味はうすめです」としつつ、<strong>「味は薄めベースだけど、バランスよくおいしい」</strong>と、糖質20g以下・減塩設計とのトレードオフとして妥当と結論づけています。
             </p>
             <p className="text-xs text-warm-gray">
               出典:{" "}
@@ -652,7 +652,7 @@ export default function GofoodKuchikomiPage() {
           <div className="bg-red-50 rounded-lg p-4 text-sm leading-relaxed">
             <p className="font-bold mb-1">2. 魚系・野菜系メニューの評価が肉系より低い</p>
             <p className="mb-1.5">
-              35食を実食した筆者は「魚系メニューはイマイチ」と評価しています（ひとり暮らしの宅配食生活）。キチナビ掲載の利用者口コミにも野菜について「味がしない」という声があります。一方、<strong>チキンハンバーグ・ガパオライスなど肉系の評価は一貫して高く</strong>、メニュー選びで印象が大きく変わります。
+              外部ブログ「ひとり暮らしの宅配食生活」の筆者は、35食を食べたうえで「魚系メニューがイマイチ」と評価しています。キチナビ掲載の利用者口コミにも野菜について「味がしない」という声があります。一方、<strong>チキンハンバーグ・ガパオライスなど肉系の評価は一貫して高く</strong>、メニュー選びで印象が大きく変わります。
             </p>
             <p className="text-xs text-warm-gray">
               出典:{" "}
@@ -781,7 +781,7 @@ export default function GofoodKuchikomiPage() {
           {
             num: 3,
             title: "メニュー数25品前後で長期利用は飽きやすい",
-            text: "「副菜の種類が少ないので飽きる」（ひとり暮らしの宅配食生活）という35食実食者の指摘の通り、nosh（100種類以上）などと比べるとラインナップは小規模です。毎日3食置き換えるより、糖質を抑えたい夕食だけなど部分利用が現実的です。",
+            text: "「副菜の種類が少ないので飽きる」という、35食を食べた外部ブログ「ひとり暮らしの宅配食生活」の筆者の指摘の通り、nosh（100種類以上）などと比べるとラインナップは小規模です。毎日3食置き換えるより、糖質を抑えたい夕食だけなど部分利用が現実的です。",
           },
         ].map((demerit) => (
           <div key={demerit.num} className="flex gap-4 mb-5">
