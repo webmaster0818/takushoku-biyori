@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-06-14T00:00:00+09:00",
-    modifiedTime: "2026-06-14T00:00:00+09:00",
+    modifiedTime: "2026-12-30T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -38,7 +38,7 @@ const faqData = [
   {
     question: "日持ちはどのくらい違う？",
     answer:
-      "一般に、冷凍弁当は冷凍保存のため賞味期限が数週間〜数か月と長めで、ストックしておきやすいのが特徴です。ミールキットは生鮮食材を使うものが多く、冷蔵タイプだと消費期限が数日程度と短い傾向があります(冷凍タイプのミールキットもあります)。まとめ買いして好きなタイミングで使いたいなら冷凍弁当、届いたら早めに使い切る前提ならミールキット、と捉えると違いが明確になります。具体的な日持ちは商品・コースで異なるため、各公式サイトの表示でご確認ください。",
+      "一般に、冷凍弁当は冷凍保存のため賞味期限が数週間〜数か月と長めで、ストックしておきやすいのが特徴です。ミールキットは生鮮食材を使うものが多く、短めです。たとえばワタミのミールキットの消費期限は、公式のよくある質問で「お届け日当日もしくは翌日まで」とされています。冷凍弁当では、noshが製造から約6ヵ月〜1年程度、まごころケア食がお届け後3か月以上、ウェルネスダイニングの気配り宅配食が商品到着後3ヵ月以上（いずれも冷凍保存・2026年12月30日に公式サイトで確認）です。まとめ買いして好きなタイミングで使いたいなら冷凍弁当、届いたら早めに使い切る前提ならミールキット、と捉えると違いが明確になります。具体的な日持ちは商品・コースで異なるため、各公式サイトの表示でご確認ください。",
   },
   {
     question: "栄養バランスはどっちが良い？",
@@ -53,7 +53,7 @@ const faqData = [
   {
     question: "価格はどっちが安い？",
     answer:
-      "価格はサービス・コース・食数・地域・キャンペーンによって変動するため、本記事では具体的な金額を断定しません。比較するときは『1食あたりの目安価格』『送料』『まとめ買い時の単価』『初回お試しの有無』を各公式サイトで確認するのがおすすめです。なお、ミールキットは食材費が中心、冷凍弁当は調理・加工済みの完成品という違いがあるため、単純な金額だけでなく『手間をどれだけ省けるか』も含めて比較することをおすすめします。",
+      "サービスと食数、送料で変わり、一律にどちらが安いとは言えません。2026年12月30日に公式サイトで確認した例では、ヨシケイ東京のカット野菜のミールキット（スマイリークイック・2人用5日分7,130円・送料なし）が1人1食あたり713円、noshの12食プラン（7,344円）が1食612円、関東への送料1,166円を含めると約709円です。ミールキットは、しょうゆなどの調味料やごはんを家庭で用意する点も含めて比べます。また、ミールキットは食材費が中心、冷凍弁当は調理・加工済みの完成品という違いがあるため、単純な金額だけでなく『手間をどれだけ省けるか』も含めて比較することをおすすめします。",
   },
 ];
 
@@ -87,7 +87,7 @@ function TableOfContents() {
     { id: "overview", label: "ミールキットと冷凍弁当の基本" },
     { id: "tema", label: "調理の手間の違い" },
     { id: "himochi", label: "日持ち・保存のしやすさの違い" },
-    { id: "kakaku", label: "価格感の考え方（具体額は公式で確認）" },
+    { id: "kakaku", label: "価格感の考え方（公式の料金例）" },
     { id: "eiyou", label: "栄養バランスの違い" },
     { id: "muki", label: "向いている人・向いていない人" },
     { id: "choose", label: "タイプ別おすすめの選び方" },
@@ -212,7 +212,7 @@ export default function MealkitVsReitouBentoPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-06-14T00:00:00+09:00",
-    dateModified: "2026-06-14T00:00:00+09:00",
+    dateModified: "2026-12-30T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -284,7 +284,7 @@ export default function MealkitVsReitouBentoPage() {
         </div>{/* /subhead */}
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mb-6 text-xs leading-relaxed">
-          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。<strong>2026年6月時点の一般的なサービス特徴に基づき記述</strong>しています。料金・キャンペーン・賞味期限などの具体的な内容は変動するため、最新は各サービスの公式サイトでご確認ください。
+          <strong>このページについて：</strong>当ページにアフィリエイトリンクはありません。料金・期限・調理時間の具体例は、<strong>2026年12月30日に各社の公式サイトで確認</strong>した内容です。変更されることがあるため、最新は各サービスの公式サイトでご確認ください。
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -295,7 +295,7 @@ export default function MealkitVsReitouBentoPage() {
             概要としては、ミールキットは<strong>下ごしらえ済みの食材とレシピが届いて、自分で簡単に調理する</strong>ものです。冷凍弁当は<strong>調理済みのおかずが冷凍で届き、温めるだけで食べられる</strong>ものです。
           </p>
           <p>
-            この記事では、調理の手間・日持ち・価格感・栄養・向いている人の観点で両者をフラットに比較します。<strong>料金・キャンペーンは時期で変動</strong>するため具体額は断定せず、最新は各公式サイトでご確認ください。
+            この記事では、調理の手間・日持ち・価格感・栄養・向いている人の観点で両者をフラットに比較します。料金と期限は公式サイトの記載を例に挙げています。<strong>時期や地域で変わる</strong>ため、最新は各公式サイトでご確認ください。
           </p>
         </div>
 
@@ -353,11 +353,17 @@ export default function MealkitVsReitouBentoPage() {
           headers={["項目", "ミールキット", "冷凍弁当"]}
           rows={[
             ["基本の流れ", "炒める・煮るなど簡単調理", "電子レンジで温めるだけ"],
+            ["調理時間の例", "ワタミのミールキット「あっ！とごはん」約15〜20分（2人用・2品）、ヨシケイ「カットミール」約10〜15分", "加熱のみ（時間は商品の表示による）"],
+            ["家庭で用意するもの", "塩・しょうゆ・油などの調味料、ごはん（サービス・献立による）", "基本は不要（ごはんなしの商品は主食を用意）"],
             ["包丁・火の使用", "使うことが多い(下ごしらえ済み)", "基本は不要"],
             ["後片付け", "調理器具の洗い物あり", "容器を捨てるだけが中心"],
             ["できたて感", "できたての温かい料理", "温め直しの完成品"],
           ]}
         />
+
+        <p className="text-sm mb-6 leading-relaxed">
+          ※調理時間と用意するものは、<a href="https://www.attogohan.jp/contents/mealkit_about" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ワタミのミールキット</a>、<a href="https://yoshikei-dvlp.co.jp/shishoku/smileandtable-a/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヨシケイ</a>の公式サイトの記載です（2026年12月30日確認）。
+        </p>
 
         <p className="text-sm mb-6 leading-relaxed">
           調理する時間が少しでも取れて、できたてを食べたいならミールキットです。忙しくて手間をゼロに近づけたい、洗い物も減らしたいなら冷凍弁当が向きます。<Link href="/articles/reitou-bento-atatame-kata/" className="text-accent underline">冷凍弁当の上手な温め方</Link>もあわせて知っておくと、より手軽に活用できます。
@@ -374,21 +380,55 @@ export default function MealkitVsReitouBentoPage() {
           headers={["観点", "ミールキット", "冷凍弁当"]}
           rows={[
             ["保存方法", "冷蔵が中心(冷凍タイプもあり)", "冷凍保存"],
-            ["日持ちの目安", "短め(数日が中心)", "長め(数週間〜数か月)"],
+            ["日持ちの目安", "短め（お届け日当日〜翌日の例あり）", "長め（お届け後3か月以上の例あり）"],
             ["まとめ買い", "使い切り前提で計画が必要", "ストックしやすい"],
             ["必要な収納", "冷蔵庫スペース", "冷凍庫スペース"],
           ]}
         />
 
         <p className="text-sm mb-6 leading-relaxed">
+          公式サイトに記載されている期限の例は、次のとおりです（2026年12月30日確認）。
+        </p>
+
+        <ComparisonTable
+          headers={["サービス", "種類", "公式サイトの記載"]}
+          rows={[
+            ["ワタミのミールキット", "ミールキット", "消費期限はお届け日当日もしくは翌日まで"],
+            ["nosh", "冷凍弁当", "賞味期限は製造から約6ヵ月〜1年程度。短いものでも1ヶ月程度余裕のあるものをお届け"],
+            ["まごころケア食", "冷凍弁当", "お届け後、冷凍保存で3か月以上"],
+            ["ウェルネスダイニング（気配り宅配食）", "冷凍弁当", "商品到着後、冷凍保存で3ヵ月以上"],
+          ]}
+        />
+
+        <p className="text-sm mb-6 leading-relaxed">
+          出典：<a href="https://www.attogohan.jp/contents/atgohan_faq" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ワタミのミールキット</a>／<a href="https://nosh.jp/faq/answer/27" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">nosh</a>／<a href="https://magokoro-care-shoku.com/faq.html" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">まごころケア食</a>／<a href="https://www.wellness-dining.com/faq/kikubari/" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ウェルネスダイニング</a>。冷凍弁当の期限は<Link href="/articles/reitou-bento-shoumi-kigen/" className="text-accent underline">宅配6社の賞味期限の比較</Link>で詳しく紹介しています。
+        </p>
+
+        <p className="text-sm mb-6 leading-relaxed">
           ※日持ちは商品・コースによって異なります。賞味期限・消費期限の正確な情報は各公式サイトの表示でご確認ください。なお、スーパーの惣菜と冷凍宅配弁当の違いが気になる方は、<Link href="/articles/super-vs-takuhai-reitou-bento/" className="text-accent underline">スーパー惣菜 vs 宅配冷凍弁当の比較</Link>も参考になります。
         </p>
 
         {/* ===== 価格感 ===== */}
-        <SectionHeading id="kakaku">価格感の考え方（具体額は公式で確認）</SectionHeading>
+        <SectionHeading id="kakaku">価格感の考え方（公式の料金例）</SectionHeading>
 
         <p className="text-sm mb-6 leading-relaxed">
-          価格はサービス・コース・食数・地域・キャンペーンによって変わるため、本記事では<strong>具体的な金額は断定しません</strong>。比較の際は、次のポイントを各公式サイトでご確認いただくことをおすすめします。
+          価格はサービス・コース・食数・地域・キャンペーンによって変わります。2026年12月30日に公式サイトで確認した通常価格の例は、次のとおりです。
+        </p>
+
+        <ComparisonTable
+          headers={["例", "料金（税込）", "送料", "1人1食あたり"]}
+          rows={[
+            ["ヨシケイ東京 スマイリークイック（ミールキット・2人用5日分）", "7,130円", "なし", "713円"],
+            ["nosh 12食プラン（冷凍弁当）", "7,344円", "関東 1,166円", "約709円（送料込み。送料を除くと612円）"],
+          ]}
+        />
+
+        <p className="text-sm mb-6 leading-relaxed">
+          出典：<a href="https://yoshikei-tokyo.co.jp/service.php" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">ヨシケイ東京</a>／<a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">nosh 料金</a>／<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">nosh 送料</a>。ヨシケイ東京の送料は<a href="https://yoshikei-tokyo.co.jp/faq.php" target="_blank" rel="noopener noreferrer nofollow" className="text-accent underline">公式Q&amp;A</a>で「会費や送料、カタログ代などは頂いておりません」とされています。ヨシケイの料金は地域のヨシケイによって異なります。1人1食あたりは当サイトの計算（7,130円÷10食、（7,344円＋1,166円）÷12食）です。ミールキットは、これに家庭で用意する調味料やごはんの費用が加わります。この2例では1食あたりの差は数円で、<strong>どちらかが必ず安いとは言えません</strong>。
+        </p>
+
+        <p className="text-sm mb-6 leading-relaxed">
+          ほかのサービスと比べる際は、次のポイントを各公式サイトでご確認ください。
         </p>
 
         <ul className="text-sm space-y-2 mb-6 list-disc list-inside leading-relaxed">
@@ -404,7 +444,7 @@ export default function MealkitVsReitouBentoPage() {
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-1">料金は時期・商品で変動します</p>
-          <p>当サイトでは正確性を優先し、価格を断定しません。<strong>最新・正確な料金は各公式サイトの表示</strong>でご確認ください。お試しセットがある場合は、まず少量から試して味・量・使い勝手を確認するのがおすすめです。</p>
+          <p>上の表は確認日時点の例です。<strong>最新・正確な料金は各公式サイトの表示</strong>でご確認ください。お試しセットがある場合は、まず少量から試して味・量・使い勝手を確認するのがおすすめです。</p>
         </div>
 
         {/* ===== 栄養 ===== */}
@@ -491,7 +531,7 @@ export default function MealkitVsReitouBentoPage() {
             ミールキットと冷凍弁当は、どちらも食事の負担を減らせる便利なサービスですが、<strong>仕組みが大きく異なります</strong>。ミールキットは下ごしらえ済み食材を自分で調理する「少しは作りたい人」向け、冷凍弁当は温めるだけの完成品で「調理したくない・ストックしたい人」向け、と捉えると選びやすくなります。
           </p>
           <p className="mb-3">
-            日持ち・栄養設計・必要な収納スペースにも違いがあり、料金・お試しは<strong>時期や商品で変動</strong>します。当サイトでは正確性を優先し、価格は断定しません。
+            日持ち・栄養設計・必要な収納スペースにも違いがあり、料金・お試しは<strong>時期や商品で変動</strong>します。
           </p>
           <p>
             迷ったら、まずは少量のお試しで、味・量・手間の感覚を比べてみるのがおすすめです。最新・正確な情報は、必ず各公式サイトでご確認ください。
