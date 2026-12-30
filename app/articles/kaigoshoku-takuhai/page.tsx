@@ -261,7 +261,7 @@ export default function KaigoshokuTakuhaiPage() {
             ["まごころケア食 ムース食（まごころお得便）", "21食", "8,274円", "980円", "約441円"],
             ["まごころケア食 ムース食（まごころお得便）", "7食", "2,982円", "980円", "約566円"],
             ["ベネッセ ムースのおかずFセット", "8食", "4,720円", "790円", "約689円"],
-            ["ミールタイム やわらか食（おかず）", "7品", "4,683円（669円×7）", "950円（4,980円以上で無料）", "約805円"],
+            ["ミールタイム やわらか食（おかず）", "7品", "4,823円（689円×7）", "1,050円（4,980円以上で無料）", "約839円"],
             ["ワタミの宅食ダイレクト ムース食ミックスセット", "7食", "4,901円", "990円", "約842円"],
             ["ワタミの宅食ダイレクト やわらかおかずミックスセット", "7食", "5,040円", "990円", "約861円"],
             ["食宅便 やわらかい食事（らくらく定期便）", "7食", "5,180円", "940円", "約874円"],
@@ -273,7 +273,7 @@ export default function KaigoshokuTakuhaiPage() {
             ["宅配クック123 やわらか食・ムースセット食", "1食から", "ごはん付き885円／おかずのみ777円", "なし（お弁当代のみ）", "777〜885円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※まごころケア食・ミールタイムの送料は、公式に税込・税抜の記載がありません。ミールタイムの商品価格（インターネット価格）も税込・税抜の記載を確認できませんでした。北海道・沖縄・離島は送料が上がる社があります（各社の欄を参照）。ウェルネスダイニングの定期7食の送料は、公式FAQの「7食セットは通常送料半額の440円（税込）」によります（商品ページは「ずっと送料無料」と表記）。</p>
+        <p className="text-xs text-warm-gray mb-6">※まごころケア食・ミールタイムの送料は、公式に税込・税抜の記載がありません。ミールタイムの商品価格（インターネット価格）も税込・税抜の記載を確認できませんでした（ミールタイムの価格と送料は2026年12月30日に再確認）。北海道・沖縄・離島は送料が上がる社があります（各社の欄を参照）。ウェルネスダイニングの定期7食の送料は、公式FAQの「7食セットは通常送料半額の440円（税込）」によります（商品ページは「ずっと送料無料」と表記）。</p>
         <p className="text-sm mb-6 leading-relaxed">同じ「ムース食」でも、まごころケア食の定期21食（約441円）とワタミの宅食ダイレクト7食（約842円）では、1食あたり約401円の差があります。一方で、少量から試したい場合や、毎日の手渡しで安否確認も兼ねたい場合は、1食から頼める宅配クック123が使いやすい形です。</p>
         <SectionHeading id="services">7社の内容と注意点</SectionHeading>
         <SubHeading>まごころケア食（ムース食）</SubHeading>
@@ -295,7 +295,7 @@ export default function KaigoshokuTakuhaiPage() {
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>内容: やわらか食（凍結含浸法・歯茎や舌でつぶせるやわらかさ）／ムースセット食（噛む力・飲み込む力が弱っている方向け）</li><li>区分: 「特別用途食品（えん下困難者用食品）ではありません」「スマイルケア食（新しい介護食品）です」</li><li>料金（税込）: ごはん付き885円・おかずのみ777円。会費・配達料なし</li><li>届き方: 常温で店舗スタッフが手渡し。やわらか食・ムースセット食は温め不可</li><li>注文: 1食から・注文とキャンセルは前日17時まで（配達エリアは店舗検索で確認）</li><li>出典: <a href="https://takuhaicook123.jp/menu/yawaraka" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式 やわらか食</a>・<a href="https://takuhaicook123.jp/menu/mousse" target="_blank" rel="noopener noreferrer" className="text-accent underline">ムースセット食</a>・<a href="https://takuhaicook123.jp/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">FAQ</a></li></ul>
         <p className="text-sm mb-6 leading-relaxed">冷凍庫の空きを気にせず、毎回手渡しで受け取れる点が他の6社と異なります。料金改定の経緯などは<Link href="/articles/takuhai-cook123-kuchikomi/" className="text-accent underline">宅配クック123の料金・配達料</Link>で解説しています。</p>
         <SubHeading>ミールタイム（やわらか食）</SubHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>内容: 「咀嚼・嚥下が困難な方におすすめ」・おかずは290〜350kcal未満・塩分2.0g未満</li><li>料金: おかず669円（インターネット価格・通常690円）・ごはん付き711円</li><li>送料: 冷凍商品は合計4,980円以上で無料・未満は950円（ヤマト運輸 クール宅急便）</li><li>出典: <a href="https://www.mealtime.jp/menu" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式 メニュー紹介</a>・<a href="https://www.mealtime.jp/shop/freight" target="_blank" rel="noopener noreferrer" className="text-accent underline">送料</a></li></ul>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>内容: 「咀嚼・嚥下が困難な方におすすめ」・おかずは290〜350kcal未満・塩分2.0g未満</li><li>料金: おかず689円（インターネット価格・通常711円）・ごはん付き731円（2026年12月30日確認）</li><li>送料: 冷凍商品はインターネット・定期便が合計4,980円以上、電話・FAX・郵送が6,980円以上で無料・未満は1,050円（ヤマト運輸 クール宅急便）</li><li>出典: <a href="https://www.mealtime.jp/menu" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式 メニュー紹介</a>・<a href="https://www.mealtime.jp/shop/freight" target="_blank" rel="noopener noreferrer" className="text-accent underline">送料</a></li></ul>
         <p className="text-sm mb-6 leading-relaxed">ミールタイムは電話注文で栄養士に相談できるサービスです。注文方法は<Link href="/articles/mealtime-kuchikomi/" className="text-accent underline">ミールタイムの評判・口コミと料金</Link>にまとめています。</p>
         <SectionHeading id="choose">選ぶときの確認ポイント</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>必要なやわらかさ: 専門職から指示された食形態（UDF区分・学会分類など）と、各社の表記が合っているか</li><li>UDF区分の明記: 区分の表示があるのはワタミのムース食とベネッセのムースのおかず。他社は自社の表現なので、試してから判断する</li><li>冷凍庫の空き: 冷凍の6社はまとめて届く。冷凍庫が小さい場合はクック123（常温・毎日手渡し）が選択肢</li><li>送料込みで比べる: 7食単位では送料の比率が大きい。続ける場合は14〜21食の定期で1食あたりが下がる社が多い</li><li>締切: まごころは6日前16時、食宅便は5日前、ベネッセは7日前。入院などで止めるときに間に合うか</li></ul>

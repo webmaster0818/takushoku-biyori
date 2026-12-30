@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const ARTICLE_TITLE =
-  "GREEN SPOON（グリーンスプーン）は中国産？全128商品の原材料表示を集計｜中国の表記は47商品・カテゴリ別の内訳";
+  "GREEN SPOON（グリーンスプーン）は中国産？全131商品の原材料表示を集計｜中国の表記は46商品・カテゴリ別の内訳";
 const ARTICLE_DESCRIPTION =
-  "グリーンスプーンの公式商品ページ128件の原材料欄を当サイトで集計しました。中国の表記がある商品は47件で、スープ・サラダは全商品、スムージーは0件でした。表示の読み方（国内製造・又は表示）も消費者庁の資料で解説します（2026年12月7日確認）。";
+  "グリーンスプーンの公式商品ページ131件の原材料欄を当サイトで集計しました。中国の表記がある商品は46件で、スープは18件中17件、サラダは全6件、スムージーは0件でした。表示の読み方（国内製造・又は表示）も消費者庁の資料で解説します（2026年12月30日確認）。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/green-spoon-chugokusan/";
 const OFFICIAL_URL = "https://green-spoon.jp/";
 
@@ -20,15 +20,15 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-07T00:00:00+09:00",
-    modifiedTime: "2026-12-07T00:00:00+09:00",
+    modifiedTime: "2026-12-30T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "グリーンスプーンは中国産ですか？", answer: "中国産の原材料を使った商品があります。2026年12月7日に公式の商品ページ128件を当サイトで集計したところ、原材料欄に中国の表記がある商品は47件でした。" },
-  { question: "中国の表記が多いのはどのカテゴリですか？", answer: "スープ（16件）とサラダ（6件）は全商品に中国の表記がありました。メインディッシュは50件中21件、ライス&パスタは8件中3件、デリ弁当は35件中1件、スムージーは13件中0件です。" },
-  { question: "どの野菜が中国産ですか？", answer: "原材料欄で「（中国）」と書かれていた商品数が多いのは、キャベツ（8件）・れんこん（6件）・ピーマン3色ミックス・ブロッコリー・里芋・かぶ・たまねぎ（各3件）でした。" },
+  { question: "グリーンスプーンは中国産ですか？", answer: "中国産の原材料を使った商品があります。2026年12月30日に公式の商品ページ131件を当サイトで集計したところ、原材料欄に中国の表記がある商品は46件でした。" },
+  { question: "中国の表記が多いのはどのカテゴリですか？", answer: "スープは18件中17件、サラダは6件すべてに中国の表記がありました。メインディッシュは49件中19件、ライス&パスタは8件中3件、デリ弁当は37件中1件、スムージーは13件中0件です。" },
+  { question: "どの野菜が中国産ですか？", answer: "原材料欄で「（中国）」と書かれていた商品数が多いのは、キャベツ（8件）・れんこん（6件）・ブロッコリー・里芋・かぶ・たまねぎ（各3件）でした。" },
   { question: "デリ弁当は中国産を使っていないのですか？", answer: "そうとは言えません。デリ弁当の原材料欄は野菜の多くに産地が書かれていません。同じ料理のメインディッシュでは「れんこん（中国）」と書かれている例があります。" },
   { question: "「国内製造」と書いてあれば国産ですか？", answer: "消費者庁の説明では、「国内製造」は加工品を日本で作ったという意味で、中に使われた原料が国産という意味ではありません。" },
 ];
@@ -147,7 +147,7 @@ export default function GreenSpoonChugokusanPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-07T00:00:00+09:00",
-    dateModified: "2026-12-07T00:00:00+09:00",
+    dateModified: "2026-12-30T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -188,7 +188,7 @@ export default function GreenSpoonChugokusanPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-07">公開: 2026年12月7日（公式サイトで確認）</time>
+            <time dateTime="2026-12-30">公開: 2026年12月7日／更新: 2026年12月30日（公式サイトで確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -198,7 +198,7 @@ export default function GreenSpoonChugokusanPage() {
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="mb-3">
-            GREEN SPOON（グリーンスプーン）は、野菜を多く使った冷凍のおかず・スープ・スムージーなどを届けるサービスです。「中国産の野菜が使われているのか」を確かめたい方に向けて、当サイトは2026年12月7日に公式サイトの商品ページ128件を1件ずつ開き、原材料欄に書かれた産地・製造地を数えました。
+            GREEN SPOON（グリーンスプーン）は、野菜を多く使った冷凍のおかず・スープ・スムージーなどを届けるサービスです。「中国産の野菜が使われているのか」を確かめたい方に向けて、当サイトは2026年12月30日に公式サイトの商品ページ131件を1件ずつ開き、原材料欄に書かれた産地・製造地を数えました。
           </p>
           <p className="mb-3">
             この記事の数字は、公式サイトの原材料表示を当サイトが集計した結果です。安全性の評価は行っていません。表示の読み方は消費者庁の資料にもとづいて説明します。
@@ -207,7 +207,7 @@ export default function GreenSpoonChugokusanPage() {
 
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">GREEN SPOONの原材料の産地（要点）</p>
-          <p className="text-sm leading-relaxed mb-4">公式の商品ページ128件のうち、原材料欄に「中国」の表記がある商品は47件でした（2026年12月7日・当サイト集計）。スープ（16件）とサラダ（6件）は全商品、メインディッシュは50件中21件、スムージーは0件です。表記の多い原材料はキャベツ・れんこん・ブロッコリー・里芋・かぶなどの野菜です。デリ弁当は35件中1件ですが、野菜の産地を書いていない原材料が多く、中国産を使っていないという意味ではありません。</p>
+          <p className="text-sm leading-relaxed mb-4">公式の商品ページ131件のうち、原材料欄に「中国」の表記がある商品は46件でした（2026年12月30日・当サイト集計）。スープは18件中17件、サラダは6件すべて、メインディッシュは49件中19件、スムージーは0件です。表記の多い原材料はキャベツ・れんこん・ブロッコリー・里芋・かぶなどの野菜です。デリ弁当は37件中1件ですが、野菜の産地を書いていない原材料が多く、中国産を使っていないという意味ではありません。</p>
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 確認できたこと</p>
@@ -215,7 +215,7 @@ export default function GreenSpoonChugokusanPage() {
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>スープ・サラダは全商品に中国の表記がある</li><li>産地の書かれていない原材料は、どこの国のものか分からない</li><li>原料事情で産地が変わることがある（商品の表示が優先）</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>スープは18件中17件、サラダは全商品に中国の表記がある</li><li>産地の書かれていない原材料は、どこの国のものか分からない</li><li>原料事情で産地が変わることがある（商品の表示が優先）</li></ul>
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
@@ -226,24 +226,24 @@ export default function GreenSpoonChugokusanPage() {
         <TableOfContents />
 
         <SectionHeading id="answer">GREEN SPOONに中国産の原材料はあるか</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">あります。2026年12月7日に公式サイトに掲載されていた128商品のうち、原材料欄に「中国」と書かれた原材料を含む商品は<strong>47件（約37%）</strong>でした。内訳は次のとおりです。</p>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>「キャベツ（中国）」のように中国だけが書かれた原材料を含む：39件</li><li>「ブロッコリー（エクアドル又は中国）」のように「又は」で中国が含まれる表記だけ：6件</li><li>「揚げなす（ベトナム製造又は中国製造）」のように、加工した原材料の製造地が中国：5件（うち3件は上の2つと重なり、製造地の表記だけで中国が出てくるのは水餃子の2件）</li></ul>
-        <p className="text-sm mb-6 leading-relaxed">中国以外では、ブロッコリーのエクアドル、バナナのエクアドル又はフィリピン、マンゴーのベトナム又はペルー、加工品のタイ製造・ベトナム製造などが見られました。肉や魚の加工品には「国内製造」の表記が多く、62商品に「国内製造」の原材料がありました。</p>
-        <p className="text-xs text-warm-gray mb-6">※出典: GREEN SPOON 公式 商品ページ128件の原材料欄（<a href="https://green-spoon.jp/products/delibento" target="_blank" rel="noopener noreferrer" className="text-accent underline">デリ弁当</a>・<a href="https://green-spoon.jp/products/maindish" target="_blank" rel="noopener noreferrer" className="text-accent underline">メインディッシュ</a>・<a href="https://green-spoon.jp/products/ricepasta" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライス&パスタ</a>・<a href="https://green-spoon.jp/products/soup" target="_blank" rel="noopener noreferrer" className="text-accent underline">スープ</a>・<a href="https://green-spoon.jp/products/salad" target="_blank" rel="noopener noreferrer" className="text-accent underline">サラダ</a>・<a href="https://green-spoon.jp/products/smoothie" target="_blank" rel="noopener noreferrer" className="text-accent underline">スムージー</a>の各一覧から2026年12月7日に取得）。件数は当サイトが原材料欄（添加物を除く部分）の括弧内の国名を数えた値です。</p>
+        <p className="text-sm mb-6 leading-relaxed">あります。2026年12月30日に公式サイトに掲載されていた131商品のうち、原材料欄に「中国」と書かれた原材料を含む商品は<strong>46件（約35%）</strong>でした。内訳は次のとおりです。</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>「キャベツ（中国）」のように中国だけが書かれた原材料を含む：37件</li><li>「ブロッコリー（エクアドル又は中国）」のように「又は」で中国が含まれる表記だけ：6件</li><li>「揚げなす（ベトナム製造又は中国製造）」のように、加工した原材料の製造地が中国：6件（うち3件は上の2つと重なり、製造地の表記だけで中国が出てくるのは水餃子の2件とスープ「Moment」のロマネスコの1件）</li></ul>
+        <p className="text-sm mb-6 leading-relaxed">中国以外では、ブロッコリーのエクアドル、バナナのエクアドル又はフィリピン、マンゴーのベトナム又はペルー、加工品のタイ製造・ベトナム製造などが見られました。肉や魚の加工品には「国内製造」の表記が多く、61商品に「国内製造」の原材料がありました。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: GREEN SPOON 公式 商品ページ131件の原材料欄（<a href="https://green-spoon.jp/products/delibento" target="_blank" rel="noopener noreferrer" className="text-accent underline">デリ弁当</a>・<a href="https://green-spoon.jp/products/maindish" target="_blank" rel="noopener noreferrer" className="text-accent underline">メインディッシュ</a>・<a href="https://green-spoon.jp/products/ricepasta" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライス&パスタ</a>・<a href="https://green-spoon.jp/products/soup" target="_blank" rel="noopener noreferrer" className="text-accent underline">スープ</a>・<a href="https://green-spoon.jp/products/salad" target="_blank" rel="noopener noreferrer" className="text-accent underline">サラダ</a>・<a href="https://green-spoon.jp/products/smoothie" target="_blank" rel="noopener noreferrer" className="text-accent underline">スムージー</a>の各一覧から2026年12月30日に取得）。件数は当サイトが原材料欄（添加物を除く部分）の括弧内の国名を数えた値です。</p>
         <SectionHeading id="category">カテゴリ別：中国の表記がある商品の数</SectionHeading>
         <ComparisonTable
           headers={["カテゴリ", "商品数", "中国の表記あり", "主な原材料"]}
           rows={[
-            ["スープ", "16", "16（全商品）", "キャベツ・菜の花・小松菜・カリフラワー・ほうれん草（中国又はミャンマー）など"],
+            ["スープ", "18", "17", "キャベツ・菜の花・小松菜・カリフラワー・ほうれん草（中国又はミャンマー）など"],
             ["サラダ", "6", "6（全商品）", "ブロッコリー（エクアドル又は中国）・キャベツ・れんこんなど"],
-            ["メインディッシュ", "50", "21", "キャベツ・れんこん・ピーマン3色ミックス・たまねぎなど"],
+            ["メインディッシュ", "49", "19", "れんこん・ブロッコリー・キャベツ・たまねぎなど"],
             ["ライス&パスタ", "8", "3", "キャベツ・たまねぎ・スナップえんどう"],
-            ["デリ弁当", "35", "1", "水餃子（中国製造）"],
+            ["デリ弁当", "37", "1", "水餃子（中国製造）"],
             ["スムージー", "13", "0", "―（果物はバナナ〔エクアドル又はフィリピン〕・マンゴー〔ベトナム又はペルー〕などの表記）"],
-            ["合計", "128", "47", "―"],
+            ["合計", "131", "46", "―"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※当サイト集計（2026年12月7日）。同じ料理名でデリ弁当とメインディッシュの両方にある6品は、原材料欄が別なのでそれぞれ1件として数えました。</p>
+        <p className="text-xs text-warm-gray mb-6">※当サイト集計（2026年12月30日）。同じ料理名でデリ弁当とメインディッシュの両方にある7品は、原材料欄が別なのでそれぞれ1件として数えました。</p>
         <p className="text-sm mb-6 leading-relaxed">スープとサラダは、具材の野菜が主役の商品です。原材料欄の先頭近くに野菜が並び、その多くに産地が書かれているため、中国の表記がある商品の割合が高くなっています。一方、スムージーは果物と野菜を凍らせたもので、今回の集計では中国の表記はありませんでした。</p>
         <SectionHeading id="yasai">中国の表記が多い原材料</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">「（中国）」と単独で書かれていた原材料を、登場する商品数の多い順に並べました。</p>
@@ -251,30 +251,30 @@ export default function GreenSpoonChugokusanPage() {
           headers={["原材料", "商品数", "原材料", "商品数"]}
           rows={[
             ["キャベツ", "8", "かぼちゃ", "2"],
-            ["れんこん", "6", "たけのこ", "2"],
-            ["ピーマン3色ミックス", "3", "カリフラワー", "2"],
+            ["れんこん", "6", "カリフラワー", "2"],
             ["ブロッコリー", "3", "小松菜", "2"],
             ["里芋", "3", "菜の花", "2"],
             ["かぶ", "3", "赤黄パプリカ", "2"],
-            ["たまねぎ", "3", "とうもろこし・大根・にんじん・ニラ・スナップえんどう・赤パプリカ", "各1"],
+            ["たまねぎ", "3", "たけのこ・とうもろこし・大根・にんじん・ニラ・スナップえんどう・赤パプリカ", "各1"],
+            ["ピーマン3色ミックス", "2", "―", "―"],
           ]}
         />
-        <p className="text-sm mb-6 leading-relaxed">「又は」で中国が含まれる表記では、ブロッコリー（エクアドル又は中国）が8商品、ほうれん草（中国又はミャンマー）が4商品、ロマネスコ（エクアドル又は中国）が2商品でした。加工した原材料では、揚げなす（ベトナム製造又は中国製造）が3商品、水餃子の製造地が中国の商品が2つ（デリ弁当とメインディッシュ）ありました。</p>
-        <p className="text-xs text-warm-gray mb-6">※当サイト集計（2026年12月7日）。1つの商品に同じ原材料が2回出る場合も1商品として数えています。</p>
+        <p className="text-sm mb-6 leading-relaxed">「又は」で中国が含まれる表記では、ブロッコリー（エクアドル又は中国）が8商品、ほうれん草（中国又はミャンマー）が4商品、ロマネスコ（エクアドル又は中国）が2商品でした。加工した原材料では、揚げなす（ベトナム製造又は中国製造）が3商品、水餃子の製造地が中国の商品が2つ（デリ弁当とメインディッシュ）、ロマネスコ（中国製造）が1商品ありました。</p>
+        <p className="text-xs text-warm-gray mb-6">※当サイト集計（2026年12月30日）。1つの商品に同じ原材料が2回出る場合も1商品として数えています。</p>
         <SectionHeading id="yomikata">原材料表示の読み方（国内製造・又は表示）</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">消費者庁によると、国内で作られた加工食品は、重さの割合がいちばん多い原材料の産地を表示する義務があります（令和4年4月から完全実施）。2番目以降の原材料の産地表示は義務ではなく、メーカーの自主的な取り組みです。GREEN SPOONの原材料欄で野菜の産地が書かれているのは、この自主的な表示にあたるものが多いと考えられます。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li><strong>「国内製造」</strong>：その原材料（加工品）を日本で作ったという意味です。中に使われた肉や野菜が国産という意味ではありません</li><li><strong>「A国又はB国」</strong>：A国とB国以外の原材料は使われていません。過去の使用実績で多いほうの国が先に書かれます</li><li><strong>「○○製造」</strong>：加工品が作られた国です。原料の産地ではありません</li></ul>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.caa.go.jp/policies/policy/food_labeling/quality/country_of_origin/" target="_blank" rel="noopener noreferrer" className="text-accent underline">消費者庁 新たな加工食品の原料原産地表示制度に関する情報</a>・<a href="https://www.caa.go.jp/policies/policy/food_labeling/quality/country_of_origin/assets/food_labeling_cms201_260323_02.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">加工食品の原料原産地表示制度（パンフレット）</a>（2026年12月7日確認）</p>
         <SectionHeading id="deli">デリ弁当に中国の表記が少ない理由</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">デリ弁当は35件中1件と、中国の表記が少なくなっています。ただし、これはデリ弁当に中国産の野菜が使われていないことを意味しません。デリ弁当の原材料欄は、野菜の多くに産地が書かれていないためです。</p>
-        <p className="text-sm mb-6 leading-relaxed">たとえば「鱈と揚げなすのフルーツ黒酢あん」は、デリ弁当とメインディッシュの両方にあります。メインディッシュの原材料欄では「れんこん（中国）」と書かれていますが、デリ弁当の原材料欄では同じ料理の「れんこん」に産地が書かれていません（2026年12月7日時点）。デリ弁当で中国の表記がないのは、表示の書き方の違いによるものとみられます。</p>
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://green-spoon.jp/products/delibento" target="_blank" rel="noopener noreferrer" className="text-accent underline">GREEN SPOON デリ弁当</a>・<a href="https://green-spoon.jp/products/maindish" target="_blank" rel="noopener noreferrer" className="text-accent underline">メインディッシュ</a>の同名商品の原材料欄（2026年12月7日確認）</p>
+        <p className="text-sm mb-6 leading-relaxed">デリ弁当は37件中1件と、中国の表記が少なくなっています。ただし、これはデリ弁当に中国産の野菜が使われていないことを意味しません。デリ弁当の原材料欄は、野菜の多くに産地が書かれていないためです。</p>
+        <p className="text-sm mb-6 leading-relaxed">たとえば「鱈と揚げなすのフルーツ黒酢あん」は、デリ弁当とメインディッシュの両方にあります。メインディッシュの原材料欄では「れんこん（中国）」と書かれていますが、デリ弁当の原材料欄では同じ料理の「れんこん」に産地が書かれていません（2026年12月30日時点）。デリ弁当で中国の表記がないのは、表示の書き方の違いによるものとみられます。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://green-spoon.jp/products/delibento" target="_blank" rel="noopener noreferrer" className="text-accent underline">GREEN SPOON デリ弁当</a>・<a href="https://green-spoon.jp/products/maindish" target="_blank" rel="noopener noreferrer" className="text-accent underline">メインディッシュ</a>の同名商品の原材料欄（2026年12月30日確認）</p>
         <SectionHeading id="promise">公式の「食品づくりの約束」</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">GREEN SPOONは公式サイトの「食品づくりの約束」で、野菜について「食品衛生法などの基準を満たした野菜を採用します」「輸入品は国産品と同等品質の野菜のみを取り扱います」と書いています。肉や魚については「産地・製造方法が明らかである肉や魚のみを使用します」としています。</p>
         <p className="text-sm mb-6 leading-relaxed">産地そのものを国内に限るという約束ではありません。輸入の野菜を使うことを前提に、品質の基準を設けている、という書き方です。</p>
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://green-spoon.jp/green-promise" target="_blank" rel="noopener noreferrer" className="text-accent underline">GREEN SPOON 食品づくりの約束</a>（2026年12月7日確認）</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://green-spoon.jp/green-promise" target="_blank" rel="noopener noreferrer" className="text-accent underline">GREEN SPOON 食品づくりの約束</a>（2026年12月30日確認）</p>
         <SectionHeading id="erabikata">産地が気になる場合の選び方</SectionHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li><strong>注文前に商品ページの原材料欄を見る</strong>：公式サイトの各商品ページに原材料が載っています。表示は製造時期で変わることがあり、公式は「サイト表記と製品表示に一部相違がある場合がございます」と注記しています</li><li><strong>カテゴリで選ぶ</strong>：今回の集計では、スムージーは中国の表記が0件、スープ・サラダは全件でした</li><li><strong>産地の書かれていない原材料もある</strong>：表記がないことは「国産」の意味ではありません</li></ul>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li><strong>注文前に商品ページの原材料欄を見る</strong>：公式サイトの各商品ページに原材料が載っています。表示は製造時期で変わることがあり、公式は「サイト表記と製品表示に一部相違がある場合がございます」と注記しています</li><li><strong>カテゴリで選ぶ</strong>：今回の集計では、スムージーは中国の表記が0件、スープは18件中17件、サラダは全件でした</li><li><strong>産地の書かれていない原材料もある</strong>：表記がないことは「国産」の意味ではありません</li></ul>
         <p className="text-sm mb-6 leading-relaxed">料金や口コミは<Link href="/articles/green-spoon-kuchikomi/" className="text-accent underline">GREEN SPOONの口コミ・評判</Link>、解約の方法は<Link href="/articles/green-spoon-kaiyaku/" className="text-accent underline">GREEN SPOONの解約方法</Link>で扱っています。食材の産地を重視して選びたい方は<Link href="/articles/mutenka-takuhai-bento/" className="text-accent underline">無添加の宅配弁当</Link>の記事もご覧ください。</p>
 
 
@@ -287,7 +287,7 @@ export default function GreenSpoonChugokusanPage() {
         </div>
 
         <SectionHeading id="summary">まとめ</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">GREEN SPOONの公式商品ページ128件のうち、原材料欄に中国の表記がある商品は47件でした（2026年12月7日・当サイト集計）。スープ・サラダは全商品、メインディッシュは約4割、スムージーは0件です。デリ弁当は表記が少ないものの、野菜の産地が書かれていない原材料が多い点に注意が必要です。</p>
+        <p className="text-sm mb-6 leading-relaxed">GREEN SPOONの公式商品ページ131件のうち、原材料欄に中国の表記がある商品は46件でした（2026年12月30日・当サイト集計）。スープは18件中17件、サラダは全商品、メインディッシュは約4割、スムージーは0件です。デリ弁当は表記が少ないものの、野菜の産地が書かれていない原材料が多い点に注意が必要です。</p>
         <p className="text-sm mb-6 leading-relaxed">原材料と産地は、原料事情や製造時期で変わることがあります。注文する前に、公式サイトの商品ページと届いた商品の表示をご確認ください。</p>
 
         <OfficialButton>GREEN SPOON公式サイトで原材料を確認する</OfficialButton>

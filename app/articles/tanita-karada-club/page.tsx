@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "タニタの宅配弁当「からだ倶楽部」とは｜料金・配達エリア・夕食と翌朝食の献立、注文締切を公式で確認";
 const ARTICLE_DESCRIPTION =
-  "タニタ監修の宅配弁当「からだ倶楽部」（株式会社レパスト）について、5日分14,850円（税・宅配料込）の料金、1都3県の配達エリア、2026年12月の献立のカロリー・塩分、注文締切を公式サイトで確認しました（2026年12月11日確認）。";
+  "タニタ監修の宅配弁当「からだ倶楽部」（株式会社レパスト）について、5日分14,850円（税・宅配料込）の料金、1都3県の配達エリア、2026年12月の献立のカロリー・塩分、注文締切を公式サイトで確認しました（2026年12月30日確認）。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/tanita-karada-club/";
 const OFFICIAL_URL = "https://karada-club.info/";
 
@@ -20,17 +20,17 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-11T00:00:00+09:00",
-    modifiedTime: "2026-12-11T00:00:00+09:00",
+    modifiedTime: "2026-12-30T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "タニタの宅配弁当は今も申し込めますか？", answer: "申し込めます。タニタ監修の「からだ倶楽部」は株式会社レパストが提供しており、2026年12月11日時点で、公式サイトに2026年12月・2027年1月のメニューカレンダーが、公式通販に12月21日〜25日分以降の商品が掲載されています。" },
+  { question: "タニタの宅配弁当は今も申し込めますか？", answer: "申し込めます。タニタ監修の「からだ倶楽部」は株式会社レパストが提供しており、2026年12月30日時点で、公式サイトに2027年1月のメニューカレンダーが掲載されています。次に申し込めるのは1月11日〜15日分で、締切は1月6日17時です。" },
   { question: "料金はいくらですか？", answer: "夕食と翌朝食の2食1セットを5日分で14,850円（税・宅配料込）です。1セット（1日分）あたり2,970円、1食あたり1,485円になります（当サイト計算）。" },
-  { question: "1日分だけ試せますか？", answer: "公式サイトでは、初めての方向けに1日分の体験コースを電話で受け付けると案内されています。体験コースの価格は2,376円と掲載されていますが、この案内の画像は2022年の価格改定より前から掲載されているため、申し込み時に電話で確認してください。" },
+  { question: "1日分だけ試せますか？", answer: "2026年12月30日時点の公式サイトには、1日分の体験コースの案内は表示されていません。申し込みは5日分（14,850円）が単位です。1日分で試せるかどうかは、公式の電話窓口（0120-47-0089、平日10:00〜17:00）でご確認ください。" },
   { question: "配達エリアはどこですか？", answer: "東京都・神奈川県・千葉県・埼玉県の一部の地域です。東京23区全域と多摩地区の18市、横浜市・川崎市の全区、さいたま市・千葉市の一部の区などが対象で、エリア内でも一部届かない地域があります。" },
-  { question: "注文の締切はいつですか？", answer: "5日分ごとに締切が決まっており、メニューカレンダーに記載されています。たとえば12月21日〜25日分は12月16日17時まで、2027年1月4日〜8日分は12月28日17時までです。" },
+  { question: "注文の締切はいつですか？", answer: "5日分ごとに締切が決まっており、メニューカレンダーに記載されています。2027年1月11日〜15日分は1月6日17時まで、1月18日〜22日分は1月13日17時までです。1月4日〜8日分は12月28日17時で締め切られました。" },
   { question: "冷凍の弁当ですか？", answer: "冷蔵のお弁当です。在宅時は手渡し、不在時は貸し出しの不在箱に蓄冷剤と一緒に入れて置き配され、設置から約8時間の保冷効果があると案内されています。" },
 ];
 
@@ -147,7 +147,7 @@ export default function TanitaKaradaClub() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-11T00:00:00+09:00",
-    dateModified: "2026-12-11T00:00:00+09:00",
+    dateModified: "2026-12-30T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -188,7 +188,7 @@ export default function TanitaKaradaClub() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-11">公開: 2026年12月11日（公式サイトで確認）</time>
+            <time dateTime="2026-12-30">公開: 2026年12月11日／更新: 2026年12月30日（公式サイトで確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -207,7 +207,7 @@ export default function TanitaKaradaClub() {
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 特徴</p>
-              <ul className="space-y-1 list-disc list-inside"><li>タニタが監修し、2食で1,000kcal前後・野菜350g以上・1食の塩分3g以下を掲げている</li><li>冷蔵の日替わり献立で、宅配料は料金に含まれる</li><li>初めての方向けの1日分の体験コースがある（電話受付）</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>タニタが監修し、2食で1,000kcal前後・野菜350g以上・1食の塩分3g以下を掲げている</li><li>冷蔵の日替わり献立で、宅配料は料金に含まれる</li></ul>
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
@@ -237,11 +237,10 @@ export default function TanitaKaradaClub() {
             ["1セット（1日分）あたり", "2,970円（当サイト計算）"],
             ["1食あたり", "1,485円（当サイト計算）"],
             ["送料", "無料（料金に含まれる）"],
-            ["1日分の体験コース", "2,376円と掲載（電話受付。下記の注意を参照）"],
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://karada-club.info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">からだ倶楽部 公式サイト</a>・<a href="https://karada-club.info/menu_kongetsu.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">2026年12月メニューカレンダー（PDF）</a>・<a href="https://shopping.stork-web.com/SHOP/202812/list.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式通販 からだ倶楽部 商品一覧</a>（2026年12月11日確認）。1日分・1食あたりは14,850円を5または10で割った当サイトの計算です。</p>
-        <p className="text-sm mb-6 leading-relaxed">公式サイトに掲載されている2022年4月の価格改定のお知らせ（PDF）では、5日分の価格が11,880円から13,500円（税込）に改定されたと案内されていました。現在の公式サイト・メニューカレンダー・公式通販の価格は14,850円で、その後も改定されていることになります。1日分の体験コースの2,376円は、公式サイトの案内画像に記載された金額で、この画像は価格改定の前から掲載されているため、現在の価格は申し込み時に電話で確認してください。</p>
+        <p className="text-sm mb-6 leading-relaxed">公式サイトに掲載されている2022年4月の価格改定のお知らせ（PDF）では、5日分の価格が11,880円から13,500円（税込）に改定されたと案内されていました。現在の公式サイト・メニューカレンダー・公式通販の価格は14,850円で、その後も改定されていることになります。</p>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://karada-club.info/kakakukaitei.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">「レパスト宅配サービス」販売価格変更のお知らせ（2022年4月・PDF）</a>（2026年12月11日確認）</p>
         <p className="text-sm mb-6 leading-relaxed">1食1,485円は、当サイトの料金白書で比べている冷凍の宅配弁当の1食あたりと比べると高めです。冷蔵の日替わり弁当で、送料と配達・置き配の費用が料金に含まれている点が異なります。各社の送料込みの1食を比べたい場合は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食の料金白書</Link>をご覧ください。</p>
         <SectionHeading id="kondate">献立とカロリー・塩分（2026年12月）</SectionHeading>
@@ -286,23 +285,21 @@ export default function TanitaKaradaClub() {
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://karada-club.info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">からだ倶楽部 公式サイト（商品の受け渡し・配達時間・お召し上がり方）</a>（2026年12月11日確認）</p>
         <p className="text-sm mb-6 leading-relaxed">冷凍ではなく、近くの事業者が冷蔵の弁当を届ける宅配サービスを比べたい場合は<Link href="/articles/chikaku-takuhai-bento/" className="text-accent underline">近くの宅配弁当の探し方</Link>もご覧ください。</p>
         <SectionHeading id="shimekiri">注文の締切と支払い</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">からだ倶楽部は前金制で、入金を確認してからお届けの手配がされます。注文の締切は5日分ごとにメニューカレンダーに記載されており、締切後の注文・キャンセルはできません。2026年12月11日時点で公式通販に掲載されていた分と締切は次のとおりです。</p>
+        <p className="text-sm mb-6 leading-relaxed">からだ倶楽部は前金制で、入金を確認してからお届けの手配がされます。注文の締切は5日分ごとにメニューカレンダーに記載されており、締切後の注文・キャンセルはできません。2026年12月30日時点でこれから締切を迎える分は次のとおりです。</p>
         <ComparisonTable
           headers={["お届けの5日分", "お申し込み・変更の締切（メニューカレンダー）"]}
           rows={[
-            ["12月21日〜12月25日", "12月16日 17:00"],
-            ["2027年1月4日〜1月8日", "12月28日 17:00"],
-            ["1月11日〜1月15日", "1月6日 17:00"],
+            ["2027年1月11日〜1月15日", "1月6日 17:00"],
             ["1月18日〜1月22日", "1月13日 17:00"],
             ["1月25日〜1月29日", "1月20日 17:00"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://karada-club.info/menu_kongetsu.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">2026年12月メニューカレンダー</a>・<a href="https://karada-club.info/menu_raigetsu.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">2027年1月メニューカレンダー</a>・<a href="https://shopping.stork-web.com/SHOP/202812/list.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式通販 からだ倶楽部 商品一覧</a>（2026年12月11日確認）。12月28日〜2027年1月1日の週は、メニューカレンダーにお届けの記載がありません。</p>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>申し込み方法：公式通販（Web）または電話（0120-47-0089、平日10:00〜17:00）</li><li>Webの支払い方法：クレジットカード（VISA・Mastercard・JCB・AMEX・Diners）。支払い期限はお届け日の4営業日前まで</li><li>仕入れの都合により、締切前でも注文を締め切る場合があると案内されている</li></ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://karada-club.info/menu_kongetsu.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">2026年12月メニューカレンダー</a>・<a href="https://karada-club.info/menu_raigetsu.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">2027年1月メニューカレンダー</a>（2026年12月30日確認）。12月28日〜2027年1月1日の週は、メニューカレンダーにお届けの記載がありません。</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>申し込み方法：公式通販（Web）または電話（0120-47-0089、平日10:00〜17:00）</li><li>支払い方法：公式サイトでは、Webはクレジットカード・コンビニ決済、電話はクレジットカード・コンビニ決済・振込と案内されている（2026年12月30日確認）。支払い期限はお届け日の4営業日前まで</li><li>仕入れの都合により、締切前でも注文を締め切る場合があると案内されている</li></ul>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://shopping.stork-web.com/hpgen/HPB/shop/business.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">レパスト宅配サービス 特定商取引法に関する表示</a>・<a href="https://karada-club.info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">からだ倶楽部 公式サイト</a>（2026年12月11日確認）</p>
         <SectionHeading id="chuui">申し込み前に確認したい点</SectionHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>食品のため、お客様都合の返品・交換はできない。不良品は商品到着当日の17時までに電話で連絡する</li><li>1日分の体験コースはWebでは受け付けておらず、電話で申し込む。体験後はアンケートの記入を依頼される</li><li>体験コースの案内画像では配達時間が「11時から18時30分」と記載されており、通常の配達時間（午前9時ごろから午後）とは異なる</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://shopping.stork-web.com/hpgen/HPB/shop/business.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">レパスト宅配サービス 特定商取引法に関する表示</a>・<a href="https://karada-club.info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">からだ倶楽部 公式サイト（1日分ご体験コース）</a>（2026年12月11日確認）</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>食品のため、お客様都合の返品・交換はできない。不良品は商品到着当日の17時までに電話で連絡する</li><li>1日分の体験コースの案内は、公式サイトに表示されていない（2026年12月30日時点）。5日分より少ない日数で試したい場合は、申し込み前に電話で確認する</li></ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://shopping.stork-web.com/hpgen/HPB/shop/business.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">レパスト宅配サービス 特定商取引法に関する表示</a>・<a href="https://karada-club.info/" target="_blank" rel="noopener noreferrer" className="text-accent underline">からだ倶楽部 公式サイト</a>（2026年12月11日確認。体験コースの案内の有無は2026年12月30日に公式サイトで確認）</p>
         <p className="text-sm mb-6 leading-relaxed">配達エリア外の方や、冷凍で全国に届く宅配弁当を比べたい方は、<Link href="/articles/koureisha-osusume/" className="text-accent underline">高齢者向けの宅配弁当</Link>や<Link href="/articles/diet-osusume/" className="text-accent underline">ダイエット向けの宅配弁当</Link>もご覧ください。</p>
 
         <SectionHeading id="faq">よくある質問（FAQ）</SectionHeading>

@@ -5,20 +5,20 @@ import Link from "next/link";
   ミールタイム（株式会社ファンデリー）の受け皿ページ。
   ⚠️ 作った理由: 中小ブランド×口コミ面が当サイトの勝ち型。
      「食事療法（腎臓病・糖尿病）× 管理栄養士に無料相談」という軸は既存58記事に無い。
-  ⚠️ 数値は 2026-11-04（11-14 に再照合・一致）に公式（www.mealtime.jp。mealtime.jp は証明書切れ）で確認したもののみ。
-  ⚠️ 1食の価格は商品ページ（/shop/items/<番号>）の通常価格・インターネット価格。区分ごとの先頭10商品で同額を確認。
+  ⚠️ 数値は 2026-12-30 に公式（www.mealtime.jp。mealtime.jp は証明書切れ）で確認したもののみ。
+  ⚠️ 1食の価格は商品一覧のインターネット価格（区分ごとの先頭10商品で同額）と、各区分1商品の商品ページの通常価格。
      トップのプラン例の月額は「通常価格×食数」と一致し、送料を含まない。
-  ⚠️ 送料は /shop/freight・/shop/law に記載（冷凍950円・常温740円。各4,980円以上で無料）。
-  ⚠️ 公式の販売ページに税込・税別の明記が見当たらないため「税込」と書かない。
+  ⚠️ 送料は /shop/freight が正（冷凍1,050円・常温850円。無料条件は定期便・ネット4,980円、電話・FAX・郵送6,980円）。/shop/law は 12/30 時点で旧送料（950円・740円）のまま。
+  ⚠️ 商品ページに税込・税別の明記が見当たらないため、商品価格に「税込」と書かない（送料無料条件だけ「税込」の表記あり）。
   ⚠️ 口コミはこせたん宅配弁当（coop-bento.com）が引用したSNS投稿。みん評は403で本文未確認のため引用しない。
 */
 
 const ARTICLE_TITLE =
-  "ミールタイムの評判・口コミと料金｜1食646円〜・注文方法とカタログの入手先【2026年11月】";
+  "ミールタイムの評判・口コミと料金｜1食668円〜・注文方法とカタログの入手先【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "ミールタイムの評判は「普通に美味しい」がある一方、不満は薄味・量・温めムラ（出典付き）。料金は1食646〜862円、送料950円（4,980円以上無料）。注文はネット（3%引き）か栄養士が出る電話、カタログは医療機関かデジタル版で。2026年11月14日に公式で確認。";
+  "ミールタイムの評判は「普通に美味しい」がある一方、不満は薄味・量・温めムラ（出典付き）。料金は1食668〜884円、冷凍の送料1,050円（ネット・定期便は4,980円以上無料）。注文はネット（3%引き・会員登録が必要）か栄養士が出る電話、カタログは医療機関かデジタル版で。2026年12月30日に公式で確認。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/mealtime-kuchikomi/";
-const CHECKED = "2026年11月14日";
+const CHECKED = "2026年12月30日";
 const REVIEW_SOURCE = "https://coop-bento.com/mealtime-all/";
 
 export const metadata: Metadata = {
@@ -34,36 +34,36 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-09-18T00:00:00+09:00",
-    modifiedTime: "2026-11-14T00:00:00+09:00",
+    modifiedTime: "2026-12-30T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
   {
-    question: "ミールタイムは評判が悪いのですか？",
+    question: "ミールタイムは「まずい」のですか？評判は悪いですか？",
     answer:
       "第三者ブログ（こせたん宅配弁当）は、「まずい」とストレートに書いた口コミはほとんど見つからなかったとしています。挙がっている不満は「薄味」「量が少ない」「温めムラ」で、いずれも公式の基準（全商品で塩分2.0g未満、ヘルシー食おかずは300kcal未満）や容器の大きさと関係しています。量が気になる場合はヘルシー食多めがあります。当サイトは実食していません。",
   },
   {
     question: "ミールタイムはどうやって注文しますか？",
     answer:
-      "インターネット（公式オンラインショップ）か電話で注文できます。インターネット注文は通常価格の3%引きで、カタログ番号を入力して注文するページもあります。電話は0120-054-014（携帯電話からは0570-054-014）、平日9時〜17時15分で、公式によると必ず栄養士が電話に出ます。栄養士おまかせ定期便は、電話か公式の連絡フォームから申し込みます（2026年11月14日 公式サイト確認）。",
+      "インターネット（公式オンラインショップ）か電話で注文できます。インターネット注文は無料の会員登録が必要で、価格は通常価格の3%引きです。カタログ番号を入力して注文するページもあります。電話は0120-054-014（携帯電話からは0570-054-014）、平日9時〜17時15分で、公式によると必ず栄養士が電話に出ます。栄養士おまかせ定期便は、電話か公式の連絡フォームから申し込みます（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "ミールタイムのカタログはどうやって手に入れますか？",
     answer:
-      "公式のお問い合わせページによると、紙のカタログは全国約21,000か所の医療機関等で入手でき、通院先の医療機関か利用している施設から入手するよう案内されています。通院先が配布先リストにない場合は、公式サイトのデジタルカタログ（2026年秋号）を見られます（2026年11月14日 公式サイト確認）。",
+      "公式のお問い合わせページによると、紙のカタログは全国約21,000か所の医療機関等で入手でき、通院先の医療機関か利用している施設から入手するよう案内されています。通院先が配布先リストにない場合は、公式サイトのデジタルカタログ（2026年冬号）を見られます（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "ミールタイムの料金はいくらですか？",
     answer:
-      "公式の商品ページの通常価格は1食646〜862円です。ヘルシー食はおかず646円・ごはん付700円、低たんぱく食はおかず646円・ごはん付862円などで、インターネット注文は3%引きになります。定期便のプラン例は毎週7食で月約19,600円、毎週14食で月約36,176円などです（2026年11月14日 公式サイト確認）。",
+      "公式の商品ページの通常価格は1食668〜884円です。ヘルシー食はおかず668円・ごはん付722円、低たんぱく食はおかず668円・ごはん付884円などで、インターネット注文は3%引きになります。定期便のプラン例は毎週7食（ヘルシー食ごはん付）で月約20,216円、毎週14食（低たんぱく食おかず）で月約37,408円などです（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "送料はいくらかかりますか？",
     answer:
-      "冷凍は950円、常温は740円です。温度帯ごとの商品合計が4,980円以上なら、その温度帯の送料は無料になります。インターネット注文はインターネット価格で判定されます。代金引換の場合は手数料330円がかかります（2026年11月14日 公式サイト確認）。",
+      "公式の送料ページでは、冷凍は1,050円、常温は850円です。温度帯ごとの商品合計が、定期便・インターネット注文は4,980円以上、電話・FAX・郵送の注文は6,980円以上（いずれも税込）なら、その温度帯の送料は無料になります。インターネット注文はインターネット価格で判定されます。代金引換の場合は手数料330円がかかります（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "ミールタイムの口コミ・評判はどうですか？",
@@ -73,37 +73,37 @@ const faqData = [
   {
     question: "どんな食事療法に対応していますか？",
     answer:
-      "公式によると、ヘルシー食（糖尿病・脂質異常症・高血圧・痛風の方向け、メタボ対策、ダイエット）、ヘルシー食多め、低たんぱく食（腎臓病・糖尿病性腎症）、やわらか食（咀嚼・嚥下が難しい方向け）などがあります（2026年11月14日 公式サイト確認）。",
+      "公式によると、ヘルシー食（糖尿病・脂質異常症・高血圧・痛風の方向け、メタボ対策、ダイエット）、ヘルシー食多め、低たんぱく食（腎臓病・糖尿病性腎症）、やわらか食（咀嚼・嚥下が難しい方向け）などがあります（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "栄養士に相談できますか？費用は？",
     answer:
-      "できます。公式に「栄養相談の費用は無料です」と明記され、追加料金は不要、回数の制限もないとされています。公式のオンラインショップには「管理栄養士もしくは栄養士がお電話でご注文を承ります」とあります。電話の受付は平日9時〜17時15分です（2026年11月14日 公式サイト確認）。",
+      "できます。公式に「栄養相談の費用は無料です」と明記され、追加料金は不要、回数の制限もないとされています。公式のオンラインショップには「管理栄養士もしくは栄養士がお電話でご注文を承ります」とあります。電話の受付は平日9時〜17時15分です（2026年12月30日 公式サイト確認）。",
   },
   {
     question: "何食から頼めますか？",
     answer:
-      "商品番号が赤色のマークの商品は7商品以上の組み合わせで、緑色のマークの商品は1商品から注文できます。定期便（栄養士おまかせ定期便）は毎週または隔週で、1回7食以上です（2026年11月14日 公式サイト確認）。",
+      "商品番号が赤色のマークの商品は7商品以上の組み合わせで、緑色のマークの商品は1商品から注文できます。定期便（栄養士おまかせ定期便）は毎週または隔週で、1回7食以上です（2026年12月30日 公式サイト確認）。",
   },
 ];
 
 const PRICES = [
-  { type: "ヘルシー食", item: "おかず", normal: "646円", net: "626円", spec: "塩分2.0g未満・300kcal未満" },
-  { type: "ヘルシー食", item: "ごはん付", normal: "700円", net: "679円", spec: "塩分2.0g未満・500kcal未満" },
-  { type: "ヘルシー食多め", item: "おかず", normal: "744円", net: "721円", spec: "塩分2.0g未満・350kcal程度・300g以上" },
-  { type: "ヘルシー食多め", item: "ごはん付", normal: "808円", net: "783円", spec: "塩分2.0g未満・600kcal程度・400g以上" },
-  { type: "低たんぱく食", item: "おかず", normal: "646円", net: "626円", spec: "たんぱく質10.0g未満・塩分2.0g未満" },
-  { type: "低たんぱく食", item: "ごはん付", normal: "862円", net: "836円", spec: "たんぱく質10.0g未満・塩分2.0g未満" },
-  { type: "やわらか食", item: "おかず", normal: "690円", net: "669円", spec: "咀嚼・嚥下が難しい方向け" },
-  { type: "やわらか食", item: "ごはん付", normal: "733円", net: "711円", spec: "塩分2.0g未満・500kcal未満" },
-  { type: "パワーアップ食", item: "ごはん付", normal: "830円", net: "805円", spec: "たんぱく質22.7g以上・塩分2.0g未満" },
+  { type: "ヘルシー食", item: "おかず", normal: "668円", net: "647円", spec: "塩分2.0g未満・300kcal未満" },
+  { type: "ヘルシー食", item: "ごはん付", normal: "722円", net: "700円", spec: "塩分2.0g未満・500kcal未満" },
+  { type: "ヘルシー食多め", item: "おかず", normal: "765円", net: "742円", spec: "塩分2.0g未満・350kcal程度・300g以上" },
+  { type: "ヘルシー食多め", item: "ごはん付", normal: "830円", net: "805円", spec: "塩分2.0g未満・600kcal程度・400g以上" },
+  { type: "低たんぱく食", item: "おかず", normal: "668円", net: "647円", spec: "たんぱく質10.0g未満・塩分2.0g未満" },
+  { type: "低たんぱく食", item: "ごはん付", normal: "884円", net: "857円", spec: "たんぱく質10.0g未満・塩分2.0g未満" },
+  { type: "やわらか食", item: "おかず", normal: "711円", net: "689円", spec: "咀嚼・嚥下が難しい方向け" },
+  { type: "やわらか食", item: "ごはん付", normal: "754円", net: "731円", spec: "塩分2.0g未満・500kcal未満" },
+  { type: "パワーアップ食", item: "ごはん付", normal: "852円", net: "826円", spec: "たんぱく質22.7g以上・塩分2.0g未満" },
 ];
 
 const PLANS = [
-  { cycle: "毎週7食（夜のみ）", type: "ヘルシー食・ごはん付", month: "約19,600円", unit: "700円" },
-  { cycle: "毎週14食（昼・夜）", type: "低たんぱく食・おかず", month: "約36,176円", unit: "646円" },
-  { cycle: "隔週14食（昼のみ）", type: "低たんぱく食・ごはん付", month: "約24,136円", unit: "862円" },
-  { cycle: "毎週21食（朝・昼・夜）", type: "ヘルシー食・おかず", month: "約54,264円", unit: "646円" },
+  { cycle: "毎週7食（夜のみ）", type: "ヘルシー食・ごはん付", month: "約20,216円", unit: "722円" },
+  { cycle: "毎週14食（昼・夜）", type: "低たんぱく食・おかず", month: "約37,408円", unit: "668円" },
+  { cycle: "隔週14食（昼のみ）", type: "低たんぱく食・ごはん付", month: "約24,752円", unit: "884円" },
+  { cycle: "毎週21食（朝・昼・夜）", type: "ヘルシー食・おかず", month: "約56,112円", unit: "668円" },
 ];
 
 const REVIEW_TRENDS = [
@@ -142,7 +142,7 @@ const jsonLd = {
       description: ARTICLE_DESCRIPTION,
       url: ARTICLE_URL,
       datePublished: "2026-09-18T00:00:00+09:00",
-      dateModified: "2026-11-14T00:00:00+09:00",
+      dateModified: "2026-12-30T00:00:00+09:00",
       author: { "@type": "Organization", name: "宅食びより編集部" },
       publisher: { "@type": "Organization", name: "宅食びより" },
     },
@@ -183,10 +183,14 @@ export default function Page() {
         </nav>
 
         <h1 className="mt-4 text-2xl md:text-3xl font-bold leading-relaxed">
-          ミールタイムの口コミ・評判と料金｜1食646円〜、送料と栄養相談を公式で確認
+          ミールタイムの口コミ・評判と料金｜1食668円〜、送料と注文方法を公式で確認
         </h1>
         <p className="mt-3 text-xs text-gray-500">最終更新：{CHECKED}／料金は公式サイトで確認。口コミは出典を明記</p>
         </div>{/* /subhead */}
+
+        <p className="mt-6 text-sm leading-relaxed">
+          ミールタイムの注文方法は、<strong>インターネット（無料の会員登録が必要・通常価格の3%引き）</strong>か<strong>電話（0120-054-014・平日9時〜17時15分・栄養士が対応）</strong>です。1食の通常価格は668〜884円、冷凍の送料は1,050円で、インターネット注文と定期便は4,980円以上、電話注文は6,980円以上で無料になります（{CHECKED} 公式サイト確認）。「まずい」という評判については、出典のブログで挙がっている不満は薄味・量・温めムラでした。
+        </p>
 
         <div className="mt-6 rounded-xl border-2 border-accent/30 bg-white p-5">
           <p className="text-sm font-bold mb-2">評判の結論：良い声は「普通に美味しい」、悪い声は薄味・量・温めムラ</p>
@@ -253,13 +257,13 @@ export default function Page() {
             </table>
           </div>
           <ul className="mt-3 space-y-2 text-sm leading-relaxed">
-            <li>・<strong>送料</strong>：冷凍950円・常温740円。温度帯ごとの合計が<strong>4,980円以上で無料</strong>です。</li>
+            <li>・<strong>送料</strong>：冷凍1,050円・常温850円。温度帯ごとの合計が<strong>インターネット・定期便は4,980円以上、電話・FAX・郵送は6,980円以上で無料</strong>です。</li>
             <li>・<strong>口コミ</strong>：「普通に美味しい」という声がある一方、不満は<strong>薄味・量・温めムラ</strong>に集まっています（<a href="#kuchikomi" className="text-accent underline">口コミの傾向へ</a>）。</li>
             <li>・<strong>栄養相談</strong>：無料で、回数の制限もありません。</li>
             <li>・<strong>注文</strong>：ネット（3%引き）か電話（0120-054-014・平日9時〜17時15分・栄養士が対応）。カタログは医療機関で入手するか、公式のデジタルカタログで見られます（<a href="#order" className="text-accent underline">注文方法とカタログへ</a>）。</li>
           </ul>
           <p className="mt-3 text-xs text-gray-500">
-            出典：<a href="https://www.mealtime.jp/shop" target="_blank" rel="noopener noreferrer" className="underline">ミールタイム オンラインショップ</a>の商品ページ・<a href="https://www.mealtime.jp/shop/freight" target="_blank" rel="noopener noreferrer" className="underline">送料について</a>・<a href="https://www.mealtime.jp/service" target="_blank" rel="noopener noreferrer" className="underline">サービス</a>（{CHECKED} 確認）。価格は区分ごとの先頭10商品で同額であることを確認しました。公式の販売ページに税込・税別の記載は見当たりませんでした。最新の価格は公式サイトでご確認ください。
+            出典：<a href="https://www.mealtime.jp/shop" target="_blank" rel="noopener noreferrer" className="underline">ミールタイム オンラインショップ</a>の商品ページ・<a href="https://www.mealtime.jp/shop/freight" target="_blank" rel="noopener noreferrer" className="underline">送料について</a>・<a href="https://www.mealtime.jp/service" target="_blank" rel="noopener noreferrer" className="underline">サービス</a>（{CHECKED} 確認）。ネット価格は区分ごとの先頭10商品で同額であること、通常価格は区分ごとに1商品の商品ページで確認しました。商品ページに税込・税別の記載は見当たりませんでした。最新の価格は公式サイトでご確認ください。
           </p>
         </div>
 
@@ -312,7 +316,7 @@ export default function Page() {
         <p className="mt-4 text-sm leading-relaxed">
           4例とも<strong>「1食の通常価格×食数」の計算と一致</strong>するため、月額の目安に送料は含まれていないと読めます。
           1食の価格は区分で決まり、食数を増やしても下がりません。
-          毎週7食・ごはん付は1回4,900円で4,980円に届きません。定期便に同じ送料の規定が適用されるかは公式に明記が見当たらなかったため、申込時に確認してください。
+          送料は、定期便もインターネット注文と同じく4,980円以上で無料と公式の送料ページに書かれています。毎週7食のヘルシー食ごはん付は1回5,054円（722円×7）で無料になりますが、おかず7食は4,676円（668円×7）で4,980円に届きません（当サイトの計算）。
         </p>
         <p className="mt-4 text-sm leading-relaxed">
           定期便の開始には電話または連絡フォームから連絡します。公式の流れでは、疾病や検査結果の聞き取り、申込書の返送、担当栄養士の確認を経てお届けが始まり、各段階の間隔は約1週間と案内されています。
@@ -338,22 +342,23 @@ export default function Page() {
             <thead>
               <tr className="bg-cream">
                 <th className="border p-2 text-left whitespace-nowrap">温度帯</th>
-                <th className="border p-2 text-left">4,980円未満</th>
-                <th className="border p-2 text-left">4,980円以上</th>
+                <th className="border p-2 text-left">無料の条件に満たない場合</th>
+                <th className="border p-2 text-left">インターネット・定期便</th>
+                <th className="border p-2 text-left">電話・FAX・郵送</th>
               </tr>
             </thead>
             <tbody>
-              <tr><th className="border p-2 text-left font-bold">冷凍</th><td className="border p-2">950円</td><td className="border p-2">無料</td></tr>
-              <tr><th className="border p-2 text-left font-bold">常温</th><td className="border p-2">740円</td><td className="border p-2">無料</td></tr>
+              <tr><th className="border p-2 text-left font-bold">冷凍</th><td className="border p-2">1,050円</td><td className="border p-2">4,980円以上で無料</td><td className="border p-2">6,980円以上で無料</td></tr>
+              <tr><th className="border p-2 text-left font-bold">常温</th><td className="border p-2">850円</td><td className="border p-2">4,980円以上で無料</td><td className="border p-2">6,980円以上で無料</td></tr>
             </tbody>
           </table>
         </div>
         <p className="mt-3 text-sm leading-relaxed">
-          判定は<strong>温度帯ごと</strong>です。冷凍3,000円分と常温3,000円分を同時に頼むと、両方に送料がかかり計1,690円になります（公式の例）。
-          インターネット注文はインターネット価格で判定されます。
+          判定は<strong>温度帯ごと</strong>です。冷凍3,000円分と常温3,000円分を同時に頼むと、両方に送料がかかり計1,900円になります（公式の例）。
+          インターネット注文はインターネット価格で判定されます。公式の「特定商取引法に基づく表記」には冷凍950円・常温740円と書かれており、送料ページと異なるため、注文画面の金額もご確認ください。
         </p>
         <p className="mt-3 text-sm leading-relaxed">
-          ヘルシー食おかず（ネット626円）で計算すると、7食は4,382円＋送料950円で5,332円、8食は5,008円で送料無料です。<strong>8食のほうが総額は安くなります</strong>（公式の価格からの当サイトの計算）。
+          ヘルシー食おかず（ネット647円）で計算すると、7食は4,529円＋送料1,050円で5,579円、8食は5,176円で送料無料です。<strong>8食のほうが総額は安くなります</strong>（公式の価格からの当サイトの計算）。
         </p>
         <ul className="mt-4 space-y-2 text-sm leading-relaxed">
           <li>・<strong>注文単位</strong>：商品番号が赤色のマークの商品は7商品以上の組み合わせ、緑色のマークの商品は1商品から</li>
@@ -378,7 +383,7 @@ export default function Page() {
             <tbody>
               <tr>
                 <th className="border p-2 text-left font-bold whitespace-nowrap">インターネット</th>
-                <td className="border p-2">公式オンラインショップで商品を選ぶか、手元のカタログの番号を「カタログ番号から注文」ページに入力します。価格は通常価格の3%引きです。支払いは代金引換（手数料330円）・クレジットカード（一括）・PayPay</td>
+                <td className="border p-2">公式オンラインショップで会員登録（無料）をして商品を選ぶか、手元のカタログの番号を「カタログ番号から注文」ページに入力します。価格は通常価格の3%引きです。支払いは代金引換（手数料330円）・クレジットカード（一括）・PayPay</td>
               </tr>
               <tr>
                 <th className="border p-2 text-left font-bold whitespace-nowrap">電話</th>
@@ -390,7 +395,7 @@ export default function Page() {
               </tr>
               <tr>
                 <th className="border p-2 text-left font-bold whitespace-nowrap">カタログ</th>
-                <td className="border p-2">紙のカタログは全国約21,000か所の医療機関等で配布され、通院先か利用している施設で入手するよう案内されています。通院先が配布先リストにない場合は、公式サイトのデジタルカタログ（2026年秋号）を見られます。郵送でのカタログ請求の受付は、お問い合わせページに書かれていませんでした</td>
+                <td className="border p-2">紙のカタログは全国約21,000か所の医療機関等で配布され、通院先か利用している施設で入手するよう案内されています。通院先が配布先リストにない場合は、公式サイトのデジタルカタログ（2026年冬号）を見られます。郵送でのカタログ請求の受付は、お問い合わせページに書かれていませんでした</td>
               </tr>
             </tbody>
           </table>
@@ -398,9 +403,10 @@ export default function Page() {
         <ul className="mt-4 space-y-2 text-sm leading-relaxed">
           <li>・<strong>問い合わせフォーム</strong>：営業時間内であれば2時間以内に返信すると書かれています（15時30分以降と休日は翌営業日になる場合あり）</li>
           <li>・<strong>キャンセル</strong>：出荷準備後の都合によるキャンセルは、往復の送料と手数料として3,000円かかります。返品・交換は注文と違う商品・不良品のみで、到着後8日以内に電話で連絡します</li>
+            <li>・<strong>退会</strong>：公式FAQでは、問い合わせフォームか電話で連絡し、ミールタイム側が手続きします。定期便のお休み・解約の締切は、公式の定期便ページとFAQに記載がないため、担当の栄養士にご確認ください</li>
         </ul>
         <p className="mt-3 text-xs text-gray-500">
-          出典：ミールタイム <a href="https://www.mealtime.jp/shop/guide/tel_order" target="_blank" rel="noopener noreferrer" className="underline">電話注文について</a>・<a href="https://www.mealtime.jp/shop/cart/catalog" target="_blank" rel="noopener noreferrer" className="underline">カタログ番号から注文</a>・<a href="https://www.mealtime.jp/shop/guide/periodically_order" target="_blank" rel="noopener noreferrer" className="underline">定期コースのお申し込み</a>・<a href="https://www.mealtime.jp/shop/inquiry" target="_blank" rel="noopener noreferrer" className="underline">お問い合わせ</a>・<a href="https://www.mealtime.jp/web_catalog" target="_blank" rel="noopener noreferrer" className="underline">デジタルカタログ</a>・<a href="https://www.mealtime.jp/shop/guide/cancel" target="_blank" rel="noopener noreferrer" className="underline">返品・キャンセル</a>（{CHECKED} 確認）。カタログの配布先の数は、公式トップでは「約19,900カ所」、お問い合わせページでは「約21,000か所」と書かれています。
+          出典：ミールタイム <a href="https://www.mealtime.jp/shop/guide/tel_order" target="_blank" rel="noopener noreferrer" className="underline">電話注文について</a>・<a href="https://www.mealtime.jp/shop/cart/catalog" target="_blank" rel="noopener noreferrer" className="underline">カタログ番号から注文</a>・<a href="https://www.mealtime.jp/shop/guide/periodically_order" target="_blank" rel="noopener noreferrer" className="underline">定期コースのお申し込み</a>・<a href="https://www.mealtime.jp/shop/inquiry" target="_blank" rel="noopener noreferrer" className="underline">お問い合わせ</a>・<a href="https://www.mealtime.jp/web_catalog" target="_blank" rel="noopener noreferrer" className="underline">デジタルカタログ</a>・<a href="https://www.mealtime.jp/shop/guide/cancel" target="_blank" rel="noopener noreferrer" className="underline">返品・キャンセル</a>・<a href="https://www.mealtime.jp/shop/faq/" target="_blank" rel="noopener noreferrer" className="underline">よくあるご質問</a>（{CHECKED} 確認）。カタログの配布先の数は、公式トップでは「約19,900カ所」、お問い合わせページでは「約21,000か所」と書かれています。
         </p>
 
         <h2 id="kuchikomi" className="mt-10 text-xl font-bold border-b pb-2 scroll-mt-20">口コミ・評判の傾向（出典付き）</h2>
