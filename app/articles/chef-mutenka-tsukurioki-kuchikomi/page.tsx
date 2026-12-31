@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-25T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -95,7 +95,7 @@ const faqData = [
   {
     question: "年末年始は届く？いつから再開する？",
     answer:
-      "2027年1月1日（金）〜1月3日（日）はお届け休止です（九州・青森など一部地域は1月4日も休止）。年内最後は12月30日（一部地域は12月31日）、年明け最初は1月4日（一部地域は1月5日）のお届け分です。食卓サポートプランの1月4日〜6日お届け分（一部地域は7日まで）は、注文数によって冷凍メニューになる場合があると案内されています（公式のお知らせ・2026年12月25日確認）。",
+      "2027年1月1日（金）〜1月3日（日）はお届け休止です（九州・青森など一部地域は1月4日も休止）。年明け最初は1月4日（一部地域は1月5日）のお届け分です。食卓サポートプランの1月4日〜6日お届け分（一部地域は7日まで）は、注文数によって冷凍メニューになる場合があると案内されています（公式のお知らせ・2026年12月25日確認）。",
   },
   {
     question: "クーポンやキャンペーンはある？",
@@ -213,7 +213,7 @@ function SourcedReview({
 export default function ChefMutenkaTsukuriokiKuchikomiPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2026-12-25T00:00:00+09:00",
+    datePublished: "2026-07-04T00:00:00+09:00", dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -247,7 +247,7 @@ export default function ChefMutenkaTsukuriokiKuchikomiPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-25">更新: 2026年12月25日（料金・年末年始のお届け・キャンペーンを公式で確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月25日: 料金・年末年始のお届け・キャンペーンを公式で確認）</time>
             <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
@@ -276,7 +276,7 @@ export default function ChefMutenkaTsukuriokiKuchikomiPage() {
               ["届かないエリア", "北海道・沖縄を含む一部地域・離島など"],
               ["支払い", "クレジットカード（一括払い）のみ"],
               ["消費期限", "お届け日を含めて4日間（一部エリアは3日間）"],
-              ["年末年始", "1月1日〜3日はお届け休止。年内は12月30日（一部地域は31日）まで、年明けは1月4日（一部地域は5日）から"],
+              ["年末年始", "2027年1月1日〜3日はお届け休止。年明けは1月4日（一部地域は5日）から"],
               ["実施中の企画", "新規注文時のエントリーで、2回目以降に使えるクーポン計2,027円分（申込は2027年1月31日まで）"],
               ["受付枠", "一世帯2枠まで。満枠のお届け日は選べない"],
             ]}
@@ -437,10 +437,9 @@ export default function ChefMutenkaTsukuriokiKuchikomiPage() {
           headers={["項目", "公式のお知らせ（2026年12月9日付）"]}
           rows={[
             ["お届け休止", "2027年1月1日（金）〜1月3日（日）。九州・青森など一部地域は1月4日（月）も休止"],
-            ["年内最後", "12月30日（水）お届け分まで（一部地域は12月31日（木）まで）"],
             ["年明け最初", "1月4日（月）お届け分から（一部地域は1月5日（火）から）"],
             ["冷凍での代替", "食卓サポートプランの1月4日〜6日お届け分（一部地域は7日まで）は、注文数によって冷凍メニューになる場合がある"],
-            ["問い合わせ窓口", "年内は12月28日（月）15時まで、年始は1月4日（月）10時から"],
+            ["問い合わせ窓口", "年始は2027年1月4日（月）10時から"],
           ]}
         />
         <p className="text-sm mb-6 leading-relaxed">

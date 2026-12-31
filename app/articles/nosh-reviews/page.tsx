@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-15T00:00:00+09:00",
-    modifiedTime: "2026-12-28T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -406,7 +406,7 @@ export default function NoshReviewsPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-04-15T00:00:00+09:00",
-    dateModified: "2026-12-28T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -480,7 +480,7 @@ export default function NoshReviewsPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-15">公開: 2026年4月15日</time>
-            <time dateTime="2026-12-28">更新: 2026年12月28日（料金・送料・締切・支払い方法を公式で再確認し、プレミアム／ボリュームメニューの追加料金と年末年始の注意を追記）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月28日: 料金・送料・締切・支払い方法を公式で再確認し、プレミアム／ボリュームメニューの追加料金と年末年始の注意を追記）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -1048,7 +1048,7 @@ export default function NoshReviewsPage() {
           回数の縛りや解約金はありません。「しばらく要らない」ならスキップか停止、「もう使わない」なら解約、と使い分けるとランクとクーポンを無駄にしにくくなります。電話・問い合わせフォームで停止を頼む場合は、締切日の20時までの連絡が案内されています。
         </p>
         <p className="text-sm mb-2 leading-relaxed">
-          <strong>年末年始：</strong>カスタマーサポートの電話は2026年12月30日（水）〜2027年1月1日（金）は終日つながりません。マイページ・アプリでの変更は締切（お届け予定日の4〜5日前）までにできますが、1月3日〜6日ごろに届く予定の人は、この3日間に締切が重なります。電話で相談したいことがあるなら12月29日までに済ませておくと安心です。
+          <strong>年末年始：</strong>カスタマーサポートの電話は2026年12月30日（水）〜2027年1月1日（金）は終日つながりません。マイページ・アプリでの変更は、締切（お届け予定日の4〜5日前）までなら休業中もできます。
         </p>
         <p className="text-xs text-warm-gray mb-6">
           ※出典: nosh公式FAQ「<a href="https://nosh.jp/faq/answer/33" target="_blank" rel="noopener noreferrer" className="underline">配送について</a>」（宅配ボックスや置き配・受け取れず返送になった場合・配送業者・営業所止め）、「<a href="https://nosh.jp/faq/answer/128" target="_blank" rel="noopener noreferrer" className="underline">定期配送の解約について／お試しについて</a>」、「<a href="https://nosh.jp/faq/answer/10" target="_blank" rel="noopener noreferrer" className="underline">変更の締切日について</a>」、「<a href="https://nosh.jp/faq/answer/44" target="_blank" rel="noopener noreferrer" className="underline">配送日時の変更・2回目からの注文方法</a>」、<a href="https://nosh.jp/club" target="_blank" rel="noopener noreferrer" className="underline">nosh club</a>、公式サイトのカスタマーサポート欄（2026年12月28日確認。停止後の会員資格の期限は nosh club 会員規約・2026年12月8日確認）。

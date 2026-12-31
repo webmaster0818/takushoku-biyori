@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-11-22T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -334,7 +334,7 @@ export default function DieticianKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-11-22T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -408,7 +408,7 @@ export default function DieticianKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-11-22">更新: 2026年11月22日（公式で再確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（筋肉食堂DELIの再開の見通しを公式で再確認。2026年11月22日: 公式で再確認）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -473,7 +473,7 @@ export default function DieticianKuchikomiPage() {
             ]}
           />
           <p className="text-sm leading-relaxed mb-3">
-            当時の価格は10食と5食の幅で、2026年7月4日に公式サイトのアーカイブで確認した値です。マッスルデリ（単品価格・税込÷食数）と筋肉食堂DELIは2026年11月22日、noshは2026年11月6日に各公式サイトで確認しました。<strong>筋肉食堂DELIは公式お知らせ（2026年11月13日）で、製造体制の問題により11月13日以降のお届けを一時停止し、該当注文はキャンセル・全額返金としています。12月3日付のお知らせでは、年内の再開は難しく2027年2月頃からの順次再開を目指すとしています（2026年12月3日確認）。</strong>公式トップも「新規注文受付を停止しております」の表示です（2026年11月22日確認）。マッスルデリを含む3社の比較は<a href="#alternatives" className="text-accent underline">代替サービス3選</a>にまとめています。
+            当時の価格は10食と5食の幅で、2026年7月4日に公式サイトのアーカイブで確認した値です。マッスルデリ（単品価格・税込÷食数）と筋肉食堂DELIは2026年11月22日、noshは2026年11月6日に各公式サイトで確認しました。<strong>筋肉食堂DELIは公式お知らせ（2026年11月13日）で、製造体制の問題により11月13日以降のお届けを一時停止し、該当注文はキャンセル・全額返金としています。最新のお知らせ（2026年12月3日更新）では、2027年2月頃からの順次再開を目指すとしています（2027年1月1日確認）。</strong>公式トップも「新規注文受付を停止しております」の表示です（2026年11月22日確認）。マッスルデリを含む3社の比較は<a href="#alternatives" className="text-accent underline">代替サービス3選</a>にまとめています。
           </p>
           <p className="text-sm leading-relaxed mb-3">
             <strong>「まずい」の答え：</strong>ひとり暮らしの宅配食生活の筆者はSMALL・MEDIUMの実食で「実際はかなりおいしかったです」と評価しており、確認した実食レビューの総評は肯定的です。不満が出ていたのは低脂質ゆえの食感と副菜の味で、宅食まにあの筆者は鶏肉について「ちょっと水っ気が足りなくてパサパサ感あるな」、和え物について「味があんまりしない」と書いています。
@@ -675,7 +675,7 @@ export default function DieticianKuchikomiPage() {
           <div className="bg-green-50 rounded-lg p-4 text-sm leading-relaxed">
             <p className="font-bold mb-1">② 糖質制限×高タンパクなら → 筋肉食堂DELI（ローカーボ）※2026年11月13日からお届け停止中</p>
             <p className="mb-2">
-              <strong>公式お知らせ（2026年11月13日）によると、製造体制の問題で11月13日以降のお届けを一時停止しており、新規注文も受け付けていません（公式の12月3日付のお知らせでは、年内の再開は難しく2027年2月頃からの順次再開を目指す・2026年12月3日確認）。</strong>以下は停止前の公式表示です。ローカーボコースは1食平均で糖質12.2g・タンパク質31.8g・269kcal（公式表記）。定期21食なら1食税込994円で、本体価格はDieticianの販売当時（送料込968円〜）に近い水準ですが、送料が別途かかります（関東21食1,840円）。回数縛りなし・7日前までマイページで停止できます（2026年10月10日公式確認）。※以前ここで紹介していたGOFOODは、公式が2025年6月30日のサービス終了を告知しています。
+              <strong>公式お知らせ（2026年11月13日）によると、製造体制の問題で11月13日以降のお届けを一時停止しており、新規注文も受け付けていません（公式の最新のお知らせでは2027年2月頃からの順次再開を目指す・2027年1月1日確認）。</strong>以下は停止前の公式表示です。ローカーボコースは1食平均で糖質12.2g・タンパク質31.8g・269kcal（公式表記）。定期21食なら1食税込994円で、本体価格はDieticianの販売当時（送料込968円〜）に近い水準ですが、送料が別途かかります（関東21食1,840円）。回数縛りなし・7日前までマイページで停止できます（2026年10月10日公式確認）。※以前ここで紹介していたGOFOODは、公式が2025年6月30日のサービス終了を告知しています。
             </p>
             <Link href="/articles/kinnikushokudo-deli-kuchikomi/" className="text-accent hover:text-accent-dark underline font-medium">
               筋肉食堂DELIの口コミ・評判を見る →

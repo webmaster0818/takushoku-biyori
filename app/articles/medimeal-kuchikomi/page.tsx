@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-25T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -400,7 +400,7 @@ export default function MedimealKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-25T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -474,7 +474,7 @@ export default function MedimealKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-25">更新: 2026年12月25日（Yahoo!ショッピング店の情報を追加）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月25日: Yahoo!ショッピング店の情報を追加）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -902,7 +902,7 @@ export default function MedimealKuchikomiPage() {
           <strong>選び方：</strong>続けて使うなら、送料が毎回無料になる公式の定期便が向いています。PayPay残高やコンビニ払いを使いたい場合は、Yahoo!店が選択肢になります。冷凍弁当と常温商品は発送元が違うため、Yahoo!店では別々に注文するよう案内されています。キャンセルはお届け予定日の1週間前までで、発送後はできません。
         </p>
         <p className="text-sm mb-4 leading-relaxed">
-          <strong>年末年始の注文：</strong>Yahoo!店には、12月25日時点で年末年始の休業や発送のお知らせは見当たりませんでした。通常は土・日・祝日が定休で、注文が集中する時期は遅れる場合があると案内されています。年内に必要な場合は、注文前に電話（03-3893-5211・平日10:00〜17:00）で確認すると確実です。
+          <strong>年末年始の注文：</strong>Yahoo!店には、12月25日時点で年末年始の休業や発送のお知らせは見当たりませんでした。通常は土・日・祝日が定休で、注文が集中する時期は遅れる場合があると案内されています。届く日を決めたい場合は、注文前に電話（03-3893-5211・平日10:00〜17:00）で確認すると確実です。
         </p>
         <p className="text-sm mb-4 leading-relaxed">
           <strong>「メディミールPRO」との違い：</strong>名前の似た「メディミールPRO」は、介護施設・障害者施設向けの食事サービスです。1人分・3人分・5人分・10人分などのパックで届く施設用の商品で、個人が自宅用に買う場合は、この記事で紹介しているメディミールを選びます。

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-24T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -51,7 +51,7 @@ const faqData = [
   {
     question: "ワタミの宅食ダイレクトは年末年始も届く？",
     answer:
-      "届きます。公式は「年末年始休まずに配達しております」と案内しています。ただし、2027年1月2日〜4日にお届け予定の注文の変更は12月27日（日）が締切です。お客さまセンターは1月1日〜3日が休業で、1月10日までのお届け分の変更は12月30日（水）までに連絡が必要です。12月〜1月上旬は荷物の増加で遅れる可能性も案内されています（2026年12月24日確認）。",
+      "届きます。公式は「年末年始休まずに配達しております」と案内しています。お客さまセンターは2027年1月1日〜3日が休業です。1月2日〜4日お届け分の変更の締切（12月27日）と、センターへの連絡で1月10日までのお届け分を変更できる期限（12月30日）は過ぎています。12月〜1月上旬は荷物の増加で遅れる可能性も案内されています（2026年12月24日確認）。",
   },
   {
     question: "ワタミの宅食ダイレクトの送料はいくら？",
@@ -342,7 +342,7 @@ export default function WatamiDirectKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-24T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -416,7 +416,7 @@ export default function WatamiDirectKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-24">更新: 2026年12月24日（料金・送料・定期の条件・年末年始を公式で確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月24日: 料金・送料・定期の条件・年末年始を公式で確認）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -454,7 +454,7 @@ export default function WatamiDirectKuchikomiPage() {
             rows={[
               ["送料（1回）", "本州・四国・九州 990円／北海道 1,320円／沖縄 2,420円"],
               ["定期の停止", "料金一覧は「手数料・解約金なしでいつでも可能（継続割は3回目まで停止不可）」、よくあるご質問は「3回以上のお届けが条件」。締切はお届け予定日の4〜6日前"],
-              ["年末年始", "配達は休まない。2027年1月2日〜4日お届け分の変更締切は12月27日（日）。お客さまセンターは1月1日〜3日休業"],
+              ["年末年始", "配達は休まない。2027年1月2日〜4日お届け分の変更は締切済み（12月27日）。お客さまセンターは1月1日〜3日休業"],
               ["温めムラへの対応", "2026年9月末から一部の商品をフィルム密閉の容器（トップシール）へ順次変更。公式は温めムラの軽減を理由の1つに挙げている"],
               ["塩分・カロリー", "三菜95品の中央値 251kcal・塩分1.7g、五菜95品 307kcal・2.2g（選べるセットの掲載値を当サイトで集計）"],
             ]}

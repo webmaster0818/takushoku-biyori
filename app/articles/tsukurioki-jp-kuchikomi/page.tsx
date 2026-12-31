@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-24T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -61,7 +61,7 @@ const faqData = [
   {
     question: "ツクリオの年末年始の配達は？",
     answer:
-      "2026年12月31日（木）〜2027年1月5日（火）は、すべてのお届けが休みです。公式ヘルプでは、通常品は1月5日まで、パワーシールは1月7日（木）までを休止期間としています。1月6日〜8日の再開日は利用者ごとに異なるため、LINEの「注文スケジュール」で確認します。1月4日の週の変更・お休みの締切は12月30日（水）23時59分です（公式のお知らせ・ヘルプ・2026年12月24日確認）。",
+      "2026年12月31日（木）〜2027年1月5日（火）は、すべてのお届けが休みです。公式ヘルプでは、通常品は1月5日まで、パワーシールは1月7日（木）までを休止期間としています。1月6日〜8日の再開日は利用者ごとに異なるため、LINEの「注文スケジュール」で確認します。1月4日の週の変更・お休みの締切（2026年12月30日23時59分）は過ぎています（公式のお知らせ・ヘルプ・2026年12月24日確認）。",
   },
   {
     question: "ツクリオはメニューを選べる？アレルギー対応は？",
@@ -384,7 +384,7 @@ export default function TsukuriokiJpKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-24T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -458,7 +458,7 @@ export default function TsukuriokiJpKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-24">更新: 2026年12月24日（料金・配送・締切・年末年始を公式で確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月24日: 料金・配送・締切・年末年始を公式で確認）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -497,7 +497,7 @@ export default function TsukuriokiJpKuchikomiPage() {
               ["1パックの量", "週3食プランで主菜 約350〜600g・副菜 約160〜300g（目安）"],
               ["回数の縛り", "なし。解約手数料もなし。1回だけの利用もできる"],
               ["締切", "変更・お休み・退会ともお届け前週の水曜23時59分。決済後（木曜朝）のキャンセルは不可"],
-              ["年末年始", "12月31日〜1月5日は全便休み（パワーシールは1月7日まで）。1月4日の週の締切は12月30日（水）23時59分"],
+              ["年末年始", "12月31日〜1月5日は全便休み（パワーシールは1月7日まで）。1月4日の週の変更は締切済み（12月30日）"],
               ["日持ち", "お届け日を含め冷蔵4日間。「冷凍不可」の表示がないメニューは容器のまま冷凍できる"],
               ["届く範囲", "4人前は全国（沖縄・離島など一部を除く）。2人前×週3食は29都府県"],
             ]}

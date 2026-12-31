@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "健康直球便の口コミ・評判は？販売ページのレビュー18,716件と全35セットの料金・栄養設計を確認【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "冷凍弁当「健康直球便」の口コミ・評判。販売ページのレビューの掲載状況、6種類・全35セットの料金と1食あたり、公式サイトの停止と楽天市場店での買い方、年末年始の発送（年内は12月29日8時の注文まで）を2026年12月25日に確認しました。";
+  "冷凍弁当「健康直球便」の口コミ・評判。販売ページのレビューの掲載状況、6種類・全35セットの料金と1食あたり、公式サイトの停止と楽天市場店での買い方、年始の発送（2027年1月4日から順次）を2026年12月25日に確認しました。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/kenko-chokkyubin-kuchikomi/";
 const OFFICIAL_URL = "https://www.rakuten.co.jp/slc-123/";
 const AFF_URL = "https://px.a8.net/svt/ejp?a8mat=4BIQIA+LGTRM+5E7E+5YJRM"; // a8 12/14
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-11-25T00:00:00+09:00",
-    modifiedTime: "2026-12-25T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -37,7 +37,7 @@ const faqData = [
   { question: "お届け日は指定できますか？", answer: "注文時にお届け日を指定できます。ただし北海道（利尻郡・礼文郡）、東京都（青ケ島村・小笠原村）、長崎県（対馬市）、鹿児島県（奄美市・大島郡・鹿児島郡）、沖縄県（石垣市・宮古郡・宮古市・八重山郡・島尻郡の一部地域）はお届け日の指定ができないと商品ページに記載されています。指定がない場合は、注文確認後（前払いは入金確認後）2〜3営業日に発送されます。" },
   { question: "注文後にお届け先を変更できますか？", answer: "出荷手配後は店舗でお届け先を変更できないと記載されています。出荷後に別の住所へ転送する場合は、注文時の住所から転送先までの運賃がヤマト運輸からお届け先に着払いで請求されます。" },
   { question: "保存方法と賞味期限は？", answer: "-18℃以下での冷凍保存です。賞味期限・原材料・内容量は、商品ページでは「弁当ラベルに記載」とされています。" },
-  { question: "年末年始はいつまで注文できますか？", answer: "注文は年末年始も受け付けています。2026年12月29日（火）8時までの注文（前払いは入金確認まで完了したもの）は年内発送、それ以降の注文は2027年1月4日（月）から順次発送の予定です。休業期間は12月29日〜1月3日です（2026年12月25日確認）。" },
+  { question: "年始に注文するといつ発送されますか？", answer: "2027年1月4日（月）から順次発送の予定です。注文は休業中（2026年12月29日〜2027年1月3日）も受け付けています。年内発送の受付は2026年12月29日8時で終わりました（2026年12月25日確認）。" },
   { question: "お試しセットはありますか？", answer: "「お試し」専用の割引セットはありませんが、カロリー・塩分調整食は5食3,630円、たんぱく・塩分調整食・やわらか食・ムース食は5食4,130円の「お手軽」セットがあります（税込・沖縄県以外は送料無料）。糖質・カロリー調整食と消化にやさしい食は10食セットからです（2026年12月25日確認）。" },
   { question: "領収書は同梱されますか？", answer: "納品書・領収書は同梱されません。領収書は発送通知メールからダウンロードする形です。" },
 ];
@@ -45,7 +45,7 @@ const faqData = [
 const sections = [
   { id: "about", label: "健康直球便とは" },
   { id: "voices", label: "口コミの掲載状況（販売ページの購入者レビュー）" },
-  { id: "where", label: "どこで買える？公式サイトの停止と年末年始の発送" },
+  { id: "where", label: "どこで買える？公式サイトの停止と年始の発送" },
   { id: "price", label: "6種類の調整食と料金・1食あたり" },
   { id: "spec", label: "調整食ごとの栄養の設計" },
   { id: "order", label: "送料・支払い・キャンセル" },
@@ -156,7 +156,7 @@ export default function KenkoChokkyubinKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-11-25T00:00:00+09:00",
-    dateModified: "2026-12-25T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -198,7 +198,7 @@ export default function KenkoChokkyubinKuchikomiPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-11-25">公開: 2026年11月25日</time>
-            <time dateTime="2026-12-25">更新: 2026年12月25日（公式の販売ページで確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月25日: 公式の販売ページで確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -220,7 +220,7 @@ export default function KenkoChokkyubinKuchikomiPage() {
               ["定期購入", "設定なし（1回ずつ注文）"],
               ["キャンセル", "注文から30分以内は購入履歴からキャンセル可。30分を過ぎると客都合のキャンセル不可"],
               ["発送", "注文確認後2〜3営業日（前払いは入金確認後）。ヤマト運輸のクール宅急便"],
-              ["年末年始", "12月29日（火）8時までの注文は年内発送。以降は2027年1月4日（月）から順次発送（休業は12月29日〜1月3日）"],
+              ["年始の発送", "2027年1月4日（月）から順次発送（休業は2026年12月29日〜2027年1月3日）"],
               ["お届け日指定", "可能（北海道・東京都・長崎県・鹿児島県・沖縄県の一部地域を除く）"],
             ]}
           />
@@ -288,19 +288,18 @@ export default function KenkoChokkyubinKuchikomiPage() {
         />
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.rakuten.co.jp/slc-123/" target="_blank" rel="noopener noreferrer" className="text-accent underline">健康直球便 トップ</a>・<a href="https://item.rakuten.co.jp/slc-123/2330025/" target="_blank" rel="noopener noreferrer" className="text-accent underline">カロリー・塩分調整食</a>・<a href="https://item.rakuten.co.jp/slc-123/2332045/" target="_blank" rel="noopener noreferrer" className="text-accent underline">たんぱく・塩分調整食</a>・<a href="https://item.rakuten.co.jp/slc-123/2720001/" target="_blank" rel="noopener noreferrer" className="text-accent underline">消化にやさしい食</a>・<a href="https://item.rakuten.co.jp/slc-123/2730001/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ムース食</a>の各ページに表示された購入者レビュー（2026年11月25日確認）。投稿者名は省略し、本文は原文のままです。</p>
         <p className="text-sm mb-6 leading-relaxed">味や薄味への満足と、通院中・術後の家族の食事づくりの負担が減ったという内容が目立ちます。一方で、量やカロリーが足りないという声もあり、カロリー・塩分調整食が1食240kcal前後に設計されていることと合っています。当サイトはレビューの一部を抜き出しており、評価の分布を集計したものではありません。</p>
-        <SectionHeading id="where">どこで買える？公式サイトの停止と年末年始の発送</SectionHeading>
+        <SectionHeading id="where">どこで買える？公式サイトの停止と年始の発送</SectionHeading>
         <p className="text-sm mb-4 leading-relaxed">2026年12月25日時点で買えるのは<strong>楽天市場「健康直球便」店</strong>です。自社の通販サイト（kenko-chokkyubin.com）はメンテナンス中で、「復旧には相当の期間を要する見込み」と表示されています。運営会社の2026年10月27日のお知らせによると、10月21日に公表されたPHP（Webサイト用のプログラミング言語）の脆弱性を受けた予防的な停止で、個人情報の漏えいや不正アクセスの被害は確認されていないとのことです。</p>
         <p className="text-sm mb-4 leading-relaxed">自社サイトの新規会員割引やリピーター価格を紹介している記事もありますが、<strong>サイトが停止しているため、現在は使えません</strong>。楽天市場店の商品ページに、同じ割引の記載は見当たりませんでした。</p>
         <ComparisonTable
-          headers={["年末年始", "楽天市場店の案内"]}
+          headers={["年始", "楽天市場店の案内"]}
           rows={[
-            ["年内発送", "12月29日（火）8:00までの注文（前払いは入金確認まで完了したもの）"],
-            ["年明けの発送", "12月29日（火）8:00以降の注文は、2027年1月4日（月）から順次発送の予定"],
-            ["休業期間", "12月29日（火）〜1月3日（日）。ネット注文は24時間受付、問い合わせは1月4日から順次対応"],
-            ["新春企画", "1月1日〜3日は10食セット全品がポイント5倍（店のバナーの表示）"],
+            ["年明けの発送", "2027年1月4日（月）から順次発送の予定（年内発送の受付は2026年12月29日8:00で終了）"],
+            ["休業期間", "2026年12月29日（火）〜2027年1月3日（日）。ネット注文は24時間受付、問い合わせは1月4日から順次対応"],
+            ["新春企画", "2027年1月1日〜3日は10食セット全品がポイント5倍（店のバナーの表示）"],
           ]}
         />
-        <p className="text-sm mb-4 leading-relaxed">発送から届くまでの日数は地域で変わります。年内に受け取りたい場合は、注文時に選べるお届け日を確認してください。1月1日〜3日のポイント企画を使うと、発送は1月4日以降になります。</p>
+        <p className="text-sm mb-4 leading-relaxed">発送から届くまでの日数は地域で変わります。届く日を決めたい場合は、注文時に選べるお届け日を確認してください。1月1日〜3日のポイント企画を使うと、発送は1月4日以降になります。</p>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://slc-123.co.jp/news/detail/317" target="_blank" rel="noopener noreferrer" className="text-accent underline">株式会社シニアライフクリエイト「健康直球便サイトメンテナンスについて」</a>・<a href="https://www.rakuten.co.jp/slc-123/" target="_blank" rel="noopener noreferrer" className="text-accent underline">楽天市場 健康直球便</a>の年末年始のお知らせと企画のバナー（2026年12月25日確認）。ポイント企画の上限やエントリーの要否は、楽天市場の表示でご確認ください。</p>
         <SectionHeading id="price">6種類の調整食と料金・1食あたり</SectionHeading>
         <ComparisonTable

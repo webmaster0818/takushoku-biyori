@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-21T00:00:00+09:00",
-    modifiedTime: "2026-12-28T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -160,7 +160,7 @@ function SubHeading({ children }: { children: React.ReactNode }) {
 export default function YoshikeiReviewsPage() {
   const articleJsonLd = {
     "@context": "https://schema.org", "@type": "Article", headline: ARTICLE_TITLE, description: ARTICLE_DESCRIPTION, url: ARTICLE_URL,
-    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2026-12-28T00:00:00+09:00",
+    datePublished: "2026-04-21T00:00:00+09:00", dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -187,7 +187,7 @@ export default function YoshikeiReviewsPage() {
           <div className="flex items-center gap-3 mb-4"><span className="inline-block bg-accent text-white text-xs font-bold px-3 py-1 rounded-full">口コミ・評判</span><span className="text-[10px] text-gray-400">PR掲載も含みます</span></div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2026-12-28">更新: 2026年12月28日（年末年始の締切を最新の状態に更新し、料金・お試し価格・公式内の価格表記の違いを公式で再確認）</time><span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
+            <time dateTime="2026-04-21">公開: 2026年4月21日</time><time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月28日: 年末年始の締切を最新の状態に更新し、料金・お試し価格・公式内の価格表記の違いを公式で再確認）</time><span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
         </div>{/* /subhead */}
@@ -452,7 +452,7 @@ export default function YoshikeiReviewsPage() {
             ["冬の届き方", "ヨシケイ東京は冬の間、野菜の凍結を防ぐため気温に応じて保冷剤を入れずに届ける場合がある"],
           ]}
         />
-        <p className="text-sm mb-2 leading-relaxed">ふだんの締切（ヨシケイ東京は前週の水曜17時）も、ゴールデンウィーク・夏休み・年末年始は変わる場合があるとされています（ヨシケイ東京 FAQ）。お試しは年内と1月4日週の分が受付休止のため、年明けに始めるつもりなら1月11日週に合わせて申し込むのが現実的です。地域の会社ごとに休業日が違うので、受付状況は先に確かめておくと行き違いがありません。</p>
+        <p className="text-sm mb-2 leading-relaxed">ふだんの締切（ヨシケイ東京は前週の水曜17時）も、ゴールデンウィーク・夏休み・年末年始は変わる場合があるとされています（ヨシケイ東京 FAQ）。お試しは2027年1月4日週の分まで受付休止のため、これから始めるなら1月11日週に合わせて申し込むのが現実的です。地域の会社ごとに休業日が違うので、受付状況は先に確かめておくと行き違いがありません。</p>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://yoshikei-dvlp.co.jp/news/info/2026/5days_29.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">本部お知らせ「お試し5days 年末年始の販売について」（2026年11月17日）</a>・<a href="https://yoshikei-dvlp.co.jp/news/info/2026/post_389.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">本部お知らせ「年末年始の営業について」（2026年11月17日）</a>・<a href="https://yoshikei-tokyo.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 お知らせ</a>・<a href="https://yoshikei-tokyo.co.jp/faq.php" target="_blank" rel="noopener noreferrer nofollow" className="underline">ヨシケイ東京 よくある質問</a>（2026年12月28日確認）。「早くて1月11日週」「1月6日」は、お知らせの休止期間とふだんの締切から当サイトが数えた日付です。</p>
 
         <SectionHeading id="merits">メリット5つ</SectionHeading>

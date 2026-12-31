@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-07-04T00:00:00+09:00",
-    modifiedTime: "2026-12-25T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -396,7 +396,7 @@ export default function FitFoodHomeKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-07-04T00:00:00+09:00",
-    dateModified: "2026-12-25T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -470,7 +470,7 @@ export default function FitFoodHomeKuchikomiPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-07-04">公開: 2026年7月4日</time>
-            <time dateTime="2026-12-25">更新: 2026年12月25日（公式で再確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（過ぎた年末の締切の記載を更新。2026年12月25日: 公式で再確認）</time>
             <span>
               編集:{" "}
               <Link href="/editorial/" className="text-accent hover:underline">
@@ -502,7 +502,7 @@ export default function FitFoodHomeKuchikomiPage() {
               ["お届け", "水曜14時までの注文で最短その週の土曜日。ヤマト運輸クール宅急便（冷凍）・置き配不可"],
               ["お試しセット", "販売なし（公式FAQ）。都度購入で5個から購入可能"],
               ["支払い", "クレジットカードの一括払いのみ"],
-              ["年末年始", "2026年12月29日〜2027年1月8日はお届け休止（一部エリアは1月10日まで）。問い合わせ窓口は12月28日15時まで、年始は1月4日10時から"],
+              ["年末年始", "2026年12月29日〜2027年1月8日はお届け休止（一部エリアは1月10日まで）。問い合わせ窓口は2027年1月4日10時から"],
             ]}
           />
           <p className="text-sm leading-relaxed">

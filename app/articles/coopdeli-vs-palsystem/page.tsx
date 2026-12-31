@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-04-21T00:00:00+09:00",
-    modifiedTime: "2026-11-18T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -199,7 +199,7 @@ export default function CoopdeliVsPalsystemPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-04-21T00:00:00+09:00",
-    dateModified: "2026-11-18T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -248,7 +248,7 @@ export default function CoopdeliVsPalsystemPage() {
           </h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-04-21">公開: 2026年4月21日</time>
-            <time dateTime="2026-11-18">更新: 2026年11月18日（手数料は11月18日に公式で確認）</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（期間が終わったパルシステムの加入特典の記載を更新。2026年11月18日: 手数料は11月18日に公式で確認）</time>
             <span>編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link> / <Link href="/author/" className="text-accent hover:underline">編集部メンバー</Link></span>
           </div>
         </header>
@@ -368,7 +368,7 @@ export default function CoopdeliVsPalsystemPage() {
           headers={["特典", "コープデリ", "パルシステム"]}
           rows={[
             ["お買い物クーポン", "WEBからの新規加入で最大3,000円分（秋のご加入キャンペーンの最大5,000円分の表示もあり）", "合計3,000円分"],
-            ["配送手数料の特典", "公式サイトでご確認ください", "秋の加入特典で最大5ヵ月の配送料（手数料）0円（12月1日10:00まで）"],
+            ["配送手数料の特典", "公式サイトでご確認ください", "秋の加入特典（最大5ヵ月の配送料0円）は2026年12月1日10:00で終了。現在の特典は公式サイトでご確認ください"],
             ["お試しセット", "冷凍食品10品のおためしセット 1,980円・送料無料（1世帯1回）", "おためし宅配（3週間・手数料無料）"],
           ]}
         />

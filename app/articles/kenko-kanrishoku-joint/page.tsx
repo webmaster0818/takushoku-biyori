@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-09T00:00:00+09:00",
-    modifiedTime: "2026-12-09T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -146,7 +146,7 @@ export default function KenkoKanrishokuJointPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-09T00:00:00+09:00",
-    dateModified: "2026-12-09T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -275,7 +275,7 @@ export default function KenkoKanrishokuJointPage() {
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>お届けの頻度：毎週・2週間に1回・3週間に1回・1か月に1回から選べる</li><li>スキップ・お届け内容の変更：次回お届け予定日の7日前までにマイページで</li><li>解約：到着の7日前までにマイページで手続き</li><li>定期コース契約中の住所・クレジットカードの変更：電話で連絡が必要</li><li>ポイント：公式トップでは「定期のご利用で最大ポイント10%還元」（月28食以上購入のV.I.P会員の場合）と案内</li></ul>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.food-joint.shop/" target="_blank" rel="noopener noreferrer" className="text-accent underline">健康管理食ジョイント 公式トップ（よくある質問・定期購入のメリット）</a>（2026年12月9日確認）</p>
         <SectionHeading id="haisou">配送・支払い・保存</SectionHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>配送：ヤマト運輸のクール宅急便（冷凍）。指定がない場合は、注文と入金の確認後5営業日以内の発送をめざすと案内</li><li>支払い：クレジットカード（VISA・Mastercard・JCB・Diners・AMEX・Discover）・Amazon Pay</li><li>賞味期限：製造日から1年</li><li>容器の大きさ：健康管理食・やわらか食・たんぱく制限食など＝高さ3.5cm・幅と奥行き17.5cm／ライトミール・ムース食＝高さ3.0cm・幅と奥行き12.1cm</li><li>アレルギー：全商品を同じラインで製造しているため完全には対応しておらず、重い症状のある方は利用を控えるよう案内</li><li>年末年始：2026年12月28日〜2027年1月3日は休業。12月24日正午までに確定した注文は年内（最終出荷12月25日）に発送</li></ul>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>配送：ヤマト運輸のクール宅急便（冷凍）。指定がない場合は、注文と入金の確認後5営業日以内の発送をめざすと案内</li><li>支払い：クレジットカード（VISA・Mastercard・JCB・Diners・AMEX・Discover）・Amazon Pay</li><li>賞味期限：製造日から1年</li><li>容器の大きさ：健康管理食・やわらか食・たんぱく制限食など＝高さ3.5cm・幅と奥行き17.5cm／ライトミール・ムース食＝高さ3.0cm・幅と奥行き12.1cm</li><li>アレルギー：全商品を同じラインで製造しているため完全には対応しておらず、重い症状のある方は利用を控えるよう案内</li><li>年末年始：2026年12月28日〜2027年1月3日は休業。年内発送の受付（12月24日正午まで）は終了</li></ul>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.food-joint.shop/about/terms/" target="_blank" rel="noopener noreferrer" className="text-accent underline">特定商取引法に基づく表示</a>・<a href="https://www.food-joint.shop/" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式トップ（よくある質問・お知らせ）</a>（2026年12月9日確認）</p>
         <p className="text-sm mb-6 leading-relaxed">冷凍庫の空きが気になる場合は<Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent underline">冷凍庫が小さい人向けの宅配弁当</Link>、アレルギーの対応を各社で比べたい場合は<Link href="/articles/allergy-taiou-takuhai-bento/" className="text-accent underline">アレルギー対応の宅配弁当</Link>をご覧ください。</p>
         <SectionHeading id="chuui">申し込み前に確認したい点</SectionHeading>

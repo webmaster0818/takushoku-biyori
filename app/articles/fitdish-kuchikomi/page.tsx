@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const ARTICLE_TITLE =
-  "FitDish（フィットディッシュ）の口コミ・評判｜味と量の声、12月17日からの新料金、解約の締切を公式で確認【2026年11月】";
+  "FitDish（フィットディッシュ）の口コミ・評判｜味と量の声、2026年12月17日改定後の料金、解約の締切を公式で確認【2026年11月】";
 const ARTICLE_DESCRIPTION =
-  "大阪ガスの冷蔵パウチおかず定期便「FitDish（フィットディッシュ）」の口コミ・評判を、利用者のブログとX投稿から出典付きで紹介します。2026年12月17日注文分からの新料金（基本コース10パック5,750円〜）、送料込みの料金体系、休会・解約の締切（次回お届け日の10日〜2週間前）も公式で確認しました。";
+  "大阪ガスの冷蔵パウチおかず定期便「FitDish（フィットディッシュ）」の口コミ・評判を、利用者のブログとX投稿から出典付きで紹介します。2026年12月17日の注文分から改定された料金（基本コース10パック5,750円〜）、送料込みの料金体系、休会・解約の締切（次回お届け日の10日〜2週間前）も公式で確認しました。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/fitdish-kuchikomi/";
 const OFFICIAL_URL = "https://www.fitdish.jp/";
 
@@ -20,24 +20,24 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-11-14T00:00:00+09:00",
-    modifiedTime: "2026-11-14T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "FitDishの料金はいくらですか？", answer: "送料込みで、基本コースは10パック4,850円（1パック485円）から、たんぱく質コースは14パック7,850円から（12月16日注文分まで）。12月17日注文分からは基本コース10パック5,750円・たんぱく質コース14パック9,170円などに改定されます。" },
+  { question: "FitDishの料金はいくらですか？", answer: "送料込みで、基本コースは10パック5,750円（1パック575円）から、たんぱく質コースは14パック9,170円からです。2026年12月17日の注文分から改定された料金で、それまでは10パック4,850円・14パック7,850円でした（公式の10月28日のお知らせ・2026年11月14日確認）。" },
   { question: "送料はかかりますか？", answer: "かかりません。公式FAQは「販売価格に含まれております。別途送料が必要となることはございません」としています。一部離島は配送対象外です。" },
   { question: "FitDishはまずいですか？", answer: "確認した範囲で「まずい」とする投稿は2件で、理由の記載が無いものと、温めずに食べた場合のものでした。ブログやXでは「優しい味」「おいしい」という声のほうが多く、不満は量の少なさとメニューを選べない点が目立ちました。" },
   { question: "冷凍ですか？冷蔵ですか？", answer: "冷蔵のパウチです（一部常温保存可能な商品を含む）。冷蔵庫で約1か月保存でき、お届け時の賞味期限が30日以上の商品が中心ですが、最短18日の場合もあると公式に記載されています。" },
   { question: "解約はいつまでにすればいいですか？", answer: "次回お届け日の10日〜2週間前までに、マイページで本人が手続きします。事務局では受け付けていません。締切を過ぎると次回分は確定し、次々回からの反映になります。回数の縛りと解約金はありません。" },
   { question: "メニューは選べますか？", answer: "選べません。初回のおまかせ診断（家族人数・好み・アレルギー・苦手な食材）をもとに自動で選ばれます。届いた商品はマイページで4段階評価でき、次回以降の選定に反映されます。" },
-  { question: "初回の割引はありますか？", answer: "基本コースは初回申込みで1,000円OFF、たんぱく質コースは2,000円OFFのクーポンがあります。キャンペーンページのクーポンコードを申込画面で入力する方式で、FitDishを初めて利用する人に限られます。" },
+  { question: "初回の割引はありますか？", answer: "基本コースは初回申込みで1,000円OFF、たんぱく質コースは2,000円OFFのクーポンがあります（2026年11月14日確認）。キャンペーンページのクーポンコードを申込画面で入力する方式で、FitDishを初めて利用する人に限られます。" },
 ];
 
 const sections = [
   { id: "about", label: "FitDishとは？基本情報" },
-  { id: "price", label: "料金（送料込み）と12月17日からの新料金" },
+  { id: "price", label: "料金（送料込み）と2026年12月17日の改定" },
   { id: "good-reviews", label: "FitDishの良い口コミ・評判（出典付き）" },
   { id: "bad-reviews", label: "FitDishの悪い口コミ・評判（出典付き）" },
   { id: "mazui", label: "FitDishはまずい？味の評判" },
@@ -217,7 +217,7 @@ export default function FitdishKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-11-14T00:00:00+09:00",
-    dateModified: "2026-11-14T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -271,14 +271,14 @@ export default function FitdishKuchikomiPage() {
             FitDish（フィットディッシュ）は、大阪瓦斯株式会社が運営する<strong>冷蔵パウチのおかずの定期便</strong>です。冷凍弁当ではなく、冷蔵庫で約1か月保存できるパウチのおかずが月1回まとめて届き、電子レンジで約1分温めて食べられます。
           </p>
           <p className="mb-3">
-            この記事では、利用者のブログとX（旧Twitter）の投稿から<strong>良い口コミ・悪い口コミを出典付きで</strong>紹介し、料金・送料・解約の締切を2026年11月14日に公式サイトで確認した値で整理しました。2026年12月17日の注文分から料金が改定されるため、新旧の料金を並べています。
+            この記事では、利用者のブログとX（旧Twitter）の投稿から<strong>良い口コミ・悪い口コミを出典付きで</strong>紹介し、料金・送料・解約の締切を2026年11月14日に公式サイトで確認した値で整理しました。2026年12月17日の注文分から料金が改定されたため、改定前後の料金を並べています。
           </p>
           <p>本記事は公式情報と公開されている口コミ・データにもとづいて作成しており、試食・試用によるものではありません。</p>
         </div>
 
         <div className="border-2 border-accent/30 rounded-xl p-5 mb-8 bg-white">
           <p className="font-bold text-base mb-3">この記事の要点</p>
-          <p className="text-sm leading-relaxed mb-4">口コミでは「優しい味でおいしい」「冷凍ではなく冷蔵で届くのが便利」「骨なしで子どもも食べやすい」という声が多く、気になる点としては「量が少ない」「メニューを自分で選べない」が挙がっています。料金は送料込みで、基本コースは10パック4,850円（12月17日注文分から5,750円）からです。回数の縛りと解約金はありません。</p>
+          <p className="text-sm leading-relaxed mb-4">口コミでは「優しい味でおいしい」「冷凍ではなく冷蔵で届くのが便利」「骨なしで子どもも食べやすい」という声が多く、気になる点としては「量が少ない」「メニューを自分で選べない」が挙がっています。料金は送料込みで、基本コースは10パック5,750円からです（2026年12月17日注文分からの料金）。回数の縛りと解約金はありません。</p>
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 良いと評価されやすい点</p>
@@ -286,7 +286,7 @@ export default function FitdishKuchikomiPage() {
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>1パックの量が少ないという声がある</li><li>メニューは選べない（おまかせ診断で自動）</li><li>12月17日注文分から値上げ</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>1パックの量が少ないという声がある</li><li>メニューは選べない（おまかせ診断で自動）</li><li>2026年12月17日注文分から値上げされた</li></ul>
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
@@ -313,11 +313,11 @@ export default function FitdishKuchikomiPage() {
         />
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.fitdish.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">FitDish公式トップ</a>・<a href="https://www.fitdish.jp/ask/" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>・<a href="https://www.fitdish.jp/static/specificTransactionsLaw.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">特定商取引法に基づく表記</a>（2026年11月14日確認）。商品の種類は、2026年10月のお知らせで「約40品から約100品（2026年10月現在）に拡充」と案内されています。</p>
         <p className="text-sm mb-6 leading-relaxed">冷凍の宅食とちがい、届いたパウチを冷蔵庫に入れておけるのが特徴です。アレルギーや苦手な食材は診断で登録でき、その食材を含む商品は除いて選ばれます。ただし利用規約には、アレルゲンとなる食材を完全に排除したものではない旨の記載があります。</p>
-        <SectionHeading id="price">料金（送料込み）と12月17日からの新料金</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">FitDishの料金は<strong>すべて消費税・送料込み</strong>です（一部離島は配送対象外）。2026年10月28日のお知らせで、<strong>12月17日以降の注文分から価格を改定</strong>すると発表されています。</p>
+        <SectionHeading id="price">料金（送料込み）と2026年12月17日の改定</SectionHeading>
+        <p className="text-sm mb-6 leading-relaxed">FitDishの料金は<strong>すべて消費税・送料込み</strong>です（一部離島は配送対象外）。2026年10月28日のお知らせで、<strong>2026年12月17日以降の注文分から価格を改定</strong>すると発表されました。いま申し込む場合は、改定後の料金です。</p>
         <SubHeading>基本コース（主菜・副菜・10〜40パック）</SubHeading>
         <ComparisonTable
-          headers={["パック数", "現行（12月16日注文分まで）", "1パック", "新料金（12月17日注文分から）", "1パック"]}
+          headers={["パック数", "旧料金（2026年12月16日注文分まで・終了）", "1パック", "現在の料金（2026年12月17日注文分から）", "1パック"]}
           rows={[
             ["10パック", "4,850円", "485円", "5,750円", "575円"],
             ["15パック", "6,750円", "450円", "7,950円", "530円"],
@@ -330,7 +330,7 @@ export default function FitdishKuchikomiPage() {
         />
         <SubHeading>たんぱく質コース（主菜のみ・14〜56パック）</SubHeading>
         <ComparisonTable
-          headers={["パック数", "現行（12月16日注文分まで）", "1パック", "新料金（12月17日注文分から）", "1パック"]}
+          headers={["パック数", "旧料金（2026年12月16日注文分まで・終了）", "1パック", "現在の料金（2026年12月17日注文分から）", "1パック"]}
           rows={[
             ["14パック", "7,850円", "561円", "9,170円", "655円"],
             ["28パック", "14,000円", "500円", "16,800円", "600円"],
@@ -339,11 +339,11 @@ export default function FitdishKuchikomiPage() {
           ]}
         />
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.fitdish.jp/news/b4e601835d598bd583889bb5ea7aaa1ad075a271.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">FitDish「価格改定のお知らせ」（2026年10月28日）</a>・<a href="https://www.fitdish.jp/ask/cat-107.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2026年11月14日確認）。1パックあたりは公式の表示（小数点以下切り上げ）。「注文日」は初回申込日・直前のお届け日の翌日・休会からの再開日・コースやパック数の変更日のいずれかです。</p>
-        <p className="text-sm mb-6 leading-relaxed">12月16日までに新規で申し込んだ場合、<strong>初回のお届けは現行価格、2回目以降は新料金</strong>になります。12月17日以降の申込みは初回から新料金です。</p>
+        <p className="text-sm mb-6 leading-relaxed">2026年12月16日までに新規で申し込んだ場合は、<strong>初回のお届けだけ旧料金、2回目以降は改定後の料金</strong>です。12月17日以降の申込みは初回から改定後の料金です。</p>
         <SubHeading>初回特典</SubHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>基本コース: 初回申込みで1,000円OFF（現行価格で10パック3,850円・20パック7,400円など）</li><li>たんぱく質コース: 初回申込みで2,000円OFF（現行価格で14パック5,850円など）</li><li>条件: キャンペーンページのクーポンコードを申込画面で入力・1回のみ・他のクーポンと併用不可・FitDishを初めて利用する人に限る</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.fitdish.jp/static/campaign-basic.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">基本コースのキャンペーンページ</a>・<a href="https://www.fitdish.jp/static/campaign-protein.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">たんぱく質コースのキャンペーンページ</a>（2026年11月14日確認）。新料金に特典を適用した額は、公式に記載がありませんでした。</p>
-        <p className="text-sm mb-6 leading-relaxed">冷凍の宅配弁当は「主菜＋副菜」で1食のことが多い一方、FitDishは<strong>1パック＝おかず1品</strong>です。主菜と副菜を1つずつ組み合わせると、現行の基本コース20パック（1パック420円）で1食あたり約840円の計算になります（当サイト計算）。冷凍宅食の料金と比べる場合は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食料金白書</Link>もご覧ください。</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>基本コース: 初回申込みで1,000円OFF</li><li>たんぱく質コース: 初回申込みで2,000円OFF</li><li>条件: キャンペーンページのクーポンコードを申込画面で入力・1回のみ・他のクーポンと併用不可・FitDishを初めて利用する人に限る</li></ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.fitdish.jp/static/campaign-basic.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">基本コースのキャンペーンページ</a>・<a href="https://www.fitdish.jp/static/campaign-protein.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">たんぱく質コースのキャンペーンページ</a>（2026年11月14日確認）。改定後の料金に特典を適用した額は、確認した時点で公式に記載がありませんでした。特典が続いているかは、申込画面でご確認ください。</p>
+        <p className="text-sm mb-6 leading-relaxed">冷凍の宅配弁当は「主菜＋副菜」で1食のことが多い一方、FitDishは<strong>1パック＝おかず1品</strong>です。主菜と副菜を1つずつ組み合わせると、基本コース20パック（1パック495円）で1食あたり約990円の計算になります（当サイト計算）。冷凍宅食の料金と比べる場合は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食料金白書</Link>もご覧ください。</p>
         <OfficialButton>FitDish 公式サイトで料金を確認する</OfficialButton>
 
         <SectionHeading id="good-reviews">FitDishの良い口コミ・評判（出典付き）</SectionHeading>
@@ -418,7 +418,7 @@ export default function FitdishKuchikomiPage() {
         </div>
 
         <SectionHeading id="summary">まとめ</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">FitDishは、冷蔵で約1か月もつパウチのおかずが送料込みで届く定期便です。口コミでは味と使いやすさの評価が高く、量の少なさとメニューを選べない点が主な不満でした。12月17日の注文分から料金が上がるため、申し込むなら時期による価格の違いを確認してから決めるのがおすすめです。</p>
+        <p className="text-sm mb-6 leading-relaxed">FitDishは、冷蔵で約1か月もつパウチのおかずが送料込みで届く定期便です。口コミでは味と使いやすさの評価が高く、量の少なさとメニューを選べない点が主な不満でした。2026年12月17日の注文分から料金が上がっているため、古い口コミの金額ではなく、改定後の料金で比べるのがおすすめです。</p>
         <p className="text-sm mb-6 leading-relaxed">料金・キャンペーンは変わることがあります。ご利用前に、公式サイトで最新の情報をご確認ください。</p>
 
         <OfficialButton>FitDish 公式サイトで最新の料金を見る</OfficialButton>
