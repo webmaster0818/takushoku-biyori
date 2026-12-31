@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-06T00:00:00+09:00",
-    modifiedTime: "2026-12-06T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -135,7 +135,7 @@ export default function KoureishaTakuhaiBentoNagoyaPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-06T00:00:00+09:00",
-    dateModified: "2026-12-06T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -176,7 +176,8 @@ export default function KoureishaTakuhaiBentoNagoyaPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-06">公開: 2026年12月6日（公式サイトで確認）</time>
+            <time dateTime="2026-12-06">公開: 2026年12月6日</time>
+            <time dateTime="2026-12-31">更新: 2026年12月31日（公式サイトで再確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -212,8 +213,10 @@ export default function KoureishaTakuhaiBentoNagoyaPage() {
         <TableOfContents />
 
         <SectionHeading id="answer">名古屋市で毎日届く高齢者向けの宅配弁当</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">高齢者向けの宅配弁当には、全国に冷凍で送る通販型と、地域の営業所・店舗が冷蔵で毎日（または指定した曜日に）届ける配食型があります。名古屋市で配食型を探す場合、当サイトが公式の配達エリアで名古屋市内の掲載を確認できたのは、ワタミの宅食と宅配クック123の2社です。</p>
-        <p className="text-sm mb-6 leading-relaxed">どちらも、公式サイトのエリア一覧に名古屋市の16区がすべて載っていました。ただし、ワタミの宅食は「一部、お届けできない地域がございます」と案内しており、宅配クック123は区を選ぶと町名の一覧になる検索です。実際に届くかどうかは、住所（町名）で確かめる必要があります。なお、宅食ライフは愛知県の店舗ページが見つかりませんでした（2026年12月6日確認）。</p>
+        <p className="text-sm mb-6 leading-relaxed">高齢者向けの宅配弁当には、全国に冷凍で送る通販型と、地域の営業所・店舗が冷蔵で毎日（または指定した曜日に）届ける配食型があります。名古屋市で配食型を探す場合、当サイトが公式の配達エリアで名古屋市の16区すべての掲載を確認できたのは、ワタミの宅食と宅配クック123の2社です。</p>
+        <p className="text-sm mb-6 leading-relaxed">どちらも、公式サイトのエリア一覧に名古屋市の16区がすべて載っていました。ただし、ワタミの宅食は「一部、お届けできない地域がございます」と案内しており、宅配クック123は区を選ぶと町名の一覧になる検索です。実際に届くかどうかは、住所（町名）で確かめる必要があります。</p>
+        <p className="text-sm mb-6 leading-relaxed">このほか、宅食ライフが名古屋市内に4店舗あります。千種店は千種区・東区、港・中川・中村店は港区・中川区・中村区、守山店は守山区を配達エリアとしています。北区の岡喜・黒川店は配達エリアの欄が「なし」と表記されているため、店舗（052-325-8032）への確認が必要です。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.takushoku-life.com/shop/hokuriku.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">宅食ライフ 北陸・中部の店舗</a>（2026年12月31日確認）</p>
         <SectionHeading id="ku">名古屋市16区の配達エリア</SectionHeading>
         <ComparisonTable
           headers={["区", "ワタミの宅食（担当営業所）", "宅配クック123（店舗検索）"]}

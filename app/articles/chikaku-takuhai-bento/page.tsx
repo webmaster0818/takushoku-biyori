@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-04T00:00:00+09:00",
-    modifiedTime: "2026-12-04T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -135,7 +135,7 @@ export default function ChikakuTakuhaiBentoPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-04T00:00:00+09:00",
-    dateModified: "2026-12-04T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -176,7 +176,8 @@ export default function ChikakuTakuhaiBentoPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-04">公開: 2026年12月4日（公式サイトで確認）</time>
+            <time dateTime="2026-12-04">公開: 2026年12月4日</time>
+            <time dateTime="2026-12-31">更新: 2026年12月31日（公式サイトで再確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -220,7 +221,7 @@ export default function ChikakuTakuhaiBentoPage() {
           rows={[
             ["ワタミの宅食", "お届け先の郵便番号を入力して検索", "お届け先により商品や価格が異なる。郵便番号を入れると届けられる商品と正しい価格がわかる。営業所での受け取りはなし"],
             ["宅配クック123", "配達郵便番号、または都道府県から配達店舗を検索", "1食から注文でき、土日祝も営業。入会金・保証金なし。翌日の配達の申し込みは前日17時まで"],
-            ["宅食ライフ", "郵便番号から配達可能店舗を検索、または地域から店舗を探す", "39都道府県に142店（店舗検索ページの件数）。配達できないエリアもあり、各店舗ページの配達エリアで確認"],
+            ["宅食ライフ", "郵便番号から配達可能店舗を検索、または地域から店舗を探す", "39都道府県に138店（店舗検索ページの件数）。配達できないエリアもあり、各店舗ページの配達エリアで確認"],
             ["コープデリ（夕食宅配）", "お届けエリアのページで都道府県を選び、市区町村・町名を確認", "東京都は離島を除く全域。ほかの県は市区町村ごと、一部は町名ごとに掲載。新潟県はサービスが異なる"],
             ["おうちコープ（夕食宅配マイシィ）", "郵便番号を入力して宅配エリアを検索", "神奈川県・静岡県・山梨県が対象。週5日または週3日、玄関先まで届ける"],
           ]}
@@ -235,20 +236,20 @@ export default function ChikakuTakuhaiBentoPage() {
         <SubHeading>コープデリ・おうちコープ</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">どちらも生協の夕食宅配で、コープデリは市区町村・町名の一覧、マイシィは郵便番号の検索でエリアを確認します。料金や注文の締切は<Link href="/articles/coopdeli-kuchikomi/" className="text-accent underline">コープデリの口コミ</Link>・<Link href="/articles/ouchi-coop-kuchikomi/" className="text-accent underline">おうちコープの口コミ</Link>で扱っています。</p>
         <SectionHeading id="tl-stores">宅食ライフの都道府県別店舗数</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">宅食ライフの店舗検索ページには、都道府県ごとの店舗数が表示されています。2026年12月4日の表示では39都道府県に142店で、店舗数が多いのは次の都道府県でした。店舗が0の県もあるため、地方ではほかのサービスもあわせて調べるのがおすすめです。</p>
+        <p className="text-sm mb-6 leading-relaxed">宅食ライフの店舗検索ページには、都道府県ごとの店舗数が表示されています。2026年12月31日の表示では39都道府県に138店で、店舗数が多いのは次の都道府県でした。店舗が0の県もあるため、地方ではほかのサービスもあわせて調べるのがおすすめです。</p>
         <ComparisonTable
           headers={["都道府県", "店舗数"]}
           rows={[
             ["東京都", "16店"],
-            ["大阪府", "13店"],
+            ["大阪府", "12店"],
             ["神奈川県", "11店"],
-            ["千葉県", "11店"],
+            ["千葉県", "10店"],
             ["愛知県", "10店"],
             ["福岡県", "10店"],
             ["埼玉県", "6店"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.takushoku-life.com/shop/" target="_blank" rel="noopener noreferrer" className="text-accent underline">宅食ライフ 店舗検索</a>の都道府県別の件数（2026年12月4日確認）。店舗数は配達できる範囲の広さを表すものではありません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://www.takushoku-life.com/shop/" target="_blank" rel="noopener noreferrer" className="text-accent underline">宅食ライフ 店舗検索</a>の都道府県別の件数（2026年12月31日確認）。店舗数は配達できる範囲の広さを表すものではありません。</p>
         <SectionHeading id="check">エリア内とわかったら確認すること</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>注文の締切（前日の何時までか、前週の何曜日までか）</li><li>配達する曜日（土日祝の配達があるか）と時間帯</li><li>不在のときの受け取り方（保冷ボックス・置き配の可否）</li><li>1食から頼めるか、週単位の注文か</li><li>減塩・やわらか食など、必要な食事に対応したお弁当があるか</li></ul>
         <p className="text-sm mb-6 leading-relaxed">地域配達型は、同じサービスでも店舗やお届け先で商品・価格・定休日が違うことがあります。ワタミの宅食は公式に「お届け先により商品や価格が異なります」と書いています。申し込む前に、郵便番号を入れた状態の価格や、店舗ページの定休日を確認してください。</p>
