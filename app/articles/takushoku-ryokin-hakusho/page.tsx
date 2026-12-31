@@ -157,7 +157,7 @@ const DISPLAY: Record<
   lifemeal: {
     reviewHref: "/articles/lifemeal-kuchikomi/",
     shippingLabel: "980円（沖縄以外）",
-    discountLabel: "初回10食1,900円（1食190円）",
+    discountLabel: "初回10食1,900円（1食190円・冷凍庫レンタル同時申込が条件）",
     lockLabel: "なし（初回分キャンセル不可）",
     unitNote: "沖縄は1,480円",
   },
