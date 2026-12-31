@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-11-17T00:00:00+09:00",
-    modifiedTime: "2026-11-17T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -149,7 +149,7 @@ export default function LifemealMenuPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-11-17T00:00:00+09:00",
-    dateModified: "2026-11-17T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -297,13 +297,13 @@ export default function LifemealMenuPage() {
           rows={[
             ["7食", "3,640円", "520円"],
             ["10食", "5,100円", "510円"],
-            ["10食（初回限定）", "1,900円", "190円"],
+            ["10食（初回限定・冷凍庫レンタル同時申込）", "1,900円", "190円"],
             ["20食", "9,800円", "490円"],
             ["8回まとめ買い 10食", "34,188円", "427円"],
             ["8回まとめ買い 20食", "63,200円", "395円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://l-meal.com/shopping/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライフミール 料金プラン</a>（2026年11月17日確認）。送料は1回980円（沖縄県1,480円）、ご飯付きセットを1つでも選んだ場合は250円増しの1,230円（沖縄県1,730円）（<a href="https://l-meal.com/help/tradelaw" target="_blank" rel="noopener noreferrer" className="text-accent underline">特定商取引法に基づく表記</a>・<a href="https://l-meal.com/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://l-meal.com/shopping/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライフミール 料金プラン</a>（2026年12月31日確認）。初回限定の10食は冷凍庫レンタルの同時申し込みが条件で、申込月の翌月から12か月未満で解約等をすると、手数料（上限6,600円・税込）・初回割引の差額3,200円・冷凍庫の返送料がかかります。送料は1回980円（沖縄県1,480円）、ご飯付きセットを1つでも選んだ場合は250円増しの1,230円（沖縄県1,730円）（<a href="https://l-meal.com/help/tradelaw" target="_blank" rel="noopener noreferrer" className="text-accent underline">特定商取引法に基づく表記</a>・<a href="https://l-meal.com/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>）。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>メニューは、人気メニューのおまかせが選ばれた状態から自由に変更できます。変更はお届け日の5日前まで</li><li>料理の一部を抜く対応は行っていません。食材フィルタで対象の食材を含むメニューを選択肢から外せます</li><li>おすすめメニュー機能では、ご飯付きセットは自動で選ばれません</li><li>配送の間隔は1〜4週間に1回。購入の回数・期間の制約はなく、初回分を除いて解約できます</li></ul>
         <p className="text-xs text-warm-gray mb-6">※出典: <a href="https://l-meal.com/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライフミール 公式トップ</a>・<a href="https://l-meal.com/faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2026年11月17日確認）</p>
         <p className="text-sm mb-6 leading-relaxed">10食プランを送料込みで計算すると、ご飯付きセットを含まない場合は（5,100円＋980円）÷10食＝608円、含む場合は（5,100円＋1,230円）÷10食＝633円です（当サイト計算・沖縄県を除く）。口コミや味の評判は<Link href="/articles/lifemeal-kuchikomi/" className="text-accent underline">ライフミールの口コミ・評判</Link>で整理しています。</p>

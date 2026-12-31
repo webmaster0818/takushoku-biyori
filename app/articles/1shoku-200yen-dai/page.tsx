@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "1食200円台で買える安い宅配弁当はある？探し方と注意点【2026年版】";
 const ARTICLE_DESCRIPTION =
-  "1食200円台の激安宅配弁当は本当にあるのか、実質単価の考え方（まとめ買い・定期・キャンペーン適用時）を整理します。送料・最低食数・味や量など、安さだけで選ぶときの落とし穴と失敗しない探し方を解説します。具体的な金額は変動するため、最新は各公式サイトでご確認ください。";
+  "1食200円台の宅配弁当はあるか、6サービスを送料込みで計算しました。200円台は初回限定の2件（まごころケア食260円・ライフミール288円）で、それ以外は最安391円でした（2026年12月31日公式確認）。条件と注意点、送料込みの単価の比べ方を解説します。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/1shoku-200yen-dai/";
 
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-06-14T00:00:00+09:00",
-    modifiedTime: "2026-06-14T00:00:00+09:00",
+    modifiedTime: "2026-12-31T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -31,7 +31,7 @@ const faqData = [
   {
     question: "本当に1食200円台で買える宅配弁当はある？",
     answer:
-      "定価のままで1食200円台になる宅配弁当はほとんどありません。ただし、まとめ買い割引・定期便割引・初回キャンペーンなどが重なったときの『実質単価』として200円台に近づくケースは考えられます。料金は時期・食数・地域で変動するため、本記事では具体的な金額を断定しません。最新・正確な価格は必ず各公式サイトでご確認ください。",
+      "初回限定価格ならあります。2026年12月31日に公式サイトで確認した金額では、まごころケア食の初回14食定期セットが送料込みで1食260円、ライフミールの初回10食セットが1食288円でした（当サイト計算・沖縄県などを除く）。ライフミールは冷凍庫レンタルの同時申し込みが条件です。初回限定以外では、確認した6つのサービスで最も安いまごころケア食の8回分まとめ買い（21食×8回）が1食391円でした。",
   },
   {
     question: "なぜ宣伝の『1食○○円』と実際の支払額が違うの？",
@@ -41,7 +41,7 @@ const faqData = [
   {
     question: "送料はどのくらい影響する？",
     answer:
-      "送料は地域や食数によって変わり、本体価格が安くても送料を足すと1食あたりが大きく上がることがあります。特に少ない食数で頼むと、1食に乗る送料負担の割合が高くなりがちです。安さを比べるときは『本体価格＋送料』を実際の食数で割った金額で見るのが失敗しにくいコツです。具体的な送料は各公式サイトでご確認ください。",
+      "送料は地域や食数によって変わり、本体価格が安くても送料を足すと1食あたりが大きく上がることがあります。特に少ない食数で頼むと、1食に乗る送料負担の割合が高くなりがちです。安さを比べるときは『本体価格＋送料』を実際の食数で割った金額で見るのが失敗しにくいコツです。たとえばライフミールの送料は1回980円（沖縄県を除く）で、10食なら1食あたり98円、20食なら49円です（2026年12月31日確認）。",
   },
   {
     question: "安い宅配弁当は味や量が劣る？",
@@ -208,7 +208,7 @@ export default function Shoku200YenDaiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-06-14T00:00:00+09:00",
-    dateModified: "2026-06-14T00:00:00+09:00",
+    dateModified: "2026-12-31T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -280,7 +280,7 @@ export default function Shoku200YenDaiPage() {
         </div>{/* /subhead */}
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3 mb-6 text-xs leading-relaxed">
-          <strong>PR表記：</strong>当ページにはアフィリエイトリンクが含まれます。<strong>2026年6月時点の一般的な情報に基づき記述</strong>しています。料金・送料・キャンペーンは各社・時期・地域で変動するため、<strong>具体的な金額は断定せず、最新は各公式サイト</strong>でご確認ください。架空の口コミや評価は掲載していません。
+          <strong>リンクと料金の表記：</strong>当ページから各社公式サイトへのリンクは通常のリンクで、アフィリエイトリンクではありません。料金・送料は<strong>2026年12月31日に各社の公式サイトで確認</strong>した税込の金額です。時期や地域で変わるため、最新の情報は各公式サイトでご確認ください。
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
@@ -288,10 +288,10 @@ export default function Shoku200YenDaiPage() {
             「1食200円台で買える安い宅配弁当ってあるの？」——できるだけ食費を抑えたい人にとって、これはとても気になるテーマです。
           </p>
           <p className="mb-3">
-            <strong>定価のままで1食200円台になる宅配弁当はほとんどありません</strong>。ただし、まとめ買い・定期便・キャンペーンなどの割引が重なったときの「実質単価」として、200円台に近づくケースは考えられます。
+            <strong>送料込みで1食200円台になったのは、当サイトが確認した6つのサービスでは初回限定価格の2件だけです</strong>。まごころケア食は初回14食で1食260円、ライフミールは初回10食で1食288円でした。初回限定以外では、8回分のまとめ買いでも1食391円、1回ごとの定期便では1食441円からです（2026年12月31日確認・当サイト計算）。
           </p>
           <p>
-            この記事では、激安価格帯の<strong>現実</strong>と<strong>実質単価の考え方</strong>を整理し、安さだけで選ぶときの落とし穴（送料・最低食数・味や量）まで解説します。具体的な金額は変動するため断定せず、最新は各公式サイトでご確認ください。
+            この記事では、激安価格帯の<strong>現実</strong>と<strong>実質単価の考え方</strong>を整理し、安さだけで選ぶときの落とし穴（送料・最低食数・味や量）まで解説します。
           </p>
         </div>
 
@@ -307,11 +307,11 @@ export default function Shoku200YenDaiPage() {
         <div className="bg-green-50 rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-2">この記事の要点</p>
           <ul className="list-disc list-inside space-y-1">
-            <li>定価のままで1食200円台の宅配弁当は<strong>ほぼありません</strong></li>
-            <li>まとめ買い・定期・キャンペーンが重なると<strong>実質単価</strong>は下げられる</li>
+            <li>送料込みで1食200円台は<strong>初回限定価格の2件だけ</strong>（まごころケア食260円・ライフミール288円）</li>
+            <li>初回限定以外は、8回分のまとめ買いで<strong>1食391円</strong>、1回ごとの定期便で<strong>1食441円</strong>から</li>
             <li>比較は<strong>「本体価格＋送料 ÷ 実際の食数」</strong>で見る</li>
-            <li>安さの裏で<strong>最低食数・量・味</strong>に注意（架空の評価はしません）</li>
-            <li>具体的な金額・割引は<strong>時期で変動</strong>するため公式で要確認</li>
+            <li>初回価格には<strong>定期購入や冷凍庫レンタルの条件</strong>が付くことがある</li>
+            <li>金額・割引は<strong>時期で変動</strong>するため、注文前に公式サイトで確認</li>
           </ul>
         </div>
 
@@ -337,7 +337,39 @@ export default function Shoku200YenDaiPage() {
         />
 
         <p className="text-sm mb-6 leading-relaxed">
-          これらが<strong>同時に重なったとき</strong>に、実質的な1食単価が大きく下がり、商品によっては200円台に近づくことも考えられます。ただし<strong>初回だけの価格</strong>だったり、まとめ買い前提だったりするため、「ずっとその金額」とは限りません。具体的な金額や条件は時期で変わるので、必ず各公式サイトの最新表示で確認してください。
+          当サイトが6つのサービスの公式サイトを確認したところ（2026年12月31日）、送料込みで1食200円台になったのは<strong>初回限定価格の2件だけ</strong>でした。初回限定以外では、8回分のまとめ買いで1食391円、1回ごとの定期便で1食441円が最も安い金額でした（会員ランクの割引を除く）。料金や条件は変わるため、注文前に各公式サイトの表示をご確認ください。
+        </p>
+
+        <SubHeading>初回限定なら送料込みで1食200円台：2社の計算例</SubHeading>
+        <ComparisonTable
+          headers={["サービス（初回限定）", "お弁当代（税込）", "送料（税込）", "送料込みの1食あたり", "主な条件"]}
+          rows={[
+            ["まごころケア食 14食定期セット", "2,660円（1食190円）", "980円", "260円", "定期（お得便）の初回のみ。冷凍庫無料レンタルとのセット"],
+            ["ライフミール 10食セット", "1,900円（1食190円）", "980円", "288円", "定期コースと冷凍庫レンタルの同時申し込み。クレジットカード決済のみ"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">※1食あたり＝（お弁当代＋送料）÷食数で当サイトが計算し、円未満を四捨五入しました。送料は沖縄県（まごころケア食は離島も）を除く金額です。出典: <a href="https://magokoro-care-shoku.com/products/detail/47" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 初回限定セット</a>・<a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">ご利用ガイド</a>、<a href="https://l-meal.com/shopping/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライフミール 料金プラン</a>・<a href="https://l-meal.com/freezer-rental" target="_blank" rel="noopener noreferrer" className="text-accent underline">冷凍庫無料レンタル</a>（いずれも2026年12月31日確認）</p>
+        <p className="text-sm mb-6 leading-relaxed">
+          ライフミールの初回価格は、<strong>冷凍庫レンタルを続けることが前提</strong>です。申込月の翌月から12か月未満で解約等をすると、手数料（上限6,600円・税込）、初回割引の差額（10食は3,200円）、冷凍庫の返送料がかかります。「初回だけ安く試す」つもりで申し込むと割高になるため、毎月1回以上受け取れるかを先にご確認ください。まごころケア食の初回セットも冷凍庫無料レンタルとの組み合わせのため、レンタルの条件を申し込み画面でご確認ください。
+        </p>
+
+        <SubHeading>初回限定以外は送料込みで1食390円台から</SubHeading>
+        <ComparisonTable
+          headers={["サービス・プラン", "お弁当代（税込）", "送料（税込）", "送料込みの1食あたり"]}
+          rows={[
+            ["まごころケア食 8回分まとめ買い21食（計168食）", "57,917円", "980円×8回", "391円"],
+            ["まごころケア食 お得便21食", "8,274円", "980円", "441円"],
+            ["ライフミール 8回まとめ買い20食（計160食）", "63,200円", "980円×8回", "444円"],
+            ["ワタミの宅食 まごころ小箱（小）5日間", "2,350円", "価格に含む", "470円"],
+            ["ワタミの宅食ダイレクト いつでも三菜20食（定期・おまかせ）", "9,290円", "990円", "514円"],
+            ["ライフミール 定期20食", "9,800円", "980円", "539円"],
+            ["nosh 12食プラン（関東）", "7,344円", "1,166円", "709円"],
+            ["食宅便 おまかせコース7食（らくらく定期便）", "4,830円", "940円", "824円"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">※2026年12月31日に各社の公式サイトで確認した金額から当サイトが計算しました（円未満を四捨五入）。初回限定や会員ランクの割引は含みません。まとめ買いの送料は、お届けごとに1回分として計算しています。まとめ買いは代金を先に支払い、途中で停止しても返金はありません。送料は、ワタミの宅食ダイレクトが本州・四国・九州、ライフミールが沖縄県以外、まごころケア食が沖縄県・離島以外の金額です。ワタミの宅食はお届け先により商品や価格が異なります。出典: <a href="https://magokoro-care-shoku.com/" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食</a>、<a href="https://l-meal.com/shopping/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">ライフミール</a>、<a href="https://www.watami-takushoku.co.jp/category/bento2" target="_blank" rel="noopener noreferrer" className="text-accent underline">ワタミの宅食</a>、<a href="https://www.watami-takushoku-direct.jp/shop/pages/prices" target="_blank" rel="noopener noreferrer" className="text-accent underline">ワタミの宅食ダイレクト</a>、<a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh</a>、<a href="https://shokutakubin.com/shop/default.aspx" target="_blank" rel="noopener noreferrer" className="text-accent underline">食宅便</a></p>
+        <p className="text-sm mb-6 leading-relaxed">
+          ワタミの宅食ダイレクトの料金表には「なめらかパン」1食200円、「なめらかゼリーがゆ」1食240円もありますが、これは介護食の主食で、おかずの入ったお弁当ではありません。ほかの会社も含めた比較は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食の料金白書</Link>をご覧ください。
         </p>
 
         {/* ===== 実質単価 ===== */}
@@ -396,7 +428,7 @@ export default function Shoku200YenDaiPage() {
 
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-1">価格・送料・割引は変動します</p>
-          <p>当サイトでは正確性を優先し、具体的な金額・送料・割引額は断定しません。<strong>最新・正確な情報は各公式サイトの表示</strong>でご確認ください。「安い」は一時的なキャンペーンによる場合もあるため、継続したときの実質単価まで含めて判断することをおすすめします。</p>
+          <p>この記事の金額は2026年12月31日に確認したものです。<strong>最新の情報は各公式サイトの表示</strong>でご確認ください。「安い」は一時的なキャンペーンによる場合もあるため、継続したときの実質単価まで含めて判断することをおすすめします。</p>
         </div>
 
         {/* ===== 探し方 ===== */}
@@ -441,7 +473,7 @@ export default function Shoku200YenDaiPage() {
         <div className="bg-green-50 rounded-lg p-4 mb-6 text-sm leading-relaxed">
           <p className="font-bold mb-2">ひとことで言うと</p>
           <p>
-            「1食200円台」は<strong>条件がそろったときの実質単価</strong>として狙うものです。<strong>送料込み・実際の食数・継続時の価格</strong>で比べ、最後は少量で味と量を確かめる——これが激安価格帯で失敗しない王道です。
+            送料込みの「1食200円台」は<strong>初回限定の価格</strong>です。<strong>送料込み・実際の食数・継続時の価格</strong>で比べ、最後は少量で味と量を確かめる——これが激安価格帯で失敗しない王道です。
           </p>
         </div>
 
@@ -462,10 +494,10 @@ export default function Shoku200YenDaiPage() {
 
         <div className="bg-cream rounded-xl p-6 mb-8 text-sm leading-relaxed">
           <p className="mb-3">
-            1食200円台の安い宅配弁当を探すなら、<strong>定価ではなく「送料込みの実質1食単価」</strong>で考えるのが現実的です。まとめ買い・定期便・キャンペーンが重なると単価は下げられますが、初回限定だったり、まとめ買い前提だったりする点には注意が必要です。
+            1食200円台の安い宅配弁当を探すなら、<strong>定価ではなく「送料込みの実質1食単価」</strong>で考えるのが現実的です。送料込みで200円台になるのは初回限定価格で、初回限定以外では8回分のまとめ買いでも1食391円でした（2026年12月31日確認）。
           </p>
           <p className="mb-3">
-            安さだけで選ぶと、送料・最低食数の縛り・量や味の満足度で「思っていたのと違う」となりがちです。当サイトでは正確性を優先し、価格・送料・割引は断定せず、架空の口コミや評価も掲載しません。
+            安さだけで選ぶと、送料・最低食数の縛り・量や味の満足度で「思っていたのと違う」となりがちです。初回価格に定期購入や冷凍庫レンタルの条件が付いていないかも、あわせてご確認ください。
           </p>
           <p>
             まずは<strong>少量のお試しや少ない食数</strong>で味・量・配送の使い勝手を確かめ、納得できたら食数を増やすのがおすすめです。最新・正確な料金やキャンペーンは、必ず各公式サイトでご確認ください。
