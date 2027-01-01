@@ -304,7 +304,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
             ["まごころケア食 健康バランス食 21食", "8,274円", "980円", "441円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※1食あたり＝（お弁当代＋送料）÷食数で当サイトが計算し、円未満を四捨五入しました。初回限定・会員ランク・8回分のまとめ買いの割引は含みません。noshの送料は地域で異なります。ウェルネスダイニングは北海道・沖縄に追加送料があり、まごころケア食は沖縄県・離島の送料が1,480円です。出典: <a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh プラン</a>・<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh 送料</a>・<a href="https://www.wellness-dining.com/kikubari/products/k120/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ウェルネスダイニング 糖質＆カロリー制限</a>・<a href="https://magokoro-care-shoku.com/products/detail/47" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 健康バランス食</a>・<a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 ご利用ガイド</a>（2027年1月1日確認）</p>
+        <p className="text-xs text-warm-gray mb-6">※1食あたり＝（お弁当代＋送料）÷食数で当サイトが計算し、円未満を四捨五入しました。初回限定・会員ランク・8回分のまとめ買いの割引は含みません。noshの送料は地域で異なります。ウェルネスダイニングは北海道・沖縄に追加送料があり、まごころケア食は沖縄県・離島の送料が1,480円です。出典: <a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh プラン</a>・<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh 送料</a>・<a href="https://www.wellness-dining.com/kikubari/products/k120/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ウェルネスダイニング 糖質＆カロリー制限</a>・<a href="https://magokoro-care-shoku.com/products/detail/47" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 健康バランス食</a>・<a href="https://magokoro-care-shoku.com/products/list?category_id=7" target="_blank" rel="noopener noreferrer" className="text-accent underline">同 食数別の価格</a>・<a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 ご利用ガイド</a>（2027年1月1日確認）</p>
 
         <SubHeading>スーパーの価格は店頭で確認する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
@@ -426,7 +426,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
               "冷凍庫が小さくて、都度買いしたい人",
               "ご飯やパスタも一緒に温めて食べたい人",
               "定期配送や解約手続きが面倒だと感じる人",
-              "備蓄目的で冷凍食品を多く購入する人",
+              "宅配の予備として1〜2食だけ置きたい人",
             ].map((item) => (
               <li key={item} className="flex items-start gap-2">
                 <span className="text-accent mt-0.5">&#10003;</span>
