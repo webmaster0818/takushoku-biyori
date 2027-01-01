@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "ワタミの宅食の高齢者向けメニューは？小箱・手鞠など7商品の量・塩分・ごはんの量を公式で比較【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "ワタミの宅食の高齢者向けメニューを、公式の商品ページで比較。食が細い方向けの「まごころ小箱」（ごはん約110g・食塩2.0g以下）や小箱（小）（1食470円）など7商品の熱量・食塩・品目数・価格を一覧にしました（2026年12月1日確認）。";
+  "ワタミの宅食の高齢者向けメニューを、公式の商品ページで比較。食が細い方向けの「まごころ小箱」（ごはん約110g・食塩2.0g以下）や小箱（小）（1食470円）など7商品の熱量・食塩・品目数・価格を一覧にしました（2027年1月1日確認）。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/watami-koureisha-menu/";
 const OFFICIAL_URL = "https://www.watami-takushoku.co.jp/";
 
@@ -20,15 +20,16 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-01T00:00:00+09:00",
-    modifiedTime: "2026-12-01T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
   { question: "ワタミの宅食で高齢者向けのメニューはどれですか？", answer: "公式が「高齢者の方や、小食の方に」と案内しているのは「まごころ小箱」です。4種類の惣菜とごはん約110gで、350kcal基準・食塩相当量2.0g以下、やわらかめな食材を使っています。" },
-  { question: "量をもっと少なくできますか？", answer: "「まごころ小箱（小）」があります。3種類の惣菜とごはん約80gで、食塩相当量1.5g以下、5日間コースで2,350円（1食470円・税込）です（2026年12月1日確認）。" },
-  { question: "きざみ食やムース食はありますか？", answer: "2026年12月1日時点の公式の商品一覧（お弁当・お惣菜）には、きざみ食やムース食はありません。" },
+  { question: "量をもっと少なくできますか？", answer: "「まごころ小箱（小）」があります。3種類の惣菜とごはん約80gで、食塩相当量1.5g以下、5日間コースで2,350円（1食470円・税込）です（2027年1月1日確認）。" },
+  { question: "きざみ食やムース食はありますか？", answer: "2027年1月1日時点の公式の商品一覧（お弁当・お惣菜）には、きざみ食やムース食はありません。公式のよくある質問でも、流動食や病人向けの商品は用意がないと案内しています。" },
+  { question: "届いたお弁当は翌日でも食べられますか？", answer: "商品によって違います。まごころ御膳・小箱・小箱（小）の消費期限は届いた日の午後10時まで、まごころおかず・手鞠・ダブルは翌日の午後3時までです（公式のよくある質問・2027年1月1日確認）。" },
   { question: "塩分が少ないのはどの商品ですか？", answer: "5日間コース平均の基準値で、小箱（小）が1.5g以下、小箱・手鞠・おいしい健康が2.0g以下です。" },
   { question: "土日も届けてもらえますか？", answer: "7日間コースを選べる地域があります。小箱を7日間コースで頼むと土日祝日は御膳が届き、小箱（小）は土日祝日は選べません。お届け先によって異なるため、公式サイトで郵便番号を入れて確認してください。" },
 ];
@@ -145,7 +146,7 @@ export default function WatamiKoureishaMenuPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-01T00:00:00+09:00",
-    dateModified: "2026-12-01T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -186,7 +187,8 @@ export default function WatamiKoureishaMenuPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-01">公開: 2026年12月1日（公式サイトで確認）</time>
+            <time dateTime="2026-12-01">公開: 2026年12月1日</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（商品・価格・消費期限を公式で再確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -199,7 +201,7 @@ export default function WatamiKoureishaMenuPage() {
             冷蔵のお弁当を毎日届ける<strong>ワタミの宅食</strong>には、公式が「高齢者の方や、小食の方に」と案内している<strong>まごころ小箱</strong>をはじめ、量や塩分の異なる7つの商品があります。
           </p>
           <p className="mb-3">
-            この記事では、2026年12月1日に公式の商品一覧と各商品ページを確認し、熱量・食塩相当量・品目数・ごはんの量・容器の大きさを1つの表にまとめました。食べる量や体の状態に合わせて選ぶための目安として、当サイトで並べ替えと月額の計算をしています。
+            この記事では、2027年1月1日に公式の商品一覧と各商品ページを確認し、熱量・食塩相当量・品目数・ごはんの量・容器の大きさを1つの表にまとめました。食べる量や体の状態に合わせて選ぶための目安として、当サイトで並べ替えと月額の計算をしています。
           </p>
         </div>
 
@@ -213,7 +215,7 @@ export default function WatamiKoureishaMenuPage() {
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>きざみ・ムースなどの介護食は商品一覧にない</li><li>ごはん付きは小箱・小箱（小）・御膳の3つ</li><li>冷蔵のため届いた日に食べる必要がある</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>きざみ・ムースなどの介護食は商品一覧にない</li><li>ごはん付きは小箱・小箱（小）・御膳の3つ</li><li>消費期限が短い（小箱・小箱（小）・御膳は当日午後10時、手鞠・おかず・ダブルは翌日午後3時まで）</li></ul>
             </div>
           </div>
           <p className="text-xs text-warm-gray">※料金・送料・商品は時期により変わります。最新の情報は公式サイトでご確認ください。</p>
@@ -240,7 +242,7 @@ export default function WatamiKoureishaMenuPage() {
             ["まごころダブル", "主菜2種＋副菜3種（ごはんなし）", "500基準", "4.0g以下", "20品目以上", "なし", "790円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/category/bento2" target="_blank" rel="noopener noreferrer" className="text-accent underline">商品一覧（お弁当・お惣菜）</a>・各商品ページ（2026年12月1日確認）。価格は税込・宅配料込みで、お届け先により商品・価格が異なります。熱量・食塩相当量は5日間コースの平均の基準値で、日ごとに変わります。手鞠・おかず・ダブルは、ごはん（約150g）と合わせると約500・650・750kcalになると公式に記載されています。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/category/bento2" target="_blank" rel="noopener noreferrer" className="text-accent underline">商品一覧（お弁当・お惣菜）</a>・各商品ページ（2027年1月1日確認）。価格は税込・宅配料込みで、お届け先により商品・価格が異なります。熱量・食塩相当量は5日間コースの平均の基準値で、日ごとに変わります。手鞠・おかず・ダブルは、ごはん（約150g）と合わせると約500・650・750kcalになると公式に記載されています。</p>
         <SubHeading>容器の大きさと温め時間</SubHeading>
         <ComparisonTable
           headers={["商品", "容器外寸（タテ×ヨコ）", "600Wの温め時間の目安"]}
@@ -250,7 +252,7 @@ export default function WatamiKoureishaMenuPage() {
             ["まごころ御膳・まごころダブル", "約18.2×24.4cm", "御膳 約2分10秒・ダブル 約1分50秒"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 各商品ページ（2026年12月1日確認）。おかず・ダブル・おいしい健康はカップのお惣菜を取り出してから温めるよう案内されています。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 各商品ページ（2027年1月1日確認）。おかず・ダブル・おいしい健康はカップのお惣菜を取り出してから温めるよう案内されています。</p>
         <SectionHeading id="erabikata">食べる量・体の状態別の選び方</SectionHeading>
         <ComparisonTable
           headers={["こんな方", "候補になる商品", "根拠（公式の記載）"]}
@@ -279,11 +281,11 @@ export default function WatamiKoureishaMenuPage() {
             ["まごころダブル", "15,800円", "31,600円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※当サイト計算: 公式の5日間コース価格（税込・宅配料込み・2026年12月1日確認）×4週（×2食）。同じ商品を2食続ける前提で、実際には昼と夕で商品を組み合わせられます。お届け先により価格が異なります。</p>
+        <p className="text-xs text-warm-gray mb-6">※当サイト計算: 公式の5日間コース価格（税込・宅配料込み・2027年1月1日確認）×4週（×2食）。同じ商品を2食続ける前提で、実際には昼と夕で商品を組み合わせられます。お届け先により価格が異なります。</p>
         <p className="text-sm mb-6 leading-relaxed">例えば昼を小箱（小）、夕を御膳にすると、4週で23,600円です。料金や初回のお試しは<Link href="/articles/watami-takushoku-otameshi/" className="text-accent underline">ワタミの宅食のお試し</Link>、全体の評判は<Link href="/articles/watami-reviews/" className="text-accent underline">ワタミの宅食の口コミ・評判</Link>で扱っています。</p>
         <SectionHeading id="todokekata">届け方と高齢の方に関わる注意点</SectionHeading>
-        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>エリア内は「まごころスタッフ」による手渡しが基本で、不在時は保冷ボックスを利用できる</li><li>冷蔵のお弁当なので、届いた日のうちに電子レンジで温めて食べる</li><li>注文の締切はお届け開始日の前週水曜日。締切後の変更・キャンセルは、お届け日2日前の午後5時までに電話で連絡する（平日9〜17時）</li><li>小箱を日替わり7日間コースで頼むと、小箱が届くのは平日のみで、土日祝日は御膳が届く。小箱（小）は土日祝日は選べない</li><li>エリア外は冷凍惣菜の「ワタミの宅食ダイレクト」のみ（別サービス）</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>・各商品ページ（2026年12月1日確認）。手渡し・保冷ボックスは<Link href="/articles/nosh-vs-watami/" className="text-accent underline">nosh・ワタミの比較</Link>で12月1日に公式で確認した内容です。</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>エリア内は「まごころスタッフ」による手渡しが基本で、不在時は保冷ボックスを利用できる</li><li>冷蔵で届き、電子レンジで温めて食べる。消費期限は、御膳・小箱・小箱（小）が届いた日の午後10時、おかず・手鞠・ダブルが翌日の午後3時まで</li><li>週1日から、1日単位でも注文できる（曜日を選べるコースは、多くの商品で週1〜4日の場合に1食あたり40円高くなる）</li><li>注文の締切はお届け開始日の前週水曜日。締切後の変更・キャンセルは、お届け日2日前の午後5時までに電話で連絡する（平日9〜17時）</li><li>小箱を日替わり7日間コースで頼むと、小箱が届くのは平日のみで、土日祝日は御膳が届く。小箱（小）は土日祝日は選べない</li><li>エリア外は冷凍惣菜の「ワタミの宅食ダイレクト」のみ（別サービス）</li></ul>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>・各商品ページ（2027年1月1日確認）。手渡し・保冷ボックスは<Link href="/articles/nosh-vs-watami/" className="text-accent underline">nosh・ワタミの比較</Link>でも扱っています。</p>
         <p className="text-sm mb-6 leading-relaxed">冷凍で全国に届くワタミの宅食ダイレクトのメニューは<Link href="/articles/watami-direct-menu/" className="text-accent underline">ワタミの宅食ダイレクトのメニュー</Link>、他社の高齢者向けサービスとの比較は<Link href="/articles/koureisha-osusume/" className="text-accent underline">高齢者向け宅配弁当の比較</Link>をご覧ください。</p>
 
 

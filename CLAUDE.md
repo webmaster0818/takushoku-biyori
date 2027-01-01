@@ -1196,3 +1196,9 @@ MediaXAI「デザイン改修するよ。他のサイトでやった通り、進
 - 🚨 topvalu.net は規約で営利目的の利用・私的使用を超える利用を禁止＝開かない・値を使わない（価格一覧を見たが記事には使っていない）。nichireifoods.co.jp は robots.txt 403、gyomusuper.jp は robots が拒否
 - magokoro-care-reviews（3か所）・shokutakubin-reviews（1か所）の「東証プライム上場」→「東証スタンダード上場」（www.silver-life.co.jp/company/outline 1/1。まごころケア食公式の説明文も同じ）。この2頁のほかの値は開き直していないので確認日は動かしていない
 - 「12/31 まで」「年内」の期限切れの文をリポ全文で検索: 残りは 1/2 に反映予定の muscle-deli-reviews だけ。次に古い記事: reitouko-chiisai-takuhai-bento（10/28）・mitsuboshi-coupon（10/31）
+
+### 2027-01-01 12:00 成長①（担当T）：ワタミの消費期限の訂正・支払いの追記・ライフデリの再集計
+- すべて公式を curl（robots 確認済み・200）。`watami-koureisha-menu`：「届いた日に食べる必要がある」は誤り。公式FAQは御膳・小箱・小箱（小）が当日午後10時、おかず・手鞠・ダブルが翌日午後3時。7商品の価格・基準値は変更なし。`takushoku-towa` の同じ記述も訂正（厚生労働省のガイドライン・パンフレットの引用は原文と一致）
+- `watami-shiharai-houhou`：離れて暮らす家族の分の支払い（お届け先での集金／公式サイトでのカード決済）と、新しいカードへの切り替え手順（直近週をいったん「現金」に変更→カードに戻す）を追記
+- `lifedeli-kuchikomi`：都道府県別ページ43件を再集計（埼玉28店舗・51、愛知45、福岡32、京都20市区町村。静岡10店舗・513〜620円を表に追加。最安486円・最高780円は変わらず）。試食券・前日18時の締切・キャンセル料無料・月まとめの後払い・らいふコールを追記
+- 変更なし（公式と一致）：`reitou-bento-shoumi-kigen`（DELIPICKS は 403 で未確認）・`nichirei-foods-direct-kuchikomi`（お試しの価格だけ照合）。`yushoku-net-kuchikomi` は公式を開いていない（未照合）

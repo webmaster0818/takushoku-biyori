@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-01T00:00:00+09:00",
-    modifiedTime: "2026-12-01T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -135,7 +135,7 @@ export default function TakushokuTowaPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-01T00:00:00+09:00",
-    dateModified: "2026-12-01T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -176,7 +176,8 @@ export default function TakushokuTowaPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-01">公開: 2026年12月1日（公式サイトで確認）</time>
+            <time dateTime="2026-12-01">公開: 2026年12月1日</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（冷蔵弁当の消費期限の説明を訂正）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -224,7 +225,7 @@ export default function TakushokuTowaPage() {
             ["事業者", "規模の大小、営利・非営利の別、献立作成・調理・配達等の外部委託の有無等を問わない"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622055.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">地域高齢者等の健康支援を推進する配食事業の栄養管理に関するガイドライン</a> 第2 用語の定義（掲載ページ <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食事業の栄養管理</a>・2026年12月1日確認）。ガイドラインは事業者向けで、主な対象は在宅の65歳以上の方です。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622055.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">地域高齢者等の健康支援を推進する配食事業の栄養管理に関するガイドライン</a> 第2 用語の定義（掲載ページ <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158814.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食事業の栄養管理</a>・2027年1月1日確認）。ガイドラインは事業者向けで、主な対象は在宅の65歳以上の方です。</p>
         <p className="text-sm mb-6 leading-relaxed">この定義によると、ヨシケイのような食材・ミールキットの宅配は「宅配される食材料」にあたり、配食には含まれません。調理の手間がかかるかどうかが、宅食と食材宅配の大きな違いです。両者の比較は<Link href="/articles/mealkit-vs-reitou-bento/" className="text-accent underline">ミールキットと冷凍弁当の比較</Link>で扱っています。</p>
         <p className="text-sm mb-6 leading-relaxed">一方、冷凍弁当やチルドのおかずは定義に含まれます。主食（ごはん）が付かないおかずだけのセットも、「主食なしのものを含む」とされているため対象です。</p>
         <SectionHeading id="kata">宅食の届け方は3つの型</SectionHeading>
@@ -241,17 +242,17 @@ export default function TakushokuTowaPage() {
         <SubHeading>冷凍弁当を宅配便で届ける型</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">7〜21食ほどをまとめて冷凍で届け、食べるときに電子レンジで温めます。全国に届くサービスが多く、保存がきく一方で、冷凍庫の空きと送料（当サイトが確認した12社の代表的な地域で1回770〜1,640円）がかかります。</p>
         <SubHeading>冷蔵弁当を地域の配達員が届ける型</SubHeading>
-        <p className="text-sm mb-6 leading-relaxed">その日に食べるお弁当を、地域の配達員が平日などに毎日届けます。3社とも価格に配達料が含まれており（公式の表記）、ワタミの宅食は手渡しを基本としています。配達できる地域が限られ、届いた当日に食べる必要があります。</p>
+        <p className="text-sm mb-6 leading-relaxed">その日から翌日までに食べるお弁当を、地域の配達員が平日などに毎日届けます。3社とも価格に配達料が含まれており（公式の表記）、ワタミの宅食は手渡しを基本としています。配達できる地域は限られます。消費期限は短く、ワタミの宅食では、ごはん付きの「まごころ御膳」「まごころ小箱」が届いた日の午後10時まで、おかずのみの「まごころおかず」「まごころ手鞠」などが翌日の午後3時までです（<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">公式のよくある質問</a>・2027年1月1日確認）。</p>
         <SubHeading>冷蔵の作り置きおかずを届ける型</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">数日分のおかずを冷蔵で届け、冷蔵庫で保存して食べます。家族の人数分をまとめて届けるサービスが中心で、1食あたりの価格は他の型より高めです。</p>
         <SectionHeading id="hinshitsu">配食事業者に求められている栄養管理</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">ガイドラインは、配食事業者に次のような栄養管理を求めています。宅食を選ぶときに、事業者がどこまで対応しているかを確かめる目安になります。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>エネルギー・たんぱく質・脂質・炭水化物・食塩相当量は、1食あたりの値が事業者の献立作成基準の±20%以内になるよう管理する</li><li>栄養素等調整食（エネルギー・たんぱく質・食塩などを調整した食事）の食塩相当量は、基準を上回らないよう管理する（例: 1食2.0g未満）</li><li>継続的に利用される配食（おおむね週2食以上）や栄養素等調整食・物性等調整食の献立は、管理栄養士または栄養士が作成（監修を含む）する</li><li>注文時に身体状況や食事の状況を確認し、継続利用の際もフォローアップを行う</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622055.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食事業の栄養管理に関するガイドライン</a> 第5（2026年12月1日確認）。ガイドラインは事業者への推奨で、すべての宅食サービスが従う義務を負うものではありません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622055.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食事業の栄養管理に関するガイドライン</a> 第5（2027年1月1日確認）。ガイドラインは事業者への推奨で、すべての宅食サービスが従う義務を負うものではありません。</p>
         <SectionHeading id="erabikata">自分に合った宅食を選ぶために確認すること</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">厚生労働省の配食利用者向けパンフレットは、注文時に自分の状況を事業者へ正しく伝えることを勧めています。事業者から聞かれる例として、次のような項目が挙げられています。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>一人暮らしかどうか・日常生活で介助が必要か</li><li>要介護認定を受けているか</li><li>この半年で体重が増えたり減ったりしているか</li><li>病気で医師にかかっているか・医師から食事療法を指導されているか</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622052.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食利用者向けパンフレット「配食サービスを上手に利用しましょう」</a>（2026年12月1日確認）。食事選びに不安がある場合は、かかりつけ医・歯科医に相談するよう案内しています。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 厚生労働省 <a href="https://www.mhlw.go.jp/content/10900000/001622052.pdf" target="_blank" rel="noopener noreferrer" className="text-accent underline">配食利用者向けパンフレット「配食サービスを上手に利用しましょう」</a>（2027年1月1日確認）。食事選びに不安がある場合は、かかりつけ医・歯科医に相談するよう案内しています。</p>
         <p className="text-sm mb-6 leading-relaxed">冷凍庫の空き、毎日受け取れるか、制限食が必要かで、合う型が変わります。料金の比較は<Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食料金白書</Link>、高齢の家族向けには<Link href="/articles/koureisha-osusume/" className="text-accent underline">高齢者向け宅配弁当の比較</Link>、冷凍庫が小さい場合は<Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent underline">冷凍庫が小さい人向けの宅配弁当</Link>で扱っています。</p>
 
 

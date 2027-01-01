@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "ライフデリの口コミ・評判は？公式掲載のお客様の声と、43都道府県の普通食の価格・治療食の料金を公式で確認【2026年11月】";
 const ARTICLE_DESCRIPTION =
-  "高齢者向け配食サービス「ライフデリ」の口コミを、公式サイトの「お客様の声」（店舗に届いた手紙）から原文で紹介します。都道府県別ページ43件を集計し、普通食（おかずのみ）は1食税込486〜780円・宅配料無料、治療食の全店共通料金もまとめました（2026年11月25日確認）。";
+  "高齢者向け配食サービス「ライフデリ」の口コミを、公式サイトの「お客様の声」（店舗に届いた手紙）から原文で紹介します。都道府県別ページ43件を集計し、普通食（おかずのみ）は1食税込486〜780円・宅配料無料、治療食の全店共通料金もまとめました（2027年1月1日確認）。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/lifedeli-kuchikomi/";
 const OFFICIAL_URL = "https://www.lifedeli.jp/";
 
@@ -20,17 +20,19 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-11-25T00:00:00+09:00",
-    modifiedTime: "2026-11-25T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "ライフデリの料金はいくらですか？", answer: "普通食（おかずのみ）は店舗ごとに価格が違い、43都道府県の公式ページでは1食税込486〜780円でした。宅配料は無料です。カロリー調整食・透析食・腎臓食などは全店共通で、昼食・夕食のおかずのみが680〜870円（税込）です（2026年11月25日確認）。" },
+  { question: "ライフデリの料金はいくらですか？", answer: "普通食（おかずのみ）は店舗ごとに価格が違い、43都道府県の公式ページでは1食税込486〜780円でした。宅配料は無料です。カロリー調整食・透析食・腎臓食などは全店共通で、昼食・夕食のおかずのみが680〜870円（税込）です（2027年1月1日確認）。" },
   { question: "1食だけでも届けてもらえますか？", answer: "はい。店舗があるエリアなら1食から配達し、昼食のみ・夕食のみ、週1回・月1回の利用もできます。" },
-  { question: "試食はできますか？", answer: "店舗ページの「お申込み・ご試食」から、希望の日付と昼食・夕食を指定して申し込めます。公式サイトのページタイトルでは「初回試食無料」と案内しています。" },
+  { question: "試食はできますか？", answer: "店舗ページの「お申込み・ご試食」から、希望の日付と昼食・夕食を指定して申し込めます。公式は初回限定の無料試食券を用意しており、注文時に試食券を使うことを伝えます。" },
   { question: "土日も配達してくれますか？", answer: "年中無休で、休みはお正月三が日だけです（一部店舗でサービスが異なる場合があります）。" },
-  { question: "不在のときはどうなりますか？", answer: "配達員の手渡しが基本で、希望により玄関先に置くなどの対応もできます。不在時の対応は、事前に店舗と取り決めます。" },
+  { question: "不在のときはどうなりますか？", answer: "配達員の手渡しが基本で、希望により玄関先に置くなどの対応もできます。再配達は基本的にできないため、不在時は事前に店舗と決めた場所に置く対応が多いと案内されています。" },
+  { question: "離れて暮らす家族が申し込んだり、支払ったりできますか？", answer: "できます。離れて暮らす家族からの申し込みを受け付けており、請求書の送り先も家族にできます。支払いは月まとめの後払いで、現金・口座振替・振込から選びます（2027年1月1日確認）。" },
+  { question: "キャンセルはいつまでにすればよいですか？", answer: "個人の利用では、前日の18時までに連絡すれば、キャンセル料はかかりません。注文の締切も前日の18時です（2027年1月1日確認）。" },
 ];
 
 const sections = [
@@ -146,7 +148,7 @@ export default function LifedeliKuchikomiPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-11-25T00:00:00+09:00",
-    dateModified: "2026-11-25T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -187,7 +189,8 @@ export default function LifedeliKuchikomiPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-11-25">公開: 2026年11月25日（公式サイトで確認）</time>
+            <time dateTime="2026-11-25">公開: 2026年11月25日</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（都道府県別の店舗数・価格を再集計し、支払い・キャンセル・試食の条件を追記）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -226,7 +229,7 @@ export default function LifedeliKuchikomiPage() {
 
         <SectionHeading id="about">ライフデリとは</SectionHeading>
         <ComparisonTable
-          headers={["項目", "内容（2026年11月25日確認）"]}
+          headers={["項目", "内容（2027年1月1日確認）"]}
           rows={[
             ["形態", "店舗が調理済みのお弁当を毎日配達（昼食・夕食。朝食は前日の配達時に届く）"],
             ["対象", "高齢者、糖尿病・腎臓病・透析治療中・嚥下困難の方など"],
@@ -237,9 +240,9 @@ export default function LifedeliKuchikomiPage() {
             ["見守り", "配達員が異変を感じた場合、家族やケアマネジャーに連絡"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">トップページ</a>（よくある質問を含む）・<a href="https://www.lifedeli.jp/tokyo.minato.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京港店のページ</a>（2026年11月25日確認）。サービス内容は店舗により異なる場合があります。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">トップページ</a>（よくある質問を含む）・<a href="https://www.lifedeli.jp/tokyo.minato.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京港店のページ</a>（2027年1月1日確認）。サービス内容は店舗により異なる場合があります。</p>
         <SectionHeading id="reviews">口コミの掲載状況（公式のお客様の声）</SectionHeading>
-        <p className="text-sm mb-6 leading-relaxed">公式サイトの「お客様の声」は、各店舗が受け取ったお客様やご家族の手紙を紹介する記事です。一覧は1ページ10件で、2026年11月25日時点で100ページまで続いていました。直近の掲載から、お弁当についての感想を原文で一部紹介します。</p>
+        <p className="text-sm mb-6 leading-relaxed">公式サイトの「お客様の声」は、各店舗が受け取ったお客様やご家族の手紙を紹介する記事です。一覧は1ページ10件で、2027年1月1日時点で102ページまで続いていました。2026年9〜10月の掲載から、お弁当についての感想を原文で一部紹介します。</p>
         <ComparisonTable
           headers={["掲載日", "店舗", "手紙の本文（原文の一部）"]}
           rows={[
@@ -249,7 +252,7 @@ export default function LifedeliKuchikomiPage() {
             ["2026.09.10", "ライフデリ高松店", "「貴社のお弁当は、ほんとうにおいしい！その中で特に、お酢の物が良くて、」"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://lifedeli.jp/blog/category/customer/" target="_blank" rel="noopener noreferrer" className="text-accent underline">お客様の声</a>（2026年11月25日確認）。本文は原文のまま、一部だけを引用しています。運営側が選んで掲載したもので、不満の声は掲載されていません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://lifedeli.jp/blog/category/customer/" target="_blank" rel="noopener noreferrer" className="text-accent underline">お客様の声</a>（2027年1月1日確認）。本文は原文のまま、一部だけを引用しています。運営側が選んで掲載したもので、不満の声は掲載されていません。</p>
         <p className="text-sm mb-6 leading-relaxed">手紙では、毎日届くことや味への感謝、ちらしずし・お赤飯など行事のメニューへの感想が目立ちます。ほかに、離れて暮らす家族が配達時の安否確認の連絡に感謝した手紙や、ショートステイの間の配達停止の連絡もありました。口コミサイトや個人のレビューは、当サイトでは引用していません。</p>
         <SectionHeading id="price">普通食の価格（43都道府県を集計）</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">普通食の価格は店舗ごとに決まっています。公式の都道府県別ページ43件には、店舗数・配達している市区町村の数・普通食（おかずのみ）の価格帯が載っているため、当サイトで書き出して集計しました。</p>
@@ -258,17 +261,18 @@ export default function LifedeliKuchikomiPage() {
           rows={[
             ["大阪府", "32店舗", "55", "540〜670円"],
             ["東京都", "29店舗", "48", "550〜700円"],
-            ["埼玉県", "27店舗", "50", "544〜610円"],
-            ["愛知県", "23店舗", "44", "550〜640円"],
+            ["埼玉県", "28店舗", "51", "544〜610円"],
+            ["愛知県", "23店舗", "45", "550〜640円"],
             ["神奈川県", "22店舗", "51", "550〜780円"],
-            ["福岡県", "18店舗", "27", "550〜670円"],
+            ["福岡県", "18店舗", "32", "550〜670円"],
             ["千葉県", "16店舗", "32", "550〜640円"],
             ["兵庫県", "13店舗", "21", "550〜630円"],
             ["広島県", "12店舗", "13", "550〜640円"],
-            ["京都府", "10店舗", "18", "560〜630円"],
+            ["京都府", "10店舗", "20", "560〜630円"],
+            ["静岡県", "10店舗", "19", "513〜620円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式の<a href="https://www.lifedeli.jp/area/tokyo/" target="_blank" rel="noopener noreferrer" className="text-accent underline">都道府県別ページ</a>（43件・2026年11月25日確認）。表は店舗数の多い10都府県です。店舗数は各ページの記載で、県をまたいで配達する店舗は複数の県で数えられている可能性があります。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式の<a href="https://www.lifedeli.jp/area/tokyo/" target="_blank" rel="noopener noreferrer" className="text-accent underline">都道府県別ページ</a>（43件・2027年1月1日確認）。表は店舗数が10以上の11都府県です。店舗数は各ページの記載で、県をまたいで配達する店舗は複数の県で数えられている可能性があります。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>43都道府県すべてで宅配料は無料</li><li>普通食（おかずのみ）の最安は鳥取県の486円、最高は神奈川県の780円（税込）</li><li>6県は県内の価格が1つ（店舗が少ない県が中心）</li><li>秋田県・島根県・長崎県・沖縄県は都道府県別ページがなかった（島根県安来市は2026年11月18日に出店決定のお知らせあり）</li></ul>
         <p className="text-sm mb-6 leading-relaxed">公式トップは「1食513円〜」と案内していますが、同じページの中に「（税抜）」と「（税込）」の表記が混在していました。都道府県別ページでは鳥取県の店舗に税込486円の記載があります。実際の価格は、配達を担当する店舗のページで確認してください。東京港店の例では、普通食がおかずのみ598円・ごはんセット673円（税込）、日替わりの汁物は+90円（税込）でした。</p>
         <SectionHeading id="menu">治療食・介護食の料金（全店共通）</SectionHeading>
@@ -286,7 +290,7 @@ export default function LifedeliKuchikomiPage() {
             ["ムース食（朝食）", "400円", "520円（おかゆセット）"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/tokyo.minato.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京港店のページ</a>の「そのほかのメニューの料金（全店共通・1食あたり）」（2026年11月25日確認）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/tokyo.minato.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京港店のページ</a>の「そのほかのメニューの料金（全店共通・1食あたり）」（2027年1月1日確認）。</p>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>普通食: ご飯170gとセットで概ね500〜600kcal、塩分は概ね1〜3g</li><li>カロリー調整食: 間食を含めて1日1,600kcal・塩分6g未満の設定（食事自体は1,400kcal）</li><li>持病のある方は、事前に医師への相談を公式も勧めている</li></ul>
         <p className="text-sm mb-6 leading-relaxed">冷凍で届く腎臓病・減塩向けの宅配と比べたい場合は、<Link href="/articles/jinzobyo-takuhai-bento/" className="text-accent underline">腎臓病向けの宅配弁当</Link>・<Link href="/articles/genenshoku-takuhai/" className="text-accent underline">減塩食の宅配</Link>をご覧ください。</p>
         <SectionHeading id="order">注文・配達・試食の条件</SectionHeading>
@@ -296,12 +300,15 @@ export default function LifedeliKuchikomiPage() {
             ["注文方法", "店舗検索で配達店舗を探し、店舗ページの「お申込み・ご試食」から、または店舗へ電話・FAX"],
             ["最小注文", "1食から（昼食のみ・夕食のみも可）。月1回・週1回からでも配達"],
             ["開始", "個人は在庫に欠品がなければ注文の翌日から"],
-            ["試食", "希望の日付と昼食・夕食を指定して申し込む（公式サイトのページタイトルに「初回試食無料」）"],
-            ["受け取り", "配達員の手渡しが基本。希望により玄関先に置くなどの対応も可"],
+            ["試食", "希望の日付と昼食・夕食を指定して申し込む。初回限定の無料試食券がある"],
+            ["注文の締切・キャンセル", "前日の18時まで（個人の利用はキャンセル料無料）"],
+            ["支払い", "月まとめの後払い。現金・口座振替・振込から選ぶ。請求書の送り先を家族にできる（短期の利用などは都度現金の場合あり）"],
+            ["安否確認", "週1回以上の利用で、配達のない日に自動電話で確認する「らいふコール」を無料で利用できる（別途申込み）"],
+            ["受け取り", "配達員の手渡しが基本。希望により玄関先に置くなどの対応も可。再配達は基本的に不可"],
             ["食べる時間", "配達後なるべく早く。遅くとも昼食は14時まで、夕食は20時まで"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">トップページ</a>の「ご注文方法」「よくある質問」（2026年11月25日確認）。介護保険や自治体の配食サービスとの関係は、公式のガイドページで案内されています。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.lifedeli.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">トップページ</a>の「ご注文方法」「よくある質問」と<a href="https://www.lifedeli.jp/tokyo.minato.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">東京港店のページ</a>（2027年1月1日確認）。介護保険や自治体の配食サービスとの関係は、公式のガイドページで案内されています。</p>
         <SectionHeading id="fit">向いている人・向いていない人</SectionHeading>
         <SubHeading>向いている人</SubHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>高齢の家族に毎日の食事と見守りを頼みたい人</li><li>透析食・腎臓食・ムース食などを毎日届けてほしい人</li><li>冷凍庫に余裕がなく、届いた日に食べたい人</li></ul>

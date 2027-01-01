@@ -4,7 +4,7 @@ import Link from "next/link";
 const ARTICLE_TITLE =
   "ワタミの宅食の支払い方法は3つ｜現金・口座振替・クレジットカードの違いと決済日、使えない商品【2026年12月】";
 const ARTICLE_DESCRIPTION =
-  "ワタミの宅食（冷蔵のお弁当）の支払い方法を公式で確認。現金（まごころスタッフが集金）・口座振替（翌月20日）・クレジットカード（本サイトのみ）の3つで、決済のタイミング、使えるカード、カードや口座振替が使えない商品をまとめました（2026年12月1日確認）。";
+  "ワタミの宅食（冷蔵のお弁当）の支払い方法を公式で確認。現金（まごころスタッフが集金）・口座振替（翌月20日）・クレジットカード（本サイトのみ）の3つで、決済のタイミング、使えるカード、カードや口座振替が使えない商品をまとめました（2027年1月1日確認）。";
 const ARTICLE_URL = "https://takushoku-biyori.com/articles/watami-shiharai-houhou/";
 const OFFICIAL_URL = "https://www.watami-takushoku.co.jp/";
 
@@ -20,15 +20,16 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-12-01T00:00:00+09:00",
-    modifiedTime: "2026-12-01T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
 
 const faqData = [
-  { question: "ワタミの宅食はコンビニ払いできますか？", answer: "2026年12月1日時点の公式の案内では、支払い方法は現金・口座振替・クレジットカードの3つで、コンビニ払いの記載はありません。" },
+  { question: "ワタミの宅食はコンビニ払いできますか？", answer: "2027年1月1日時点の公式の案内では、支払い方法は現金・口座振替・クレジットカードの3つで、コンビニ払いの記載はありません。" },
   { question: "クレジットカードはいつ決済されますか？", answer: "1週ごとの決済で、決済日はお届け週の初日です。引落し日はカード会社によって異なります。デビットカードは注文日に引き落とされます。" },
   { question: "口座振替はいつ引き落とされますか？", answer: "1か月分の商品代金が、翌月20日（土日祝日の場合は翌営業日）に引き落とされます。申し込みは担当のまごころスタッフに伝えます。" },
+  { question: "離れて暮らす家族の分を支払えますか？", answer: "お届け先がエリア内なら注文でき、お届け先での集金か、公式サイトでのクレジットカード決済を選べます。注文した方の口座からの引き落としを希望する場合は、担当のまごころスタッフへの問い合わせが必要です（公式のよくある質問・2027年1月1日確認）。" },
   { question: "何週分かまとめて払えますか？", answer: "できます。公式サイトで複数週をまとめて注文するか、まごころスタッフに伝えます。支払い方法は現金かクレジットカードで、週ごとに方法を分けたい場合は週ごとに注文します。" },
   { question: "送料や手数料はかかりますか？", answer: "入会金・年会費はかからず、宅配料は商品価格に含まれています。支払い方法ごとの手数料の案内はありません。" },
 ];
@@ -145,7 +146,7 @@ export default function WatamiShiharaiHouhouPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-12-01T00:00:00+09:00",
-    dateModified: "2026-12-01T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: { "@type": "Organization", name: "宅食びより", url: "https://takushoku-biyori.com" },
     mainEntityOfPage: { "@type": "WebPage", "@id": ARTICLE_URL },
@@ -186,7 +187,8 @@ export default function WatamiShiharaiHouhouPage() {
           </div>
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
-            <time dateTime="2026-12-01">公開: 2026年12月1日（公式サイトで確認）</time>
+            <time dateTime="2026-12-01">公開: 2026年12月1日</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（家族の分の支払いとカード更新時の手順を公式で確認して追記）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -199,7 +201,7 @@ export default function WatamiShiharaiHouhouPage() {
             冷蔵のお弁当を毎日届ける<strong>ワタミの宅食</strong>の支払い方法は、<strong>現金・口座振替・クレジットカードの3つ</strong>です。代金は前金制で、入会金・年会費はかからず、宅配料は商品価格に含まれています。
           </p>
           <p className="mb-3">
-            この記事では、公式の「お支払い方法について」と「よくある質問」を2026年12月1日に確認し、支払い方法ごとの申し込み先・決済のタイミング・使えない場合を整理しました。口座振替で毎月いくら引き落とされるかは、当サイトで商品ごとに計算しています。なお、冷凍惣菜の「ワタミの宅食ダイレクト」は別のサービスで、この記事の対象外です。
+            この記事では、公式の「お支払い方法について」と「よくある質問」を2027年1月1日に確認し、支払い方法ごとの申し込み先・決済のタイミング・使えない場合を整理しました。口座振替で毎月いくら引き落とされるかは、当サイトで商品ごとに計算しています。なお、冷凍惣菜の「ワタミの宅食ダイレクト」は別のサービスで、この記事の対象外です。
           </p>
         </div>
 
@@ -209,7 +211,7 @@ export default function WatamiShiharaiHouhouPage() {
           <div className="grid md:grid-cols-2 gap-4 mb-4 text-sm">
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-accent mb-2">◎ 支払いで便利な点</p>
-              <ul className="space-y-1 list-disc list-inside"><li>入会金・年会費なし、宅配料は価格に含まれる</li><li>口座振替なら1か月分をまとめて翌月20日に引き落とし</li><li>複数週分をまとめて支払うこともできる</li></ul>
+              <ul className="space-y-1 list-disc list-inside"><li>入会金・年会費なし、宅配料は価格に含まれる</li><li>口座振替なら1か月分をまとめて翌月20日に引き落とし</li><li>複数週分をまとめて支払うこともできる</li><li>離れて暮らす家族の分は、クレジットカードで注文した方が支払える</li></ul>
             </div>
             <div className="bg-cream rounded-lg p-3">
               <p className="font-bold text-warm-gray mb-2">△ 注意したい点</p>
@@ -232,7 +234,7 @@ export default function WatamiShiharaiHouhouPage() {
             ["クレジットカード（デビットカード含む）", "公式サイトの注文で「クレジットカード」を選ぶ", "お届け週の初日に決済（デビットカードは注文日に引落し）", "季節商品・「配食サービス」の利用時"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問（お支払いについて）</a>（2026年12月1日確認）。公式FAQは支払い方法を「現金または口座振替、本サイト上からはクレジットカード」と案内しています。コンビニ払い・後払い・電子マネーの案内はありません。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問（お支払いについて）</a>（2027年1月1日確認）。公式FAQは支払い方法を「現金または口座振替、本サイト上からはクレジットカード」と案内しています。コンビニ払い・後払い・電子マネーの案内はありません。</p>
         <p className="text-sm mb-6 leading-relaxed">ワタミの宅食は前金制です。公式FAQは、事前に注文を確定して前金で支払ってもらうことで、食材の調達や物流を調整し、安定した価格と品質で届けるためと説明しています。</p>
         <SectionHeading id="genkin">現金（まごころスタッフの集金）</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">現金払いは、お弁当を届ける地域の「まごころスタッフ」が集金します。初めて利用する方には、注文の確認のためにまごころスタッフから事前に電話があり、そのときに集金の日時を打ち合わせます。公式サイトから注文する場合は、注文カートの「お支払方法の選択」で「現金」を選びます。</p>
@@ -249,9 +251,10 @@ export default function WatamiShiharaiHouhouPage() {
             ["分割払い", "できない"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2026年12月1日確認。使えるブランドはFAQに「2024年4月現在」と記載）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2027年1月1日確認。使えるブランドはFAQに「2024年4月現在」と記載）。</p>
         <SubHeading>カードの有効期限が切れたとき</SubHeading>
-        <p className="text-sm mb-6 leading-relaxed">定期注文で使っているカードの有効期限が更新されると、そのままでは注文が続きません。公式は、カード情報だけを変える画面はなく、定期注文を取り消して新しいカードで定期注文をし直すか、自動更新不可のメールが届いた週を「指定週注文」で新しいカードを登録して注文するよう案内しています。</p>
+        <p className="text-sm mb-6 leading-relaxed">定期注文で使っているカードの有効期限が更新されると、そのままでは注文が続きません。公式は、カード情報だけを変える画面はないとして、次の方法を案内しています。</p>
+        <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>新しいカードが届いたとき: マイページの「注文履歴の確認・変更をする」で、直近週の支払い方法をいったん「現金」に変えて確定する。その後「クレジットカード」に戻し、決済画面で新しいカード情報を入力すると、次回からの継続注文にも使われる</li><li>自動更新不可のメールが届いたとき: その週を「指定週注文」で注文し、新しいカードを登録する</li><li>定期注文をいったん取り消し、新しいカードで定期注文をし直す</li></ul>
         <SectionHeading id="furikae">口座振替と月の振替額の目安</SectionHeading>
         <p className="text-sm mb-6 leading-relaxed">口座振替は公式サイトでは申し込めず、担当のまごころスタッフに伝えると専用の申込用紙が用意されます。振替が始まるまでは、現金かクレジットカードで支払います。全国の金融機関（ゆうちょ銀行を含む）の普通口座が使えますが、一部使えない地域・金融機関があります。</p>
         <p className="text-sm mb-6 leading-relaxed">振替は1か月単位で、使った分の商品代金が翌月20日に引き落とされます。平日5日間コースを毎週続けた場合、月に何週あるかで振替額が変わります。</p>
@@ -266,11 +269,11 @@ export default function WatamiShiharaiHouhouPage() {
             ["まごころダブル", "3,950円", "15,800円", "19,750円"],
           ]}
         />
-        <p className="text-xs text-warm-gray mb-6">※当サイト計算: 公式 <a href="https://www.watami-takushoku.co.jp/category/bento2" target="_blank" rel="noopener noreferrer" className="text-accent underline">商品一覧</a>の5日間コース価格（税込・宅配料込み・2026年12月1日確認）×週数。お届け先により価格が異なります。年末年始の休みや、休んだ週の分は含まれません。</p>
+        <p className="text-xs text-warm-gray mb-6">※当サイト計算: 公式 <a href="https://www.watami-takushoku.co.jp/category/bento2" target="_blank" rel="noopener noreferrer" className="text-accent underline">商品一覧</a>の5日間コース価格（税込・宅配料込み・2027年1月1日確認）×週数。お届け先により価格が異なります。年末年始の休みや、休んだ週の分は含まれません。</p>
         <p className="text-sm mb-6 leading-relaxed">例えば「まごころ御膳」を平日毎日頼むと、4週の月は14,200円、5週の月は17,750円です。商品ごとの量や塩分は<Link href="/articles/watami-koureisha-menu/" className="text-accent underline">ワタミの宅食の高齢者向けメニュー</Link>で比べています。</p>
         <SectionHeading id="chuui">支払いで注意したいこと</SectionHeading>
         <ul className="text-sm mb-6 leading-relaxed list-disc list-inside space-y-1"><li>同じお届け週の注文では、クレジットカードと他の支払い方法を併用できない</li><li>季節商品はクレジットカードが使えず、現金払いのみ</li><li>公式が「配食サービス」と呼ぶ利用形態では、クレジットカード・口座振替は使えず現金払いのみ（支払い時の割引となるため、公式サイトには通常価格が表示される）</li><li>締切後に電話で注文を変更すると、クレジットカードの再承認が行われ、失敗すると現金払いになる</li><li>割引券・株主優待割引券は1週ごとに使え、原本はお届け週の前週水曜日までにまごころスタッフに渡す（株主優待割引券は1週2,500円以上の支払いで500円券1枚、同じ週に割引券・クーポンとの併用不可）</li></ul>
-        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2026年12月1日確認）。返品・クーリングオフはできません（公式FAQ）。</p>
+        <p className="text-xs text-warm-gray mb-6">※出典: 公式 <a href="https://www.watami-takushoku.co.jp/contents/payment" target="_blank" rel="noopener noreferrer" className="text-accent underline">お支払い方法について</a>・<a href="https://www.watami-takushoku.co.jp/contents/bento-faq" target="_blank" rel="noopener noreferrer" className="text-accent underline">よくある質問</a>（2027年1月1日確認）。返品・クーリングオフはできません（公式FAQ）。</p>
         <p className="text-sm mb-6 leading-relaxed">初めての方向けの2週間おためしセットは<Link href="/articles/watami-takushoku-otameshi/" className="text-accent underline">ワタミの宅食のお試し</Link>、サービス全体の評判は<Link href="/articles/watami-reviews/" className="text-accent underline">ワタミの宅食の口コミ・評判</Link>、ほかの宅食の支払い方法の例は<Link href="/articles/nosh-shiharai-houhou/" className="text-accent underline">nosh（ナッシュ）の支払い方法</Link>で扱っています。</p>
 
 
