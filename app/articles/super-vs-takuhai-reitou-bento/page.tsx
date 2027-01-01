@@ -5,7 +5,7 @@ import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
 const ARTICLE_TITLE =
   "スーパーの冷凍弁当 vs 宅配冷凍弁当 — 価格・栄養・利便性を比較【2026年版】";
 const ARTICLE_DESCRIPTION =
-  "スーパーで買える冷凍弁当と宅配の冷凍弁当を、価格・栄養成分・利便性・味の観点で比較します。1食あたりの実質コスト、糖質・塩分・たんぱく質の違い、買い物の手間まで含めた総合判断ができる比較記事です。";
+  "市販の冷凍ワンプレート18品（ニップン公式）と宅配冷凍弁当3社の栄養成分を比べ、宅配は送料込みの1食単価（441〜914円）も計算しました。糖質・塩分の違い、保管場所、買い物の手間から、スーパーと宅配のどちらが合うかを整理します（2027年1月1日公式確認）。";
 const ARTICLE_URL =
   "https://takushoku-biyori.com/articles/super-vs-takuhai-reitou-bento/";
 
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     publishedTime: "2026-05-28T00:00:00+09:00",
-    modifiedTime: "2026-05-28T00:00:00+09:00",
+    modifiedTime: "2027-01-01T00:00:00+09:00",
     authors: ["宅食・栄養食編集部"],
   },
 };
@@ -31,27 +31,27 @@ const faqData = [
   {
     question: "スーパーの冷凍弁当と宅配冷凍弁当、どっちが安い？",
     answer:
-      "1食あたりの本体価格はスーパーの冷凍弁当のほうが安くなるケースが多く見られます（300〜500円程度）。一方、宅配冷凍弁当は1食あたり500〜800円が中心です。ただし「買い物に行く時間・交通費・冷凍庫スペース」を含めた実質コストで比較すると、宅配の方が手間が少ないぶん総合的なコスパは拮抗します。買い物が苦にならない人はスーパー、時間を節約したい人は宅配が向いています。",
+      "宅配は送料込みで比べる必要があります。2027年1月1日に公式サイトで確認した金額で計算すると、送料込みの1食あたりはnoshが709〜914円（関東）、ウェルネスダイニングが770〜824円、まごころケア食が441〜566円でした。スーパーの冷凍弁当の価格は店舗や特売で変わり、メーカーの公式商品ページにも記載がないため、店頭の価格とこの金額を比べてください。",
   },
   {
     question: "栄養面ではどちらが優れている？",
     answer:
-      "栄養設計の徹底度では宅配冷凍弁当に軍配が上がります。たとえば「全メニュー糖質30g以下・塩分2.5g以下」のように厳密に管理された商品が多く、ダイエット・健康管理目的の方に適しています。スーパーの冷凍弁当は商品ごとに栄養成分の幅が大きく、糖質40〜60g以上の商品も多く見られます。具体的な栄養成分は各商品のパッケージ・公式サイトでご確認ください。",
+      "1食の糖質・塩分に上限を決めて選びたい場合は、基準を公表している宅配のほうが選びやすくなります。noshは全メニュー糖質30g・塩分2.5g以下です。市販品の例として、ニップンの冷凍ワンプレート「彩りごはん。」18品は糖質45.8〜87.8g、食塩相当量1.7〜3.9gでした（2027年1月1日公式確認・ご飯やパスタを含む1食分）。ご飯の有無で糖質は大きく変わるため、条件をそろえて比べてください。",
   },
   {
-    question: "味のクオリティはどっちが高い？",
+    question: "ご飯は付いている？",
     answer:
-      "好みによりますが、近年は宅配冷凍弁当でも「一流シェフ監修」「冷凍とは思えない味」と評価される商品が増えています。一方、スーパーの冷凍食品も大手メーカー（ニチレイ・味の素・ニッスイ等）の本格的な商品が多く、十分な美味しさです。「目新しいメニューを定期的に試したい」なら宅配、「定番のお気に入りを買い続けたい」ならスーパーが向きます。",
+      "ニップンの「彩りごはん。」はご飯やパスタとおかずが1つのトレーに入っています。ウェルネスダイニングの気配り宅配食はおかず4品、まごころケア食の健康バランス食は主菜1品と副菜3品で、ご飯は別に用意します。まごころケア食にはご飯付きセットもあります（2027年1月1日公式確認）。",
   },
   {
     question: "冷凍庫スペースが少ない場合はどっち？",
     answer:
-      "「都度買い」ができるスーパーのほうが冷凍庫に優しい場合もあります。宅配冷凍弁当は一度に6〜10食届くため、配送日には冷凍庫の整理が必要です。一方、スーパーで都度買いすれば「冷凍庫に空きがある時に1〜2食ずつ買う」運用が可能です。冷凍庫が小さい家庭の選び方は別記事もご参照ください。",
+      "1食ずつ買えるスーパーのほうが調整しやすくなります。宅配は、noshが6食から、ウェルネスダイニングとまごころケア食が7食からまとめて届きます。届く前に、冷凍庫に入るかを容器の大きさで確認してください。",
   },
   {
     question: "両方を併用するのはアリ？",
     answer:
-      "むしろおすすめです。実際、多くのユーザーは「平日の夜は宅配冷凍弁当、週末や急な時はスーパーの冷凍食品」のように使い分けています。宅配は健康管理重視のメイン、スーパーは備蓄や緊急用のサブ、と役割を分けると、コストと栄養の両方をバランスよく満たせます。",
+      "できます。宅配を普段の食事に、スーパーの冷凍弁当を買い足しや予備に使う方法があります。宅配の定期便は、冷凍庫に残りがあるときはお届けを止めたり日程を変えたりして調整します。手続きの締切はサービスごとに異なります。",
   },
 ];
 
@@ -83,11 +83,11 @@ function TableOfContents() {
     { id: "price", label: "価格比較:本体価格 vs 実質コスト" },
     { id: "nutrition", label: "栄養成分の違い（糖質・塩分・カロリー）" },
     { id: "convenience", label: "利便性比較:手間・買い物・保管" },
-    { id: "taste", label: "味のクオリティ比較" },
+    { id: "taste", label: "味の確かめ方の違い" },
     { id: "menu", label: "メニューの多様性" },
     { id: "compare-table", label: "総合比較表" },
     { id: "user-type", label: "タイプ別の向き・不向き" },
-    { id: "tips", label: "賢い併用テクニック" },
+    { id: "tips", label: "スーパーと宅配の併用方法" },
     { id: "faq", label: "よくある質問（FAQ）" },
     { id: "summary", label: "まとめ" },
   ];
@@ -195,7 +195,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
     description: ARTICLE_DESCRIPTION,
     url: ARTICLE_URL,
     datePublished: "2026-05-28T00:00:00+09:00",
-    dateModified: "2026-10-21T00:00:00+09:00",
+    dateModified: "2027-01-01T00:00:00+09:00",
     author: { "@type": "Organization", name: "宅食・栄養食編集部" },
     publisher: {
       "@type": "Organization",
@@ -242,6 +242,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
           <h1 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{ARTICLE_TITLE}</h1>
           <div className="flex flex-wrap items-center gap-4 text-xs text-warm-gray">
             <time dateTime="2026-05-28">公開: 2026年5月28日</time>
+            <time dateTime="2027-01-01">更新: 2027年1月1日（料金・送料・栄養成分を公式サイトで確認）</time>
             <span>
               編集: <Link href="/editorial/" className="text-accent hover:underline">宅食びより編集部</Link>
             </span>
@@ -252,19 +253,21 @@ export default function SuperVsTakuhaiReitouBentoPage() {
         <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-xs leading-relaxed">
           <p className="font-bold mb-1">本記事の留意点</p>
           <p>
-            本記事の価格・栄養成分の数値は、編集部が一般的な傾向として整理した目安です。商品ごとに異なるため、購入前に必ずパッケージ・公式サイトの記載をご確認ください。本記事には宅配サービスへのアフィリエイトリンクが含まれます。
+            本記事の料金・送料・栄養成分は、<strong>2027年1月1日に各社の公式サイトで確認</strong>した値です（金額は税込）。スーパーの冷凍弁当は店舗によって価格と品ぞろえが異なるため、金額は掲載していません。購入前にパッケージ・公式サイトの記載をご確認ください。当ページから各社公式サイトへのリンクは通常のリンクで、アフィリエイトリンクではありません。
           </p>
         </div>
 
         <div className="bg-cream rounded-xl p-5 mb-8 text-sm leading-relaxed">
           <p className="mb-3">
-            「スーパーで売ってる冷凍弁当でいいのでは？」「宅配は高そうだから手を出しにくい」——この記事を読んでくださっている方は、このような疑問をお持ちの方も多いのではないでしょうか。
+            スーパーの冷凍弁当は1食ずつ買えて送料がかかりません。宅配の冷凍弁当は、糖質や塩分の基準を決めて作られた商品を自宅で受け取れます。
           </p>
-          <p className="mb-3">
-            たしかに、スーパーの冷凍食品コーナーには魅力的な冷凍弁当が並んでいます。一方で、近年は宅配冷凍弁当のクオリティ・コスパも飛躍的に向上し、選択肢は多様化しています。
-          </p>
+          <ul className="list-disc list-inside space-y-1 mb-3">
+            <li><strong>価格：</strong>宅配は送料込みで1食441〜914円（3社・当サイト計算）。店頭の価格と比べて判断します</li>
+            <li><strong>糖質・塩分：</strong>noshは全メニュー糖質30g・塩分2.5g以下。市販の冷凍ワンプレート18品は糖質45.8〜87.8g・食塩相当量1.7〜3.9g（ご飯・パスタを含む）</li>
+            <li><strong>買い方：</strong>スーパーは1食から。宅配は6〜7食からまとめて届く</li>
+          </ul>
           <p>
-            この記事では、<strong>スーパーの冷凍弁当と宅配の冷凍弁当を価格・栄養・利便性・味の4軸で比較します</strong>。ライフスタイルに合った選び方の参考となるよう、各項目を解説します。
+            この記事では、<strong>価格・栄養・利便性・味の4つの観点</strong>から、どちらが生活に合うかを整理します。
           </p>
         </div>
 
@@ -274,113 +277,125 @@ export default function SuperVsTakuhaiReitouBentoPage() {
 
         <SubHeading>スーパーの冷凍弁当とは</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          イオン・西友・ライフ・コープなどの大手スーパーや、業務スーパーで購入できる冷凍弁当のことです。大手食品メーカー（ニチレイ・味の素冷凍食品・ニッスイ・マルハニチロなど）が製造し、1食300〜500円程度の価格帯が中心です。レンジで温めるだけで食べられる完成品です。
+          スーパーなどで市販されている、主食とおかずが1つのトレーに入った冷凍食品です。「ワンプレート」とも呼ばれます。たとえばニップンは、家庭用の冷凍食品として<a href="https://www.nippn.co.jp/products/ohmy_irodori/index.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">「彩りごはん。」シリーズ</a>18品を公式サイトに掲載しています。内容量は1食280〜350g、賞味期限は製造後12か月です。取り扱う商品は店舗によって異なります。
         </p>
 
         <SubHeading>宅配冷凍弁当とは</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ナッシュ（nosh）・三ツ星ファーム・食宅便・ワタミの宅食ダイレクト・ウェルネスダイニング・まごころケア食などのサービスから、定期便または単発購入で自宅まで届く冷凍弁当のことです。<strong>栄養設計（糖質・塩分・カロリー）が厳密に管理されている</strong>商品が多く、健康管理・ダイエット・高齢者向けなど目的別ラインナップが充実しています。
+          ナッシュ（nosh）・ウェルネスダイニング・まごころケア食などのサービスから、定期便や都度の注文で自宅に届く冷凍弁当です。<strong>糖質・塩分・カロリーの基準を公表している</strong>商品が多く、食事制限や高齢者向けなど、目的別のコースから選べます。
         </p>
 
         <SectionHeading id="price">価格比較:本体価格 vs 実質コスト</SectionHeading>
 
-        <SubHeading>本体価格の比較</SubHeading>
+        <SubHeading>宅配は送料込みの1食あたりで比べる</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          1食あたりの本体価格だけ見ると、<strong>スーパーの冷凍弁当のほうが安い</strong>のが一般的です。
+          スーパーの冷凍弁当には送料がかかりません。宅配は送料を足した金額で比べると、差が分かりやすくなります。3社の定期便を公式サイトの金額で計算しました。
         </p>
 
         <ComparisonTable
-          headers={["項目", "スーパー冷凍弁当", "宅配冷凍弁当"]}
+          headers={["サービス・食数", "お弁当代（税込）", "送料（税込）", "送料込みの1食あたり"]}
           rows={[
-            ["1食あたり本体価格", "300〜500円", "500〜800円"],
-            ["単発購入", "可能（1食〜）", "サービスによる"],
-            ["送料", "なし（買い物で店舗に行く）", "地域別 700〜2,800円"],
-            ["まとめ買い割引", "なし（特売はあり）", "定期割引・継続割引あり"],
+            ["nosh 6食", "4,318円", "1,166円（関東）", "914円"],
+            ["nosh 12食", "7,344円", "1,166円（関東）", "709円"],
+            ["ウェルネスダイニング 糖質＆カロリー制限 7食", "5,767円", "無料（定期）", "824円"],
+            ["ウェルネスダイニング 糖質＆カロリー制限 21食", "16,178円", "無料（定期）", "770円"],
+            ["まごころケア食 健康バランス食 7食", "2,982円", "980円", "566円"],
+            ["まごころケア食 健康バランス食 14食", "5,572円", "980円", "468円"],
+            ["まごころケア食 健康バランス食 21食", "8,274円", "980円", "441円"],
           ]}
         />
+        <p className="text-xs text-warm-gray mb-6">※1食あたり＝（お弁当代＋送料）÷食数で当サイトが計算し、円未満を四捨五入しました。初回限定・会員ランク・8回分のまとめ買いの割引は含みません。noshの送料は地域で異なります。ウェルネスダイニングは北海道・沖縄に追加送料があり、まごころケア食は沖縄県・離島の送料が1,480円です。出典: <a href="https://nosh.jp/plan" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh プラン</a>・<a href="https://nosh.jp/shipping" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh 送料</a>・<a href="https://www.wellness-dining.com/kikubari/products/k120/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ウェルネスダイニング 糖質＆カロリー制限</a>・<a href="https://magokoro-care-shoku.com/products/detail/47" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 健康バランス食</a>・<a href="https://magokoro-care-shoku.com/help/guide.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食 ご利用ガイド</a>（2027年1月1日確認）</p>
 
-        <SubHeading>実質コストで考えると…</SubHeading>
+        <SubHeading>スーパーの価格は店頭で確認する</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          ただし「実質コスト」で考えると話が変わります。スーパーまでの往復時間（15〜30分）・交通費（自転車・車のガソリン代・電車代）・買い物の体力的負担を含めると、時間効率の面では宅配のほうが優れる傾向があります。
+          スーパーの冷凍弁当の価格は、店舗や特売で変わります。ニップンの公式商品ページにも価格の記載はありません。普段行く店の価格を確認し、上の表の金額と比べてください。店頭の価格が1食441円より低ければ、上の表のどのプランよりも1食あたりの金額は安くなります。
         </p>
 
         <p className="text-sm mb-6 leading-relaxed">
-          特に共働き家庭・一人暮らしで忙しい方・高齢者・子育て中の方にとって、「買い物に行かなくていい」というメリットは金額換算しにくいレベルで大きな価値があります。一方、買い物が苦にならない方・近所にスーパーがある方は、価格だけ見ればスーパーに軍配が上がります。
+          金額のほかに、買い物にかかる時間や交通費も判断の材料になります。ほかの買い物と一緒に済ませる場合は、冷凍弁当のために増える手間はわずかです。noshの料金と地域別の送料は<Link href="/articles/nosh-ryoukin-souryou/" className="text-accent hover:text-accent-dark underline">noshの料金・送料</Link>で詳しく説明しています。
         </p>
 
         <SectionHeading id="nutrition">栄養成分の違い（糖質・塩分・カロリー）</SectionHeading>
 
-        <SubHeading>宅配冷凍弁当の栄養設計</SubHeading>
+        <SubHeading>市販の冷凍ワンプレート18品と宅配3社の比較</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          宅配冷凍弁当の大きな強みが<strong>「目的別に厳密に栄養設計されている」</strong>ことです。たとえば以下のような商品があります（具体的な数値は各社公式の最新情報を確認してください）。
+          市販品の例として、ニップン「彩りごはん。」全18品の栄養成分を公式の商品ページで確認し、宅配3社が公表している基準と並べました。
         </p>
 
-        <ul className="list-disc list-inside space-y-1 text-sm mb-6">
-          <li><strong>nosh:</strong> 全メニュー糖質30g以下・塩分2.5g以下に統一</li>
-          <li><strong>三ツ星ファーム:</strong> 糖質25g以下のメニューを中心に展開</li>
-          <li><strong>ウェルネスダイニング:</strong> 糖質制限・塩分制限・たんぱく質制限など制限食特化</li>
-          <li><strong>まごころケア食:</strong> 塩分2.5g以下（健康バランス食）・糖質15g以下の糖質制限食など</li>
-        </ul>
+        <ComparisonTable
+          headers={["商品", "エネルギー", "糖質", "食塩相当量（塩分）", "主食"]}
+          rows={[
+            ["ニップン「彩りごはん。」18品", "310〜615kcal", "45.8〜87.8g（平均57.9g）", "1.7〜3.9g（平均2.9g）", "含む"],
+            ["nosh（全メニュー）", "メニューごとに表示", "30g以下", "2.5g以下", "メニューによる"],
+            ["ウェルネスダイニング 糖質＆カロリー制限", "240kcal（±10％）", "15g以下", "2.0g以下", "含まない"],
+            ["ウェルネスダイニング 塩分制限", "300kcal以下", "—", "2.0g以下", "含まない"],
+            ["まごころケア食 健康バランス食", "300kcal以下", "—", "2.5g以下", "含まない"],
+          ]}
+        />
+        <p className="text-xs text-warm-gray mb-6">※「—」は、確認したページに基準の記載がないことを示します。ニップンの値は1食（280〜350g）あたりで、公式によるとサンプル品分析による推定値です。平均は当サイトが計算しました。出典: <a href="https://www.nippn.co.jp/products/ohmy_irodori/index.html" target="_blank" rel="noopener noreferrer" className="text-accent underline">ニップン ワンプレート</a>・<a href="https://nosh.jp/" target="_blank" rel="noopener noreferrer" className="text-accent underline">nosh</a>・<a href="https://www.wellness-dining.com/kikubari/products/k120/" target="_blank" rel="noopener noreferrer" className="text-accent underline">ウェルネスダイニング 糖質＆カロリー制限</a>・<a href="https://www.wellness-dining.com/kikubari/products/k130/" target="_blank" rel="noopener noreferrer" className="text-accent underline">同 塩分制限</a>・<a href="https://magokoro-care-shoku.com/products/detail/47" target="_blank" rel="noopener noreferrer" className="text-accent underline">まごころケア食</a>（2027年1月1日確認）</p>
 
-        <SubHeading>スーパー冷凍弁当の栄養成分</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          スーパーの冷凍弁当は商品によって栄養成分の幅が大きく、糖質40〜60g以上の商品も多くあります。「がっつり食べたい」ニーズに応える設計が中心で、栄養バランス重視・健康管理特化の商品は限定的です（一部、健康志向の冷凍食品も存在します）。
+          糖質の差には、<strong>ご飯やパスタが入っているかどうか</strong>が大きく影響します。おかずだけの宅配弁当にご飯を足すと、食事全体の糖質とカロリーは増えます。比べるときは、主食を含めた1食分で計算してください。
         </p>
 
-        <SubHeading>ダイエット・健康管理目的なら宅配</SubHeading>
+        <SubHeading>市販品も商品によって塩分に差がある</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          「糖質制限ダイエット」「塩分制限」「高血圧の食事管理」など、明確な健康目的がある場合は<strong>宅配冷凍弁当のほうが選びやすい</strong>です。スーパーで該当商品を探す手間と、栄養成分をいちいち確認する負担を考えると、最初から目的に合った宅配サービスを選ぶほうが効率的です。
+          ニップンの18品のうち、食塩相当量が2.5g以下のものは5品でした。最も少ないのは「豆腐から作ったお肉のミラノ風ドリア＆カポナータ」の1.7g、最も多いのは「欧風カツカレー」の3.9gです。市販品を選ぶ場合は、パッケージの栄養成分表示で確認できます。
+        </p>
+
+        <SubHeading>糖質・塩分の上限を決めているなら宅配</SubHeading>
+        <p className="text-sm mb-6 leading-relaxed">
+          1食ごとの上限を決めて選びたい場合は、基準を公表している宅配のほうが商品を探す手間を減らせます。目的別の選び方は<Link href="/articles/toushitsu-seigen-osusume/" className="text-accent hover:text-accent-dark underline">糖質制限向けの宅食</Link>と<Link href="/articles/genenshoku-takuhai/" className="text-accent hover:text-accent-dark underline">減塩食の宅配</Link>をご覧ください。治療で食事制限の指示を受けている方は、利用前に医師や管理栄養士に相談してください。
         </p>
 
         <SectionHeading id="convenience">利便性比較:手間・買い物・保管</SectionHeading>
 
         <SubHeading>買い物の手間</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          スーパーは「自分で店に行って商品を選ぶ」必要があります。重い冷凍弁当を何個も持ち帰るのは体力的な負担も大きくなります。一方、宅配は<strong>自宅まで届くため買い物が一切不要です</strong>。雨の日も猛暑日も悪天候を気にせず食事ができます。
+          スーパーは、店に行って商品を選び、溶けないように持ち帰る必要があります。宅配は自宅に届くため、買い物に出にくい時期でも続けられます。一方で、冷凍便を受け取る日時の調整が必要です。受け取り方は<Link href="/articles/okihai-taiou-takuhai-bento/" className="text-accent hover:text-accent-dark underline">置き配に対応した宅配弁当</Link>で説明しています。
         </p>
 
         <SubHeading>冷凍庫の保管</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          冷凍庫スペースに関しては、スーパーのほうが「都度買い」できるため柔軟です。宅配は6〜10食まとめて届くため、配送日に冷凍庫を整理する必要があります。冷凍庫が小さい家庭は、関連記事の<Link href="/articles/reitou-bento-mazui/" className="text-accent hover:text-accent-dark underline">冷凍弁当をおいしく食べるコツ</Link>も参照してください。
+          スーパーの冷凍弁当は、空きに合わせて1食ずつ買えます。宅配は、noshが6食から、ウェルネスダイニングとまごころケア食が7食からです。容器の大きさは、ニップンの18品が1品を除いて17×23×4cm、ウェルネスダイニングの気配り宅配食が15×20×3cmです。7食を重ねると、ウェルネスダイニングでは高さが約21cmになります。小さい冷凍庫で使う場合は<Link href="/articles/reitouko-chiisai-takuhai-bento/" className="text-accent hover:text-accent-dark underline">冷凍庫が小さい場合の宅配弁当</Link>も参考にしてください。
         </p>
 
         <SubHeading>温め方の手間</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          どちらも電子レンジで温めるだけで食べられる点は同じです。所要時間は3〜7分程度です。温め方のコツは関連記事の冷凍弁当の温め方ガイドで詳しく解説しています。
+          どちらも電子レンジで温めます。ウェルネスダイニングの気配り宅配食は600Wで約5分が目安です。加熱時間は商品ごとに異なるため、パッケージの表示に従ってください。温めムラを減らす方法は<Link href="/articles/reitou-bento-atatame-kata/" className="text-accent hover:text-accent-dark underline">冷凍弁当の温め方</Link>で説明しています。
         </p>
 
         <SubHeading>定期配送の手続き</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          宅配は申し込み・スキップ・解約・配送日変更などの「定期配送ならではの手続き」があります。慣れれば数分で済みますが、最初は少しハードルがあります。スーパーは「買う・買わない」だけのシンプルな運用です。
+          宅配の定期便は、食べきれないときに停止や日程の変更が必要です。まごころケア食は、次回お届けの6日前16時までにマイページで手続きします。ウェルネスダイニングは、休止やお届け日の変更をいつでもできると案内しています。スーパーの冷凍弁当には、こうした手続きはありません。
         </p>
 
-        <SectionHeading id="taste">味のクオリティ比較</SectionHeading>
+        <SectionHeading id="taste">味の確かめ方の違い</SectionHeading>
 
-        <SubHeading>スーパー冷凍弁当の味</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          大手食品メーカーの本格的なレシピで、「定番のおいしさ」を期待できます。ハンバーグ・チャーハン・パスタなど、しっかり味付けされたメニューが中心です。「冷凍食品らしいおいしさ」をしっかり楽しめます。
+          味の感じ方には個人差があり、当サイトでは実食による比較を行っていません。ここでは、味を確かめる方法の違いを説明します。
         </p>
 
-        <SubHeading>宅配冷凍弁当の味</SubHeading>
+        <SubHeading>スーパーは1食から試せる</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          サービスにより方向性が異なります。<strong>三ツ星ファーム</strong>のように一流シェフ監修でレストラン品質を目指す商品もあれば、<strong>nosh</strong>のように「健康的なのに美味しい」を両立させる商品もあります。総じて、栄養管理を優先しつつ味のクオリティも追求している商品が多くを占めます。
+          1食だけ買って、口に合うかを確かめられます。合わなかった場合の負担も1食分で済みます。
         </p>
 
-        <SubHeading>味の好みで選ぶなら</SubHeading>
+        <SubHeading>宅配は届く食数を確認してから試す</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          「がっつり・しっかり味」が好きならスーパーの冷凍食品も十分満足できます。「健康的な味付け」「低塩分・低糖質でも美味しい」を求めるなら宅配冷凍弁当が向きます。なお、宅配は実食してから合うかどうか確認するために<strong>お試しセット</strong>を活用するのがおすすめです。
+          宅配は6〜7食からの注文が中心です。初回限定の価格を設けているサービスもありますが、定期便の申し込みが前提になる場合があります。注文前に、2回目以降の価格と停止の締切を確認してください。noshやまごころケア食の評判は、<Link href="/articles/nosh-reviews/" className="text-accent hover:text-accent-dark underline">noshの口コミ</Link>と<Link href="/articles/magokoro-care-reviews/" className="text-accent hover:text-accent-dark underline">まごころケア食の口コミ</Link>にまとめています。
         </p>
 
         <SectionHeading id="menu">メニューの多様性</SectionHeading>
 
-        <SubHeading>スーパー: 既存の人気メニューが中心</SubHeading>
+        <SubHeading>スーパー: 店舗の品ぞろえから選ぶ</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          スーパーの冷凍食品コーナーには、定番の人気メニュー（チャーハン、ハンバーグ、パスタ、グラタンなど）が並んでいます。新商品も季節ごとに登場しますが、「いつもの定番」を買い続ける使い方になりがちです。
+          ニップンの「彩りごはん。」だけでも、チキン南蛮と鶏めし、欧風カツカレー、グラタンとオムライスなど18品があります。ただし、すべての品が1つの店舗に並ぶとは限りません。
         </p>
 
-        <SubHeading>宅配: 定期的に新メニューが追加</SubHeading>
+        <SubHeading>宅配: 40〜100種類から選ぶ、または任せる</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          多くの宅配サービスは<strong>毎週〜毎月、新メニューが追加される</strong>仕組みです。たとえばnoshは公式サイトで「毎週メニューが新登場」と打ち出しており、3ヶ月続けてもまだ食べていないメニューがある、という状態を維持できます。飽きにくいのが大きな利点です。
+          公式サイトによると、メニュー数はnoshが約100種類、ウェルネスダイニングの気配り宅配食が100種類、まごころケア食の健康バランス食が40種類以上です。noshは「毎週メニューが新登場」と案内しています。
         </p>
 
         <SectionHeading id="compare-table">総合比較表</SectionHeading>
@@ -388,16 +403,15 @@ export default function SuperVsTakuhaiReitouBentoPage() {
         <ComparisonTable
           headers={["項目", "スーパー冷凍弁当", "宅配冷凍弁当"]}
           rows={[
-            ["本体価格（1食）", "300〜500円", "500〜800円"],
-            ["送料", "なし", "地域別 700〜2,800円"],
-            ["買い物の手間", "あり（店に行く必要）", "なし（自宅配送）"],
-            ["栄養設計", "商品により幅大", "厳密に管理（目的別）"],
-            ["糖質・塩分制限", "限定的（一部商品）", "得意分野"],
-            ["メニュー多様性", "定番中心", "新メニュー定期追加"],
-            ["味のクオリティ", "定番のおいしさ", "シェフ監修商品もあり"],
-            ["冷凍庫負担", "都度買いで柔軟", "配送日にまとめて入る"],
-            ["定期手続き", "不要", "必要（マイページで操作）"],
-            ["緊急時の備蓄", "随時補充可", "計画的に運用"],
+            ["1食あたりの価格", "店頭で確認（店舗・特売で変わる）", "441〜914円（3社・送料込み）"],
+            ["送料", "なし", "無料〜1,166円（3社・関東の例）"],
+            ["買える食数", "1食から", "6〜7食から"],
+            ["買い物の手間", "店に行く", "自宅に届く"],
+            ["糖質・塩分", "商品ごとに異なる（表示で確認）", "基準を公表しているコースがある"],
+            ["主食", "付いた商品が多い", "おかずのみのコースが多い"],
+            ["メニュー", "店舗の品ぞろえによる", "40〜100種類（3社）"],
+            ["冷凍庫", "空きに合わせて買える", "まとめて入れる場所が必要"],
+            ["定期の手続き", "不要", "停止・変更の手続きが必要"],
           ]}
         />
 
@@ -408,9 +422,9 @@ export default function SuperVsTakuhaiReitouBentoPage() {
           <ul className="space-y-2 text-sm">
             {[
               "近所にスーパーがあって、買い物が苦にならない人",
-              "本体価格を最優先する人",
+              "店頭の価格が送料込みの宅配より安い人",
               "冷凍庫が小さくて、都度買いしたい人",
-              "「がっつり・しっかり味」が好きな人",
+              "ご飯やパスタも一緒に温めて食べたい人",
               "定期配送や解約手続きが面倒だと感じる人",
               "備蓄目的で冷凍食品を多く購入する人",
             ].map((item) => (
@@ -429,7 +443,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
               "買い物に行く時間・体力を節約したい人",
               "糖質制限・塩分制限など健康目的の食事管理をしたい人",
               "ダイエット中で栄養設計された食事を求める人",
-              "毎週新しいメニューを楽しみたい人",
+              "多くのメニューから選びたい人",
               "一人暮らしで自炊が面倒な人（関連: 一人暮らしにおすすめの宅食）",
               "高齢の家族の食事サポートをしたい人（関連: 高齢者向け宅食）",
               "共働きで日常の食事準備を時短したい人",
@@ -443,26 +457,26 @@ export default function SuperVsTakuhaiReitouBentoPage() {
           </ul>
         </div>
 
-        <SectionHeading id="tips">賢い併用テクニック</SectionHeading>
+        <SectionHeading id="tips">スーパーと宅配の併用方法</SectionHeading>
 
-        <SubHeading>テクニック1: 平日は宅配、週末はスーパーで補完</SubHeading>
+        <SubHeading>方法1: 普段は宅配、足りない日はスーパー</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          平日の忙しい日は栄養設計された宅配で健康管理、週末はスーパーで好きなメニューを買って気分転換、という使い分けは多くのユーザーが実践しています。健康と楽しみの両立に最適です。
+          宅配の食数を1週間で食べきれる量に抑え、足りない日はスーパーの冷凍弁当で補います。冷凍庫の空きを保ちやすく、宅配を余らせることも防げます。
         </p>
 
-        <SubHeading>テクニック2: 緊急用にスーパー商品を備蓄</SubHeading>
+        <SubHeading>方法2: 予備としてスーパーの商品を置く</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          宅配メインでも、急に冷凍庫が空になった時のために、スーパーの冷凍食品を数食ストックしておくと安心です。災害時の備えにもなります。
+          宅配の次のお届けまで日が空くときのために、市販の冷凍弁当を1〜2食置いておく方法です。停電すると冷凍品は保管できないため、災害用の備蓄には常温で保存できる食品を用意してください。
         </p>
 
-        <SubHeading>テクニック3: お試しセットで宅配を比較体験</SubHeading>
+        <SubHeading>方法3: 栄養成分表示をそろえて比べる</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          いきなり宅配の定期に申し込むのが不安なら、まず<strong>お試しセット</strong>で1〜2社を試食。スーパーとの味の違い・栄養設計の差を体感してから判断することをおすすめします。継続する価値があるかどうかは実食してみないとわかりません。
+          スーパーで買った商品の栄養成分表示を控え、宅配の公式サイトの値と比べます。このとき、ご飯の有無と内容量をそろえると、違いを正しく確認できます。
         </p>
 
-        <SubHeading>テクニック4: 高齢家族には宅配、自分はスーパー</SubHeading>
+        <SubHeading>方法4: 家族で使い分ける</SubHeading>
         <p className="text-sm mb-6 leading-relaxed">
-          高齢の家族には栄養管理された宅配を、自分の食事はスーパーの冷凍食品を、という使い分けも合理的です。関連記事の<Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark underline">高齢者向け宅食ランキング</Link>も参考になります。
+          食事制限のある家族には基準を公表している宅配を、自分の食事にはスーパーの商品を選ぶ方法もあります。関連記事の<Link href="/articles/koureisha-osusume/" className="text-accent hover:text-accent-dark underline">高齢者向け宅食ランキング</Link>も参考になります。
         </p>
 
         <SectionHeading id="faq">よくある質問（FAQ）</SectionHeading>
@@ -472,24 +486,20 @@ export default function SuperVsTakuhaiReitouBentoPage() {
           ))}
         </div>
 
-        <SectionHeading id="summary">まとめ：自分のライフスタイルで決めるのが正解</SectionHeading>
+        <SectionHeading id="summary">まとめ：価格・目的・冷凍庫の空きで選ぶ</SectionHeading>
 
         <div className="bg-cream rounded-xl p-6 mb-8">
           <p className="text-sm leading-relaxed mb-4">
-            スーパーの冷凍弁当と宅配冷凍弁当は、それぞれ強みと弱みがあります。「どちらが優れている」のではなく、<strong>ライフスタイル・健康目的・冷凍庫スペース・予算</strong>によって適した選択肢が変わります。
+            スーパーの冷凍弁当と宅配の冷凍弁当は、買い方と栄養の基準が異なります。<strong>店頭の価格・食事の目的・冷凍庫の空き</strong>の3点で選ぶと判断しやすくなります。
           </p>
           <ul className="list-disc list-inside space-y-2 text-sm mb-4">
-            <li><strong>本体価格・買い物が苦にならない</strong> → スーパー</li>
-            <li><strong>時間効率・栄養設計重視</strong> → 宅配</li>
-            <li><strong>糖質・塩分制限・ダイエット目的</strong> → 宅配が圧倒的に有利</li>
-            <li><strong>食事のバリエーション・新メニューを楽しみたい</strong> → 宅配</li>
-            <li><strong>冷凍庫が小さい・備蓄も兼ねたい</strong> → スーパー（または併用）</li>
+            <li><strong>1食から買いたい・送料をかけたくない</strong> → スーパー</li>
+            <li><strong>糖質・塩分に上限を決めている</strong> → 基準を公表している宅配</li>
+            <li><strong>買い物に出る回数を減らしたい</strong> → 宅配</li>
+            <li><strong>冷凍庫が小さい</strong> → スーパー、または食数の少ない宅配</li>
           </ul>
-          <p className="text-sm leading-relaxed mb-4">
-            <strong>最強の選択肢は「併用」です。</strong> 平日の健康管理は宅配、週末の楽しみはスーパー、という使い分けで、コストと栄養の両方をバランスよく満たせます。
-          </p>
           <p className="text-sm leading-relaxed">
-            まだ宅配を試したことがない方は、まず<strong>お試しセット</strong>で1〜2社を体験してみるのが失敗しない第一歩です。スーパーと比較してみて、自分のライフスタイルに合う方を選びましょう。
+            宅配を選ぶ場合は、送料込みの1食あたりの金額と、定期便の停止・変更の締切を確認してから申し込んでください。
           </p>
         </div>
 
@@ -521,7 +531,7 @@ export default function SuperVsTakuhaiReitouBentoPage() {
             </div>
           </div>
         </div>
-        <ServiceCaptureGrid ids={["nosh", "mitsuboshi", "wellness", "magokoro"]} label="この記事で取り上げている主なサービスの公式サイト" />{/* svc-cap-202610 */}
+        <ServiceCaptureGrid ids={["nosh", "wellness", "magokoro"]} label="この記事で取り上げている主なサービスの公式サイト" />{/* svc-cap-202610 */}
               {/* eeat-links-202607 */}
         <div className="mt-10 rounded-lg border p-4 text-xs leading-relaxed" style={{ borderColor: "#dde3eb", color: "#6b7785" }}>
           この記事は宅食びより編集部が「<Link href="/methodology/" className="underline">評価方法・データ源</Link>」に基づき、各社公式サイトの一次確認と出典付きの口コミ集約のみで作成しています（編集部による実食レビューは現在未実施・導入準備中）。編集体制は「<Link href="/author/" className="underline">編集部の体制と役割</Link>」をご覧ください。内容の誤りにお気づきの場合は<Link href="/editorial/" className="underline">編集部</Link>までご指摘ください。
