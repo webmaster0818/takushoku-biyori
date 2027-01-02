@@ -33,6 +33,19 @@ const categories = [
   },
 ];
 
+// 主な冷凍宅配弁当の料金（2027-01-02 に各公式サイトで料金と送料の両方を確認できたものだけ。送料は関東または本州の値）
+// nosh.jp/plan・/shipping、l-meal.com・/faq、tsurukame-kitchen.com/shop/products/carb0001、
+// wellness-dining.com/kikubari/products/k140、watami-takushoku-direct.jp/shop/pages/prices、shokutakubin.com/shop/c/c10
+const priceRows = [
+  { name: "ワタミの宅食ダイレクト", href: "/articles/watami-direct-kuchikomi/", plan: "いつでも三菜 おまかせ定期", meals: 20, price: 9290, ship: 990 },
+  { name: "ライフミール", href: "/articles/lifemeal-kuchikomi/", plan: "20食セット", meals: 20, price: 9800, ship: 980 },
+  { name: "Dr.つるかめキッチン", href: "/articles/tsurukame-reviews/", plan: "糖質制限 定期コース", meals: 21, price: 14364, ship: 0 },
+  { name: "nosh", href: "/articles/nosh-reviews/", plan: "12食プラン", meals: 12, price: 7344, ship: 1166 },
+  { name: "ウェルネスダイニング", href: "/articles/wellness-dining-reviews/", plan: "栄養バランス気配り宅配食 定期", meals: 21, price: 15800, ship: 0 },
+  { name: "食宅便", href: "/articles/shokutakubin-reviews/", plan: "おまかせコース らくらく定期便", meals: 7, price: 4830, ship: 940 },
+].map((r) => ({ ...r, unit: Math.round((r.price + r.ship) / r.meals) }));
+const yen = (n: number) => n.toLocaleString("ja-JP");
+
 export default function Home() {
   return (
     <>
@@ -115,6 +128,46 @@ export default function Home() {
             <span>利用者の声を多数掲載</span>
           </li>
         </ul>
+      </section>
+
+      {/* 宅食サービスの料金比較（top-price-202701） */}
+      <section className="max-w-5xl mx-auto px-4 pt-12">
+        <h2 className="rule-mark font-display text-xl md:text-[1.65rem] font-bold tracking-[0.06em] mb-6 text-center">
+          宅食サービスの料金比較
+        </h2>
+        <p className="text-sm leading-relaxed mb-4">
+          送料込みの1食あたりは、冷凍の主な6サービスで約{yen(priceRows[0].unit)}〜{yen(priceRows[priceRows.length - 1].unit)}円です。表は1食あたりの安い順で、各社公式サイトの料金と送料（2027年1月2日確認・税込）から計算しました。
+        </p>
+        <div className="overflow-x-auto border border-rule bg-card">
+          <table className="w-full text-[13px] md:text-sm border-collapse">
+            <thead>
+              <tr className="bg-band text-left">
+                <th className="px-3 py-2.5 font-bold">サービス・プラン</th>
+                <th className="px-3 py-2.5 font-bold">料金＋送料（1回）</th>
+                <th className="px-3 py-2.5 font-bold whitespace-nowrap">1食あたり</th>
+              </tr>
+            </thead>
+            <tbody>
+              {priceRows.map((r) => (
+                <tr key={r.name} className="border-t border-rule align-top">
+                  <th scope="row" className="px-3 py-2.5 text-left font-normal">
+                    <Link href={r.href} className="text-accent underline font-bold">{r.name}</Link>
+                    <span className="block text-xs text-warm-gray mt-0.5">{r.plan}{r.plan.includes(`${r.meals}食`) ? "" : ` ${r.meals}食`}</span>
+                  </th>
+                  <td className="px-3 py-2.5">{yen(r.price)}円＋{r.ship ? `${yen(r.ship)}円` : "送料無料"}</td>
+                  <td className="px-3 py-2.5 font-bold whitespace-nowrap">約{yen(r.unit)}円</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-xs text-warm-gray leading-relaxed mt-3">
+          送料は関東または本州あての金額で、地域により変わります。初回割引は含みません。同日に公式サイトで料金と送料の両方を確認できたサービスだけを載せています。ほかのサービスは
+          <Link href="/articles/takushoku-ryokin-hakusho/" className="text-accent underline">宅食料金白書</Link>で比べられます。
+        </p>
+        <p className="text-sm leading-relaxed mt-4">
+          冷蔵のお弁当を手渡しで届けるサービスは、<Link href="/articles/watami-reviews/" className="text-accent underline">ワタミの宅食</Link>の5日コースが1食470〜790円、<Link href="/articles/coopdeli-kuchikomi/" className="text-accent underline">コープデリ</Link>の舞菜弁当が680円・ミニ弁当が464円です（税込・2027年1月2日 公式サイトで確認）。
+        </p>
       </section>
 
       {/* Featured Article */}
